@@ -1,6 +1,11 @@
 {
   "redirects": [
     {
+      "source": "/",
+      "destination": "https://ilken.pages.dev/f1-calendar/",
+      "permanent": true
+    },
+    {
       "source": "/:path*",
       "destination": "https://ilken.pages.dev/f1-calendar/:path*",
       "permanent": true
