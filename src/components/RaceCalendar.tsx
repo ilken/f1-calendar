@@ -3,6 +3,7 @@
 import Image from 'next/image';
 import { useEffect, useState } from 'react';
 import { formatInTimeZone } from 'date-fns-tz';
+import { BASE_PATH } from '@/config/site.config';
 import { CALENDAR_DATA } from '@/data/calendar.data';
 import { useAtomValue } from 'jotai';
 import { timezoneAtom } from '@/atoms/timezone';
@@ -97,7 +98,7 @@ export function RaceCalendar() {
 
             <div className="relative h-48 bg-transparent">
               <Image
-                src={race.image}
+                src={`${BASE_PATH}${race.image}`}
                 alt={`${race.name} Circuit Layout`}
                 fill
                 className="object-contain"

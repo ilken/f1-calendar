@@ -4,7 +4,7 @@ import { MantineProvider } from '@mantine/core';
 import '@mantine/core/styles.css';
 import './globals.css';
 import { Lato } from 'next/font/google';
-import { siteConfig } from '@/config/site.config';
+import { BASE_PATH, siteConfig } from '@/config/site.config';
 
 const geistSans = Geist({
   variable: '--font-geist-sans',
@@ -44,13 +44,13 @@ export const metadata: Metadata = {
   openGraph: {
     type: 'website',
     locale: 'en_US',
-    url: 'https://f1-calendar-one.vercel.app',
+    url: siteConfig.url,
     title: 'F1 2026 Race Calendar | Formula 1 Grand Prix Schedule',
     description: 'Complete 2026 Formula 1 race calendar with customizable timezones',
     siteName: 'F1 2026 Calendar',
     images: [
       {
-        url: '/og-image.jpg',
+        url: `${BASE_PATH}/og-image.jpg`,
         width: 1200,
         height: 630,
         alt: 'F1 2026 Calendar Preview',
@@ -62,9 +62,9 @@ export const metadata: Metadata = {
     title: 'F1 2026 Race Calendar',
     description: 'Complete 2026 Formula 1 race calendar with customizable timezones',
     creator: '@i14u',
-    images: ['/og-image.jpg'],
+    images: [`${BASE_PATH}/og-image.jpg`],
   },
-  manifest: '/site.webmanifest',
+  manifest: `${BASE_PATH}/site.webmanifest`,
   themeColor: siteConfig.themeColor,
   appleWebApp: {
     capable: true,
@@ -88,12 +88,12 @@ export const metadata: Metadata = {
   },
   icons: {
     icon: [
-      { url: '/icons/favicon.ico', sizes: 'any' },
-      { url: '/icons/icon-192.png', sizes: '192x192', type: 'image/png' },
-      { url: '/icons/icon-512.png', sizes: '512x512', type: 'image/png' },
+      { url: `${BASE_PATH}/icons/favicon.ico`, sizes: 'any' },
+      { url: `${BASE_PATH}/icons/icon-192.png`, sizes: '192x192', type: 'image/png' },
+      { url: `${BASE_PATH}/icons/icon-512.png`, sizes: '512x512', type: 'image/png' },
     ],
-    apple: [{ url: '/icons/apple-icon-180.png', sizes: '180x180', type: 'image/png' }],
-    shortcut: [{ url: '/icons/favicon.ico' }],
+    apple: [{ url: `${BASE_PATH}/icons/apple-icon-180.png`, sizes: '180x180', type: 'image/png' }],
+    shortcut: [{ url: `${BASE_PATH}/icons/favicon.ico` }],
   },
 };
 
