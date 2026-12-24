@@ -4,7 +4,7 @@ A modern, Ferrari-flavoured Formula 1 race calendar for the 2026 season with tim
 
 ## Demo
 
-Check out the live demo: [F1 2026 Calendar](https://f1-calendar-one.vercel.app/)
+Check out the live demo: [F1 2026 Calendar](https://ilken.pages.dev/f1-calendar/)
 
 ![localhost_3000_(iPad Pro)](https://github.com/user-attachments/assets/0f1652b7-2a79-4981-816c-34ae2f426dfb)
 
