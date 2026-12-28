@@ -1,14 +1,14 @@
 {
-  "name": "F1 2025 Calendar",
+  "name": "F1 Calendar",
   "short_name": "F1 Calendar",
-  "description": "Formula 1 2025 Race Calendar with customizable timezones",
+  "description": "Every Formula 1 race in your timezone, plus drivers, teams, circuits and records",
   "start_url": "/f1-calendar/",
   "id": "/f1-calendar/",
   "display": "standalone",
   "orientation": "portrait",
   "display_override": ["window-controls-overlay"],
   "background_color": "#000000",
-  "theme_color": "#dc2626",
+  "theme_color": "#ff2800",
   "categories": ["sports", "racing"],
   "icons": [
     {
@@ -26,13 +26,13 @@
   ],
   "screenshots": [
     {
-      "src": "/screenshots/screenshot-desktop.png",
+      "src": "/f1-calendar/screenshots/screenshot-desktop.png",
       "sizes": "1920x1080",
       "type": "image/png",
       "form_factor": "wide"
     },
     {
-      "src": "/screenshots/screenshot-mobile.png",
+      "src": "/f1-calendar/screenshots/screenshot-mobile.png",
       "sizes": "1080x1920",
       "type": "image/png",
       "form_factor": "narrow"

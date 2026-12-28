@@ -1,264 +1,28 @@
+import season2026 from './seasons/2026.json';
+import season2027 from './seasons/2027.json';
+
 export type Race = {
   round: number;
+  slug: string;
   countryFlag: string;
   name: string;
+  grandPrix: string;
+  circuitId: string;
   circuit: string;
   location: string;
   /** Grand prix start time as an ISO 8601 UTC timestamp */
   date: string;
+  qualifying: string;
+  sprint: string | null;
   url: string;
-  image: string;
-  isSprint: boolean;
+  note?: string;
 };
 
-export const SEASON = 2026;
+export type Season = { season: number; races: Race[] };
 
-// 2026 season: 22 rounds. Bahrain and Saudi Arabia (originally rounds 4-5)
-// were cancelled due to regional instability, so the calendar runs
-// Australia -> Abu Dhabi with a spring break in April.
-export const CALENDAR_DATA: Race[] = [
-  {
-    round: 1,
-    countryFlag: '🇦🇺',
-    name: 'Australia',
-    circuit: 'Albert Park Circuit',
-    location: 'Melbourne, Australia',
-    date: '2026-03-08T04:00:00Z',
-    url: 'https://www.formula1.com/en/racing/2026/australia',
-    image: '/images/australia.avif',
-    isSprint: false,
-  },
-  {
-    round: 2,
-    countryFlag: '🇨🇳',
-    name: 'China',
-    circuit: 'Shanghai International Circuit',
-    location: 'Shanghai, China',
-    date: '2026-03-15T07:00:00Z',
-    url: 'https://www.formula1.com/en/racing/2026/china',
-    image: '/images/china.avif',
-    isSprint: true,
-  },
-  {
-    round: 3,
-    countryFlag: '🇯🇵',
-    name: 'Japan',
-    circuit: 'Suzuka Circuit',
-    location: 'Suzuka, Japan',
-    date: '2026-03-29T05:00:00Z',
-    url: 'https://www.formula1.com/en/racing/2026/japan',
-    image: '/images/japan.avif',
-    isSprint: false,
-  },
-  {
-    round: 4,
-    countryFlag: '🇺🇸',
-    name: 'Miami',
-    circuit: 'Miami International Autodrome',
-    location: 'Miami, United States',
-    date: '2026-05-03T20:00:00Z',
-    url: 'https://www.formula1.com/en/racing/2026/miami',
-    image: '/images/miami.avif',
-    isSprint: true,
-  },
-  {
-    round: 5,
-    countryFlag: '🇨🇦',
-    name: 'Canada',
-    circuit: 'Circuit Gilles Villeneuve',
-    location: 'Montreal, Canada',
-    date: '2026-05-24T20:00:00Z',
-    url: 'https://www.formula1.com/en/racing/2026/canada',
-    image: '/images/canada.avif',
-    isSprint: true,
-  },
-  {
-    round: 6,
-    countryFlag: '🇲🇨',
-    name: 'Monaco',
-    circuit: 'Circuit de Monaco',
-    location: 'Monte Carlo, Monaco',
-    date: '2026-06-07T13:00:00Z',
-    url: 'https://www.formula1.com/en/racing/2026/monaco',
-    image: '/images/monaco.avif',
-    isSprint: false,
-  },
-  {
-    round: 7,
-    countryFlag: '🇪🇸',
-    name: 'Barcelona',
-    circuit: 'Circuit de Barcelona-Catalunya',
-    location: 'Barcelona, Spain',
-    date: '2026-06-14T13:00:00Z',
-    url: 'https://www.formula1.com/en/racing/2026/barcelona-catalunya',
-    image: '/images/spain.avif',
-    isSprint: false,
-  },
-  {
-    round: 8,
-    countryFlag: '🇦🇹',
-    name: 'Austria',
-    circuit: 'Red Bull Ring',
-    location: 'Spielberg, Austria',
-    date: '2026-06-28T13:00:00Z',
-    url: 'https://www.formula1.com/en/racing/2026/austria',
-    image: '/images/austria.avif',
-    isSprint: false,
-  },
-  {
-    round: 9,
-    countryFlag: '🇬🇧',
-    name: 'Great Britain',
-    circuit: 'Silverstone Circuit',
-    location: 'Silverstone, United Kingdom',
-    date: '2026-07-05T14:00:00Z',
-    url: 'https://www.formula1.com/en/racing/2026/great-britain',
-    image: '/images/great-britain.avif',
-    isSprint: true,
-  },
-  {
-    round: 10,
-    countryFlag: '🇧🇪',
-    name: 'Belgium',
-    circuit: 'Circuit de Spa-Francorchamps',
-    location: 'Spa, Belgium',
-    date: '2026-07-19T13:00:00Z',
-    url: 'https://www.formula1.com/en/racing/2026/belgium',
-    image: '/images/belgium.avif',
-    isSprint: false,
-  },
-  {
-    round: 11,
-    countryFlag: '🇭🇺',
-    name: 'Hungary',
-    circuit: 'Hungaroring',
-    location: 'Budapest, Hungary',
-    date: '2026-07-26T13:00:00Z',
-    url: 'https://www.formula1.com/en/racing/2026/hungary',
-    image: '/images/hungary.avif',
-    isSprint: false,
-  },
-  {
-    round: 12,
-    countryFlag: '🇳🇱',
-    name: 'Netherlands',
-    circuit: 'Circuit Zandvoort',
-    location: 'Zandvoort, Netherlands',
-    date: '2026-08-23T13:00:00Z',
-    url: 'https://www.formula1.com/en/racing/2026/netherlands',
-    image: '/images/netherlands.avif',
-    isSprint: true,
-  },
-  {
-    round: 13,
-    countryFlag: '🇮🇹',
-    name: 'Italy',
-    circuit: 'Autodromo Nazionale Monza',
-    location: 'Monza, Italy',
-    date: '2026-09-06T13:00:00Z',
-    url: 'https://www.formula1.com/en/racing/2026/italy',
-    image: '/images/italy.avif',
-    isSprint: false,
-  },
-  {
-    round: 14,
-    countryFlag: '🇪🇸',
-    name: 'Madrid',
-    circuit: 'Madring',
-    location: 'Madrid, Spain',
-    date: '2026-09-13T13:00:00Z',
-    url: 'https://www.formula1.com/en/racing/2026/spain',
-    image: '/images/madrid.avif',
-    isSprint: false,
-  },
-  {
-    round: 15,
-    countryFlag: '🇦🇿',
-    name: 'Azerbaijan',
-    circuit: 'Baku City Circuit',
-    location: 'Baku, Azerbaijan',
-    date: '2026-09-26T11:00:00Z',
-    url: 'https://www.formula1.com/en/racing/2026/azerbaijan',
-    image: '/images/azerbaijan.avif',
-    isSprint: false,
-  },
-  {
-    round: 16,
-    countryFlag: '🇸🇬',
-    name: 'Singapore',
-    circuit: 'Marina Bay Street Circuit',
-    location: 'Singapore',
-    date: '2026-10-11T12:00:00Z',
-    url: 'https://www.formula1.com/en/racing/2026/singapore',
-    image: '/images/singapore.avif',
-    isSprint: true,
-  },
-  {
-    round: 17,
-    countryFlag: '🇺🇸',
-    name: 'United States',
-    circuit: 'Circuit of the Americas',
-    location: 'Austin, United States',
-    date: '2026-10-25T20:00:00Z',
-    url: 'https://www.formula1.com/en/racing/2026/united-states',
-    image: '/images/united-states.avif',
-    isSprint: false,
-  },
-  {
-    round: 18,
-    countryFlag: '🇲🇽',
-    name: 'Mexico',
-    circuit: 'Autódromo Hermanos Rodríguez',
-    location: 'Mexico City, Mexico',
-    date: '2026-11-01T20:00:00Z',
-    url: 'https://www.formula1.com/en/racing/2026/mexico',
-    image: '/images/mexico.avif',
-    isSprint: false,
-  },
-  {
-    round: 19,
-    countryFlag: '🇧🇷',
-    name: 'Brazil',
-    circuit: 'Autódromo José Carlos Pace',
-    location: 'São Paulo, Brazil',
-    date: '2026-11-08T17:00:00Z',
-    url: 'https://www.formula1.com/en/racing/2026/brazil',
-    image: '/images/brazil.avif',
-    isSprint: false,
-  },
-  {
-    round: 20,
-    countryFlag: '🇺🇸',
-    name: 'Las Vegas',
-    circuit: 'Las Vegas Strip Circuit',
-    location: 'Las Vegas, United States',
-    date: '2026-11-22T04:00:00Z',
-    url: 'https://www.formula1.com/en/racing/2026/las-vegas',
-    image: '/images/las-vegas.avif',
-    isSprint: false,
-  },
-  {
-    round: 21,
-    countryFlag: '🇶🇦',
-    name: 'Qatar',
-    circuit: 'Lusail International Circuit',
-    location: 'Lusail, Qatar',
-    date: '2026-11-29T16:00:00Z',
-    url: 'https://www.formula1.com/en/racing/2026/qatar',
-    image: '/images/qatar.avif',
-    isSprint: false,
-  },
-  {
-    round: 22,
-    countryFlag: '🇦🇪',
-    name: 'Abu Dhabi',
-    circuit: 'Yas Marina Circuit',
-    location: 'Abu Dhabi, United Arab Emirates',
-    date: '2026-12-06T13:00:00Z',
-    url: 'https://www.formula1.com/en/racing/2026/united-arab-emirates',
-    image: '/images/abu-dhabi.avif',
-    isSprint: false,
-  },
-];
+export const CURRENT_SEASON: Season = season2027;
+export const PAST_SEASONS: Season[] = [season2026];
 
+export const SEASON = CURRENT_SEASON.season;
+export const CALENDAR_DATA = CURRENT_SEASON.races;
 export const TOTAL_ROUNDS = CALENDAR_DATA.length;

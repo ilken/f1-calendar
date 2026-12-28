@@ -52,22 +52,21 @@ body {
 .content-overlay {
   position: relative;
   z-index: 1;
-  background: linear-gradient(to bottom, rgba(0, 0, 0, 0.5) 0%, rgba(0, 0, 0, 0.75) 100%);
+  background: linear-gradient(to bottom, rgba(5, 5, 8, 0.62) 0%, rgba(5, 5, 8, 0.88) 60vh);
   min-height: 100vh;
 }
 
 .card {
   position: relative;
   overflow: hidden;
-  background: rgba(0, 0, 0, 0.4);
+  background: rgba(8, 8, 12, 0.66);
   backdrop-filter: blur(8px);
   border: 1px solid rgba(255, 255, 255, 0.1);
   transition: all 0.3s ease;
 }
 
 .card:hover {
-  transform: translateY(-2px);
-  background: rgba(0, 0, 0, 0.5);
+  background: rgba(8, 8, 12, 0.8);
 }
 
 /* Diagonal light sheen sweeping across on hover */
@@ -193,6 +192,13 @@ body {
   opacity: 0.55;
 }
 
+/* The link covers its card; anything else clickable sits above it with z-10. */
+.card-link::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+}
+
 .race-finished img {
   filter: grayscale(0.85);
 }
@@ -201,7 +207,188 @@ body {
   opacity: 0.85;
 }
 
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.skip-link {
+  position: absolute;
+  left: 1rem;
+  top: -4rem;
+  z-index: 30;
+  padding: 0.5rem 1rem;
+  background: var(--accent);
+  color: #000;
+  font-weight: 700;
+}
+
+.skip-link:focus {
+  top: 0.5rem;
+}
+
+.nav-scroll {
+  scrollbar-width: none;
+}
+
+.nav-link {
+  display: block;
+  padding: 1rem 0.75rem;
+  white-space: nowrap;
+  color: #d1d5db;
+  border-bottom: 3px solid transparent;
+}
+
+.nav-link:hover {
+  color: #fff;
+}
+
+.nav-link[aria-current='page'] {
+  color: #fff;
+  font-weight: 700;
+  border-bottom-color: var(--primary);
+}
+
+.nav-link:focus-visible {
+  outline-offset: -4px;
+}
+
+.pill {
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 9999px;
+  padding: 0.4rem 1rem;
+  font-size: 0.875rem;
+  font-weight: 700;
+  transition: border-color 0.2s ease;
+}
+
+.pill:hover {
+  border-color: var(--accent);
+}
+
+.pill[aria-pressed='true'] {
+  background: #fff;
+  color: #000;
+}
+
+.text-link {
+  text-decoration: underline;
+  text-decoration-color: rgba(255, 255, 255, 0.3);
+  text-underline-offset: 4px;
+}
+
+.text-link:hover {
+  text-decoration-color: var(--accent);
+}
+
+/* Search */
+.search-dialog {
+  width: min(40rem, calc(100vw - 2rem));
+  margin: 10vh auto auto;
+  padding: 0;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 0.75rem;
+  background: #101014;
+  color: #fff;
+}
+
+.search-dialog::backdrop {
+  background: rgba(0, 0, 0, 0.7);
+}
+
+.search-results {
+  max-height: 55vh;
+  overflow-y: auto;
+  margin-top: 0.5rem;
+}
+
+.search-option {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.6rem 0.75rem;
+  border-radius: 0.5rem;
+  cursor: pointer;
+}
+
+.search-option[aria-selected='true'] {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+/* Track map */
+.track-base,
+.track-line {
+  fill: none;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+}
+
+.track-base {
+  stroke: rgba(255, 255, 255, 0.16);
+  stroke-width: 18;
+}
+
+.track-line {
+  stroke: #fff;
+  stroke-width: 7;
+  stroke-dasharray: 1;
+  animation: draw-lap 2.6s cubic-bezier(0.45, 0, 0.2, 1) both;
+}
+
+@keyframes draw-lap {
+  from {
+    stroke-dashoffset: 1;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+/* Season map */
+.map-land {
+  fill: #2b2d36;
+}
+
+.map-route {
+  fill: none;
+  stroke: rgba(255, 216, 0, 0.35);
+  stroke-width: 1.5;
+  stroke-dasharray: 4 5;
+}
+
+.map-stop circle {
+  fill: var(--primary);
+  stroke: #0b0b0f;
+  stroke-width: 2;
+}
+
+.map-stop:hover circle,
+.map-stop:focus-visible circle {
+  fill: var(--accent);
+}
+
+.map-stop:focus-visible {
+  outline: none;
+}
+
+.map-round {
+  fill: #000;
+  font-size: 15px;
+  font-weight: 900;
+}
+
+.map-name {
+  fill: #fff;
+  font-size: 18px;
+  font-weight: 700;
+  paint-order: stroke;
+  stroke: #0b0b0f;
+  stroke-width: 4px;
+}
+
 @media (prefers-reduced-motion: reduce) {
+  .track-line,
   .lights-out-banner,
   .ferrari-car,
   .next-race-card,

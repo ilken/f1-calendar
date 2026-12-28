@@ -23,7 +23,7 @@ export function TimezoneSelector() {
   }, []);
 
   return (
-    <div className="mb-8">
+    <div className="flex-1">
       <label htmlFor="timezone-select" className="mb-2 block text-sm font-medium text-gray-300">
         Select Your Timezone
       </label>
@@ -34,15 +34,14 @@ export function TimezoneSelector() {
         className="w-full max-w-md rounded-lg border border-gray-700 bg-black/30 p-3 text-lg text-white backdrop-blur-sm transition-colors hover:border-gray-600 focus:border-primary focus:ring-1 focus:ring-primary"
         aria-label="Timezone selector"
       >
-        {timezones.length === 0 ? (
+        {!timezones.some((tz) => tz.value === selectedTimezone) && (
           <option value={selectedTimezone}>{selectedTimezone}</option>
-        ) : (
-          timezones.map((tz) => (
-            <option key={tz.value} value={tz.value}>
-              {tz.label}
-            </option>
-          ))
         )}
+        {timezones.map((tz) => (
+          <option key={tz.value} value={tz.value}>
+            {tz.label}
+          </option>
+        ))}
       </select>
     </div>
   );

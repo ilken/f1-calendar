@@ -1,6 +1,6 @@
 {
   "name": "f1-calendar",
-  "description": "A modern Formula 1 race calendar for the 2025 season with timezone support.",
+  "description": "A modern Formula 1 race calendar with timezone support, plus drivers, teams, circuits, champions and records.",
   "version": "0.1.0",
   "private": true,
   "engines": {
@@ -15,6 +15,7 @@
     "type-check": "tsc --noEmit",
     "format": "yarn prettier --write \"**/*.{ts,tsx,js,jsx,json,css,md}\"",
     "format:check": "yarn prettier --check \"**/*.{ts,tsx,js,jsx,json,css,md}\"",
+    "update-data": "node scripts/update-data.mjs && yarn prettier --write src/data",
     "test": "yarn jest --config jest.config.js --coverage --passWithNoTests",
     "test:watch": "yarn jest --watch",
     "test:coverage": "yarn jest --coverage"

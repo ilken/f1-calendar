@@ -1,0 +1,9658 @@
+[
+  {
+    "id": "lando-norris",
+    "name": "Lando Norris",
+    "flag": "🇬🇧",
+    "code": "NOR",
+    "number": "4",
+    "country": "United Kingdom",
+    "born": "1999-11-13",
+    "died": null,
+    "birthplace": "Bristol, United Kingdom",
+    "active": true,
+    "titles": [2025],
+    "stats": {
+      "starts": 174,
+      "wins": 14,
+      "podiums": 51,
+      "poles": 20,
+      "fastestLaps": 20,
+      "points": 1714,
+      "sprintWins": 4
+    },
+    "firstRace": "2019 Australian Grand Prix",
+    "firstWin": "2024 Miami Grand Prix",
+    "lastWin": "2026 São Paulo Grand Prix",
+    "seasons": [
+      {
+        "year": 2026,
+        "teams": [
+          {
+            "id": "mclaren",
+            "name": "McLaren"
+          }
+        ],
+        "position": "4",
+        "points": 284,
+        "starts": 22,
+        "wins": 3,
+        "podiums": 7,
+        "poles": 4
+      },
+      {
+        "year": 2025,
+        "teams": [
+          {
+            "id": "mclaren",
+            "name": "McLaren"
+          }
+        ],
+        "position": "1",
+        "points": 423,
+        "starts": 24,
+        "wins": 7,
+        "podiums": 18,
+        "poles": 7
+      },
+      {
+        "year": 2024,
+        "teams": [
+          {
+            "id": "mclaren",
+            "name": "McLaren"
+          }
+        ],
+        "position": "2",
+        "points": 374,
+        "starts": 24,
+        "wins": 4,
+        "podiums": 13,
+        "poles": 8
+      },
+      {
+        "year": 2023,
+        "teams": [
+          {
+            "id": "mclaren",
+            "name": "McLaren"
+          }
+        ],
+        "position": "6",
+        "points": 205,
+        "starts": 22,
+        "wins": 0,
+        "podiums": 7,
+        "poles": 0
+      },
+      {
+        "year": 2022,
+        "teams": [
+          {
+            "id": "mclaren",
+            "name": "McLaren"
+          }
+        ],
+        "position": "7",
+        "points": 122,
+        "starts": 22,
+        "wins": 0,
+        "podiums": 1,
+        "poles": 0
+      },
+      {
+        "year": 2021,
+        "teams": [
+          {
+            "id": "mclaren",
+            "name": "McLaren"
+          }
+        ],
+        "position": "6",
+        "points": 160,
+        "starts": 22,
+        "wins": 0,
+        "podiums": 4,
+        "poles": 1
+      },
+      {
+        "year": 2020,
+        "teams": [
+          {
+            "id": "mclaren",
+            "name": "McLaren"
+          }
+        ],
+        "position": "9",
+        "points": 97,
+        "starts": 17,
+        "wins": 0,
+        "podiums": 1,
+        "poles": 0
+      },
+      {
+        "year": 2019,
+        "teams": [
+          {
+            "id": "mclaren",
+            "name": "McLaren"
+          }
+        ],
+        "position": "11",
+        "points": 49,
+        "starts": 21,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      }
+    ]
+  },
+  {
+    "id": "oscar-piastri",
+    "name": "Oscar Piastri",
+    "flag": "🇦🇺",
+    "code": "PIA",
+    "number": "81",
+    "country": "Australia",
+    "born": "2001-04-06",
+    "died": null,
+    "birthplace": "Melbourne, Australia",
+    "active": true,
+    "titles": [],
+    "stats": {
+      "starts": 91,
+      "wins": 9,
+      "podiums": 31,
+      "poles": 6,
+      "fastestLaps": 9,
+      "points": 999,
+      "sprintWins": 3
+    },
+    "firstRace": "2023 Bahrain Grand Prix",
+    "firstWin": "2024 Hungarian Grand Prix",
+    "lastWin": "2025 Dutch Grand Prix",
+    "seasons": [
+      {
+        "year": 2026,
+        "teams": [
+          {
+            "id": "mclaren",
+            "name": "McLaren"
+          }
+        ],
+        "position": "7",
+        "points": 200,
+        "starts": 21,
+        "wins": 0,
+        "podiums": 5,
+        "poles": 0
+      },
+      {
+        "year": 2025,
+        "teams": [
+          {
+            "id": "mclaren",
+            "name": "McLaren"
+          }
+        ],
+        "position": "3",
+        "points": 410,
+        "starts": 24,
+        "wins": 7,
+        "podiums": 16,
+        "poles": 6
+      },
+      {
+        "year": 2024,
+        "teams": [
+          {
+            "id": "mclaren",
+            "name": "McLaren"
+          }
+        ],
+        "position": "4",
+        "points": 292,
+        "starts": 24,
+        "wins": 2,
+        "podiums": 8,
+        "poles": 0
+      },
+      {
+        "year": 2023,
+        "teams": [
+          {
+            "id": "mclaren",
+            "name": "McLaren"
+          }
+        ],
+        "position": "9",
+        "points": 97,
+        "starts": 22,
+        "wins": 0,
+        "podiums": 2,
+        "poles": 0
+      }
+    ]
+  },
+  {
+    "id": "kimi-antonelli",
+    "name": "Kimi Antonelli",
+    "flag": "🇮🇹",
+    "code": "ANT",
+    "number": "12",
+    "country": "Italy",
+    "born": "2006-08-25",
+    "died": null,
+    "birthplace": "Bologna, Italy",
+    "active": true,
+    "titles": [2026],
+    "stats": {
+      "starts": 47,
+      "wins": 10,
+      "podiums": 21,
+      "poles": 7,
+      "fastestLaps": 12,
+      "points": 592,
+      "sprintWins": 1
+    },
+    "firstRace": "2025 Australian Grand Prix",
+    "firstWin": "2026 Chinese Grand Prix",
+    "lastWin": "2026 Qatar Grand Prix",
+    "seasons": [
+      {
+        "year": 2026,
+        "teams": [
+          {
+            "id": "mercedes",
+            "name": "Mercedes"
+          }
+        ],
+        "position": "1",
+        "points": 442,
+        "starts": 23,
+        "wins": 10,
+        "podiums": 18,
+        "poles": 7
+      },
+      {
+        "year": 2025,
+        "teams": [
+          {
+            "id": "mercedes",
+            "name": "Mercedes"
+          }
+        ],
+        "position": "7",
+        "points": 150,
+        "starts": 24,
+        "wins": 0,
+        "podiums": 3,
+        "poles": 0
+      }
+    ]
+  },
+  {
+    "id": "george-russell",
+    "name": "George Russell",
+    "flag": "🇬🇧",
+    "code": "RUS",
+    "number": "63",
+    "country": "United Kingdom",
+    "born": "1998-02-15",
+    "died": null,
+    "birthplace": "King's Lynn, United Kingdom",
+    "active": true,
+    "titles": [],
+    "stats": {
+      "starts": 175,
+      "wins": 8,
+      "podiums": 33,
+      "poles": 13,
+      "fastestLaps": 13,
+      "points": 1327,
+      "sprintWins": 4
+    },
+    "firstRace": "2019 Australian Grand Prix",
+    "firstWin": "2022 São Paulo Grand Prix",
+    "lastWin": "2026 Azerbaijan Grand Prix",
+    "seasons": [
+      {
+        "year": 2026,
+        "teams": [
+          {
+            "id": "mercedes",
+            "name": "Mercedes"
+          }
+        ],
+        "position": "3",
+        "points": 294,
+        "starts": 23,
+        "wins": 3,
+        "podiums": 9,
+        "poles": 6
+      },
+      {
+        "year": 2025,
+        "teams": [
+          {
+            "id": "mercedes",
+            "name": "Mercedes"
+          }
+        ],
+        "position": "4",
+        "points": 319,
+        "starts": 24,
+        "wins": 2,
+        "podiums": 9,
+        "poles": 2
+      },
+      {
+        "year": 2024,
+        "teams": [
+          {
+            "id": "mercedes",
+            "name": "Mercedes"
+          }
+        ],
+        "position": "6",
+        "points": 245,
+        "starts": 24,
+        "wins": 2,
+        "podiums": 4,
+        "poles": 4
+      },
+      {
+        "year": 2023,
+        "teams": [
+          {
+            "id": "mercedes",
+            "name": "Mercedes"
+          }
+        ],
+        "position": "8",
+        "points": 175,
+        "starts": 22,
+        "wins": 0,
+        "podiums": 2,
+        "poles": 0
+      },
+      {
+        "year": 2022,
+        "teams": [
+          {
+            "id": "mercedes",
+            "name": "Mercedes"
+          }
+        ],
+        "position": "4",
+        "points": 275,
+        "starts": 22,
+        "wins": 1,
+        "podiums": 8,
+        "poles": 1
+      },
+      {
+        "year": 2021,
+        "teams": [
+          {
+            "id": "williams",
+            "name": "Williams"
+          }
+        ],
+        "position": "15",
+        "points": 16,
+        "starts": 22,
+        "wins": 0,
+        "podiums": 1,
+        "poles": 0
+      },
+      {
+        "year": 2020,
+        "teams": [
+          {
+            "id": "williams",
+            "name": "Williams"
+          },
+          {
+            "id": "mercedes",
+            "name": "Mercedes"
+          }
+        ],
+        "position": "18",
+        "points": 3,
+        "starts": 17,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 2019,
+        "teams": [
+          {
+            "id": "williams",
+            "name": "Williams"
+          }
+        ],
+        "position": "20",
+        "points": 0,
+        "starts": 21,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      }
+    ]
+  },
+  {
+    "id": "max-verstappen",
+    "name": "Max Verstappen",
+    "flag": "🇳🇱",
+    "code": "VER",
+    "number": "3",
+    "country": "Netherlands",
+    "born": "1997-09-30",
+    "died": null,
+    "birthplace": "Hasselt, Belgium",
+    "active": true,
+    "titles": [2021, 2022, 2023, 2024],
+    "stats": {
+      "starts": 256,
+      "wins": 76,
+      "podiums": 141,
+      "poles": 51,
+      "fastestLaps": 39,
+      "points": 3785.5,
+      "sprintWins": 14
+    },
+    "firstRace": "2015 Australian Grand Prix",
+    "firstWin": "2016 Spanish Grand Prix",
+    "lastWin": "2026 Abu Dhabi Grand Prix",
+    "seasons": [
+      {
+        "year": 2026,
+        "teams": [
+          {
+            "id": "red-bull",
+            "name": "Red Bull"
+          }
+        ],
+        "position": "2",
+        "points": 341,
+        "starts": 23,
+        "wins": 5,
+        "podiums": 14,
+        "poles": 3
+      },
+      {
+        "year": 2025,
+        "teams": [
+          {
+            "id": "red-bull",
+            "name": "Red Bull"
+          }
+        ],
+        "position": "2",
+        "points": 421,
+        "starts": 24,
+        "wins": 8,
+        "podiums": 15,
+        "poles": 8
+      },
+      {
+        "year": 2024,
+        "teams": [
+          {
+            "id": "red-bull",
+            "name": "Red Bull"
+          }
+        ],
+        "position": "1",
+        "points": 437,
+        "starts": 24,
+        "wins": 9,
+        "podiums": 14,
+        "poles": 8
+      },
+      {
+        "year": 2023,
+        "teams": [
+          {
+            "id": "red-bull",
+            "name": "Red Bull"
+          }
+        ],
+        "position": "1",
+        "points": 575,
+        "starts": 22,
+        "wins": 19,
+        "podiums": 21,
+        "poles": 12
+      },
+      {
+        "year": 2022,
+        "teams": [
+          {
+            "id": "red-bull",
+            "name": "Red Bull"
+          }
+        ],
+        "position": "1",
+        "points": 454,
+        "starts": 22,
+        "wins": 15,
+        "podiums": 17,
+        "poles": 7
+      },
+      {
+        "year": 2021,
+        "teams": [
+          {
+            "id": "red-bull",
+            "name": "Red Bull"
+          }
+        ],
+        "position": "1",
+        "points": 395.5,
+        "starts": 22,
+        "wins": 10,
+        "podiums": 18,
+        "poles": 10
+      },
+      {
+        "year": 2020,
+        "teams": [
+          {
+            "id": "red-bull",
+            "name": "Red Bull"
+          }
+        ],
+        "position": "3",
+        "points": 214,
+        "starts": 17,
+        "wins": 2,
+        "podiums": 11,
+        "poles": 1
+      },
+      {
+        "year": 2019,
+        "teams": [
+          {
+            "id": "red-bull",
+            "name": "Red Bull"
+          }
+        ],
+        "position": "3",
+        "points": 278,
+        "starts": 21,
+        "wins": 3,
+        "podiums": 9,
+        "poles": 2
+      },
+      {
+        "year": 2018,
+        "teams": [
+          {
+            "id": "red-bull",
+            "name": "Red Bull"
+          }
+        ],
+        "position": "4",
+        "points": 249,
+        "starts": 21,
+        "wins": 2,
+        "podiums": 11,
+        "poles": 0
+      },
+      {
+        "year": 2017,
+        "teams": [
+          {
+            "id": "red-bull",
+            "name": "Red Bull"
+          }
+        ],
+        "position": "6",
+        "points": 168,
+        "starts": 20,
+        "wins": 2,
+        "podiums": 4,
+        "poles": 0
+      },
+      {
+        "year": 2016,
+        "teams": [
+          {
+            "id": "toro-rosso",
+            "name": "Toro Rosso"
+          },
+          {
+            "id": "red-bull",
+            "name": "Red Bull"
+          }
+        ],
+        "position": "5",
+        "points": 204,
+        "starts": 21,
+        "wins": 1,
+        "podiums": 7,
+        "poles": 0
+      },
+      {
+        "year": 2015,
+        "teams": [
+          {
+            "id": "toro-rosso",
+            "name": "Toro Rosso"
+          }
+        ],
+        "position": "12",
+        "points": 49,
+        "starts": 19,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      }
+    ]
+  },
+  {
+    "id": "isack-hadjar",
+    "name": "Isack Hadjar",
+    "flag": "🇫🇷",
+    "code": "HAD",
+    "number": "6",
+    "country": "France",
+    "born": "2004-09-28",
+    "died": null,
+    "birthplace": "Paris, France",
+    "active": true,
+    "titles": [],
+    "stats": {
+      "starts": 44,
+      "wins": 0,
+      "podiums": 4,
+      "poles": 1,
+      "fastestLaps": 0,
+      "points": 181,
+      "sprintWins": 0
+    },
+    "firstRace": "2025 Australian Grand Prix",
+    "firstWin": null,
+    "lastWin": null,
+    "seasons": [
+      {
+        "year": 2026,
+        "teams": [
+          {
+            "id": "red-bull",
+            "name": "Red Bull"
+          }
+        ],
+        "position": "8",
+        "points": 130,
+        "starts": 20,
+        "wins": 0,
+        "podiums": 3,
+        "poles": 1
+      },
+      {
+        "year": 2025,
+        "teams": [
+          {
+            "id": "racing-bulls",
+            "name": "Racing Bulls"
+          }
+        ],
+        "position": "12",
+        "points": 51,
+        "starts": 24,
+        "wins": 0,
+        "podiums": 1,
+        "poles": 0
+      }
+    ]
+  },
+  {
+    "id": "charles-leclerc",
+    "name": "Charles Leclerc",
+    "flag": "🇲🇨",
+    "code": "LEC",
+    "number": "16",
+    "country": "Monaco",
+    "born": "1997-10-16",
+    "died": null,
+    "birthplace": "Monte Carlo, Monaco",
+    "active": true,
+    "titles": [],
+    "stats": {
+      "starts": 194,
+      "wins": 9,
+      "podiums": 56,
+      "poles": 27,
+      "fastestLaps": 15,
+      "points": 1934,
+      "sprintWins": 0
+    },
+    "firstRace": "2018 Australian Grand Prix",
+    "firstWin": "2019 Belgian Grand Prix",
+    "lastWin": "2026 British Grand Prix",
+    "seasons": [
+      {
+        "year": 2026,
+        "teams": [
+          {
+            "id": "ferrari",
+            "name": "Ferrari"
+          }
+        ],
+        "position": "6",
+        "points": 262,
+        "starts": 23,
+        "wins": 1,
+        "podiums": 6,
+        "poles": 0
+      },
+      {
+        "year": 2025,
+        "teams": [
+          {
+            "id": "ferrari",
+            "name": "Ferrari"
+          }
+        ],
+        "position": "5",
+        "points": 242,
+        "starts": 24,
+        "wins": 0,
+        "podiums": 7,
+        "poles": 1
+      },
+      {
+        "year": 2024,
+        "teams": [
+          {
+            "id": "ferrari",
+            "name": "Ferrari"
+          }
+        ],
+        "position": "3",
+        "points": 356,
+        "starts": 24,
+        "wins": 3,
+        "podiums": 13,
+        "poles": 3
+      },
+      {
+        "year": 2023,
+        "teams": [
+          {
+            "id": "ferrari",
+            "name": "Ferrari"
+          }
+        ],
+        "position": "5",
+        "points": 206,
+        "starts": 21,
+        "wins": 0,
+        "podiums": 6,
+        "poles": 5
+      },
+      {
+        "year": 2022,
+        "teams": [
+          {
+            "id": "ferrari",
+            "name": "Ferrari"
+          }
+        ],
+        "position": "2",
+        "points": 308,
+        "starts": 22,
+        "wins": 3,
+        "podiums": 11,
+        "poles": 9
+      },
+      {
+        "year": 2021,
+        "teams": [
+          {
+            "id": "ferrari",
+            "name": "Ferrari"
+          }
+        ],
+        "position": "7",
+        "points": 159,
+        "starts": 21,
+        "wins": 0,
+        "podiums": 1,
+        "poles": 2
+      },
+      {
+        "year": 2020,
+        "teams": [
+          {
+            "id": "ferrari",
+            "name": "Ferrari"
+          }
+        ],
+        "position": "8",
+        "points": 98,
+        "starts": 17,
+        "wins": 0,
+        "podiums": 2,
+        "poles": 0
+      },
+      {
+        "year": 2019,
+        "teams": [
+          {
+            "id": "ferrari",
+            "name": "Ferrari"
+          }
+        ],
+        "position": "4",
+        "points": 264,
+        "starts": 21,
+        "wins": 2,
+        "podiums": 10,
+        "poles": 7
+      },
+      {
+        "year": 2018,
+        "teams": [
+          {
+            "id": "sauber",
+            "name": "Sauber"
+          }
+        ],
+        "position": "13",
+        "points": 39,
+        "starts": 21,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      }
+    ]
+  },
+  {
+    "id": "lewis-hamilton",
+    "name": "Lewis Hamilton",
+    "flag": "🇬🇧",
+    "code": "HAM",
+    "number": "44",
+    "country": "United Kingdom",
+    "born": "1985-01-07",
+    "died": null,
+    "birthplace": "Stevenage, United Kingdom",
+    "active": true,
+    "titles": [2008, 2014, 2015, 2017, 2018, 2019, 2020],
+    "stats": {
+      "starts": 403,
+      "wins": 106,
+      "podiums": 209,
+      "poles": 105,
+      "fastestLaps": 70,
+      "points": 5301.5,
+      "sprintWins": 1
+    },
+    "firstRace": "2007 Australian Grand Prix",
+    "firstWin": "2007 Canadian Grand Prix",
+    "lastWin": "2026 Barcelona-Catalunya Grand Prix",
+    "seasons": [
+      {
+        "year": 2026,
+        "teams": [
+          {
+            "id": "ferrari",
+            "name": "Ferrari"
+          }
+        ],
+        "position": "5",
+        "points": 283,
+        "starts": 23,
+        "wins": 1,
+        "podiums": 7,
+        "poles": 1
+      },
+      {
+        "year": 2025,
+        "teams": [
+          {
+            "id": "ferrari",
+            "name": "Ferrari"
+          }
+        ],
+        "position": "6",
+        "points": 156,
+        "starts": 24,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 2024,
+        "teams": [
+          {
+            "id": "mercedes",
+            "name": "Mercedes"
+          }
+        ],
+        "position": "7",
+        "points": 223,
+        "starts": 24,
+        "wins": 2,
+        "podiums": 5,
+        "poles": 0
+      },
+      {
+        "year": 2023,
+        "teams": [
+          {
+            "id": "mercedes",
+            "name": "Mercedes"
+          }
+        ],
+        "position": "3",
+        "points": 234,
+        "starts": 22,
+        "wins": 0,
+        "podiums": 6,
+        "poles": 1
+      },
+      {
+        "year": 2022,
+        "teams": [
+          {
+            "id": "mercedes",
+            "name": "Mercedes"
+          }
+        ],
+        "position": "6",
+        "points": 240,
+        "starts": 22,
+        "wins": 0,
+        "podiums": 9,
+        "poles": 0
+      },
+      {
+        "year": 2021,
+        "teams": [
+          {
+            "id": "mercedes",
+            "name": "Mercedes"
+          }
+        ],
+        "position": "2",
+        "points": 387.5,
+        "starts": 22,
+        "wins": 8,
+        "podiums": 17,
+        "poles": 5
+      },
+      {
+        "year": 2020,
+        "teams": [
+          {
+            "id": "mercedes",
+            "name": "Mercedes"
+          }
+        ],
+        "position": "1",
+        "points": 347,
+        "starts": 16,
+        "wins": 11,
+        "podiums": 14,
+        "poles": 10
+      },
+      {
+        "year": 2019,
+        "teams": [
+          {
+            "id": "mercedes",
+            "name": "Mercedes"
+          }
+        ],
+        "position": "1",
+        "points": 413,
+        "starts": 21,
+        "wins": 11,
+        "podiums": 17,
+        "poles": 5
+      },
+      {
+        "year": 2018,
+        "teams": [
+          {
+            "id": "mercedes",
+            "name": "Mercedes"
+          }
+        ],
+        "position": "1",
+        "points": 408,
+        "starts": 21,
+        "wins": 11,
+        "podiums": 17,
+        "poles": 11
+      },
+      {
+        "year": 2017,
+        "teams": [
+          {
+            "id": "mercedes",
+            "name": "Mercedes"
+          }
+        ],
+        "position": "1",
+        "points": 363,
+        "starts": 20,
+        "wins": 9,
+        "podiums": 13,
+        "poles": 11
+      },
+      {
+        "year": 2016,
+        "teams": [
+          {
+            "id": "mercedes",
+            "name": "Mercedes"
+          }
+        ],
+        "position": "2",
+        "points": 380,
+        "starts": 21,
+        "wins": 10,
+        "podiums": 17,
+        "poles": 12
+      },
+      {
+        "year": 2015,
+        "teams": [
+          {
+            "id": "mercedes",
+            "name": "Mercedes"
+          }
+        ],
+        "position": "1",
+        "points": 381,
+        "starts": 19,
+        "wins": 10,
+        "podiums": 17,
+        "poles": 11
+      },
+      {
+        "year": 2014,
+        "teams": [
+          {
+            "id": "mercedes",
+            "name": "Mercedes"
+          }
+        ],
+        "position": "1",
+        "points": 384,
+        "starts": 19,
+        "wins": 11,
+        "podiums": 16,
+        "poles": 7
+      },
+      {
+        "year": 2013,
+        "teams": [
+          {
+            "id": "mercedes",
+            "name": "Mercedes"
+          }
+        ],
+        "position": "4",
+        "points": 189,
+        "starts": 19,
+        "wins": 1,
+        "podiums": 5,
+        "poles": 5
+      },
+      {
+        "year": 2012,
+        "teams": [
+          {
+            "id": "mclaren",
+            "name": "McLaren"
+          }
+        ],
+        "position": "4",
+        "points": 190,
+        "starts": 20,
+        "wins": 4,
+        "podiums": 7,
+        "poles": 7
+      },
+      {
+        "year": 2011,
+        "teams": [
+          {
+            "id": "mclaren",
+            "name": "McLaren"
+          }
+        ],
+        "position": "5",
+        "points": 227,
+        "starts": 19,
+        "wins": 3,
+        "podiums": 6,
+        "poles": 1
+      },
+      {
+        "year": 2010,
+        "teams": [
+          {
+            "id": "mclaren",
+            "name": "McLaren"
+          }
+        ],
+        "position": "4",
+        "points": 240,
+        "starts": 19,
+        "wins": 3,
+        "podiums": 9,
+        "poles": 1
+      },
+      {
+        "year": 2009,
+        "teams": [
+          {
+            "id": "mclaren",
+            "name": "McLaren"
+          }
+        ],
+        "position": "5",
+        "points": 49,
+        "starts": 17,
+        "wins": 2,
+        "podiums": 5,
+        "poles": 4
+      },
+      {
+        "year": 2008,
+        "teams": [
+          {
+            "id": "mclaren",
+            "name": "McLaren"
+          }
+        ],
+        "position": "1",
+        "points": 98,
+        "starts": 18,
+        "wins": 5,
+        "podiums": 10,
+        "poles": 7
+      },
+      {
+        "year": 2007,
+        "teams": [
+          {
+            "id": "mclaren",
+            "name": "McLaren"
+          }
+        ],
+        "position": "2",
+        "points": 109,
+        "starts": 17,
+        "wins": 4,
+        "podiums": 12,
+        "poles": 6
+      }
+    ]
+  },
+  {
+    "id": "alexander-albon",
+    "name": "Alexander Albon",
+    "flag": "🇹🇭",
+    "code": "ALB",
+    "number": "23",
+    "country": "Thailand",
+    "born": "1996-03-23",
+    "died": null,
+    "birthplace": "London, United Kingdom",
+    "active": true,
+    "titles": [],
+    "stats": {
+      "starts": 149,
+      "wins": 0,
+      "podiums": 2,
+      "poles": 0,
+      "fastestLaps": 1,
+      "points": 318,
+      "sprintWins": 0
+    },
+    "firstRace": "2019 Australian Grand Prix",
+    "firstWin": null,
+    "lastWin": null,
+    "seasons": [
+      {
+        "year": 2026,
+        "teams": [
+          {
+            "id": "williams",
+            "name": "Williams"
+          }
+        ],
+        "position": "19",
+        "points": 5,
+        "starts": 21,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 2025,
+        "teams": [
+          {
+            "id": "williams",
+            "name": "Williams"
+          }
+        ],
+        "position": "8",
+        "points": 73,
+        "starts": 24,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 2024,
+        "teams": [
+          {
+            "id": "williams",
+            "name": "Williams"
+          }
+        ],
+        "position": "16",
+        "points": 12,
+        "starts": 23,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 2023,
+        "teams": [
+          {
+            "id": "williams",
+            "name": "Williams"
+          }
+        ],
+        "position": "13",
+        "points": 27,
+        "starts": 22,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 2022,
+        "teams": [
+          {
+            "id": "williams",
+            "name": "Williams"
+          }
+        ],
+        "position": "19",
+        "points": 4,
+        "starts": 21,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 2020,
+        "teams": [
+          {
+            "id": "red-bull",
+            "name": "Red Bull"
+          }
+        ],
+        "position": "7",
+        "points": 105,
+        "starts": 17,
+        "wins": 0,
+        "podiums": 2,
+        "poles": 0
+      },
+      {
+        "year": 2019,
+        "teams": [
+          {
+            "id": "toro-rosso",
+            "name": "Toro Rosso"
+          },
+          {
+            "id": "red-bull",
+            "name": "Red Bull"
+          }
+        ],
+        "position": "8",
+        "points": 92,
+        "starts": 21,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      }
+    ]
+  },
+  {
+    "id": "carlos-sainz-jr",
+    "name": "Carlos Sainz Jr.",
+    "flag": "🇪🇸",
+    "code": "SAI",
+    "number": "55",
+    "country": "Spain",
+    "born": "1994-09-01",
+    "died": null,
+    "birthplace": "Madrid, Spain",
+    "active": true,
+    "titles": [],
+    "stats": {
+      "starts": 252,
+      "wins": 4,
+      "podiums": 29,
+      "poles": 6,
+      "fastestLaps": 4,
+      "points": 1347.5,
+      "sprintWins": 0
+    },
+    "firstRace": "2015 Australian Grand Prix",
+    "firstWin": "2022 British Grand Prix",
+    "lastWin": "2024 Mexican Grand Prix",
+    "seasons": [
+      {
+        "year": 2026,
+        "teams": [
+          {
+            "id": "williams",
+            "name": "Williams"
+          }
+        ],
+        "position": "16",
+        "points": 11,
+        "starts": 23,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 2025,
+        "teams": [
+          {
+            "id": "williams",
+            "name": "Williams"
+          }
+        ],
+        "position": "9",
+        "points": 64,
+        "starts": 23,
+        "wins": 0,
+        "podiums": 2,
+        "poles": 0
+      },
+      {
+        "year": 2024,
+        "teams": [
+          {
+            "id": "ferrari",
+            "name": "Ferrari"
+          }
+        ],
+        "position": "5",
+        "points": 290,
+        "starts": 23,
+        "wins": 2,
+        "podiums": 9,
+        "poles": 1
+      },
+      {
+        "year": 2023,
+        "teams": [
+          {
+            "id": "ferrari",
+            "name": "Ferrari"
+          }
+        ],
+        "position": "7",
+        "points": 200,
+        "starts": 21,
+        "wins": 1,
+        "podiums": 3,
+        "poles": 2
+      },
+      {
+        "year": 2022,
+        "teams": [
+          {
+            "id": "ferrari",
+            "name": "Ferrari"
+          }
+        ],
+        "position": "5",
+        "points": 246,
+        "starts": 22,
+        "wins": 1,
+        "podiums": 9,
+        "poles": 3
+      },
+      {
+        "year": 2021,
+        "teams": [
+          {
+            "id": "ferrari",
+            "name": "Ferrari"
+          }
+        ],
+        "position": "5",
+        "points": 164.5,
+        "starts": 22,
+        "wins": 0,
+        "podiums": 4,
+        "poles": 0
+      },
+      {
+        "year": 2020,
+        "teams": [
+          {
+            "id": "mclaren",
+            "name": "McLaren"
+          }
+        ],
+        "position": "6",
+        "points": 105,
+        "starts": 16,
+        "wins": 0,
+        "podiums": 1,
+        "poles": 0
+      },
+      {
+        "year": 2019,
+        "teams": [
+          {
+            "id": "mclaren",
+            "name": "McLaren"
+          }
+        ],
+        "position": "6",
+        "points": 96,
+        "starts": 21,
+        "wins": 0,
+        "podiums": 1,
+        "poles": 0
+      },
+      {
+        "year": 2018,
+        "teams": [
+          {
+            "id": "renault",
+            "name": "Renault"
+          }
+        ],
+        "position": "10",
+        "points": 53,
+        "starts": 21,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 2017,
+        "teams": [
+          {
+            "id": "toro-rosso",
+            "name": "Toro Rosso"
+          },
+          {
+            "id": "renault",
+            "name": "Renault"
+          }
+        ],
+        "position": "9",
+        "points": 54,
+        "starts": 20,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 2016,
+        "teams": [
+          {
+            "id": "toro-rosso",
+            "name": "Toro Rosso"
+          }
+        ],
+        "position": "12",
+        "points": 46,
+        "starts": 21,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 2015,
+        "teams": [
+          {
+            "id": "toro-rosso",
+            "name": "Toro Rosso"
+          }
+        ],
+        "position": "15",
+        "points": 18,
+        "starts": 19,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      }
+    ]
+  },
+  {
+    "id": "liam-lawson",
+    "name": "Liam Lawson",
+    "flag": "🇳🇿",
+    "code": "LAW",
+    "number": "30",
+    "country": "New Zealand",
+    "born": "2002-02-11",
+    "died": null,
+    "birthplace": "Hastings, New Zealand",
+    "active": true,
+    "titles": [],
+    "stats": {
+      "starts": 58,
+      "wins": 0,
+      "podiums": 0,
+      "poles": 0,
+      "fastestLaps": 1,
+      "points": 135,
+      "sprintWins": 0
+    },
+    "firstRace": "2023 Dutch Grand Prix",
+    "firstWin": null,
+    "lastWin": null,
+    "seasons": [
+      {
+        "year": 2026,
+        "teams": [
+          {
+            "id": "racing-bulls",
+            "name": "Racing Bulls"
+          },
+          {
+            "id": "red-bull",
+            "name": "Red Bull"
+          }
+        ],
+        "position": "9",
+        "points": 91,
+        "starts": 23,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 2025,
+        "teams": [
+          {
+            "id": "red-bull",
+            "name": "Red Bull"
+          },
+          {
+            "id": "racing-bulls",
+            "name": "Racing Bulls"
+          }
+        ],
+        "position": "14",
+        "points": 38,
+        "starts": 24,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 2024,
+        "teams": [
+          {
+            "id": "rb",
+            "name": "RB"
+          }
+        ],
+        "position": "21",
+        "points": 4,
+        "starts": 6,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 2023,
+        "teams": [
+          {
+            "id": "alphatauri",
+            "name": "AlphaTauri"
+          }
+        ],
+        "position": "20",
+        "points": 2,
+        "starts": 5,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      }
+    ]
+  },
+  {
+    "id": "arvid-lindblad",
+    "name": "Arvid Lindblad",
+    "flag": "🇬🇧",
+    "code": "LIN",
+    "number": "41",
+    "country": "United Kingdom",
+    "born": "2007-08-08",
+    "died": null,
+    "birthplace": "Virginia Water, United Kingdom",
+    "active": true,
+    "titles": [],
+    "stats": {
+      "starts": 22,
+      "wins": 0,
+      "podiums": 0,
+      "poles": 0,
+      "fastestLaps": 0,
+      "points": 38,
+      "sprintWins": 0
+    },
+    "firstRace": "2026 Australian Grand Prix",
+    "firstWin": null,
+    "lastWin": null,
+    "seasons": [
+      {
+        "year": 2026,
+        "teams": [
+          {
+            "id": "racing-bulls",
+            "name": "Racing Bulls"
+          }
+        ],
+        "position": "11",
+        "points": 38,
+        "starts": 22,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      }
+    ]
+  },
+  {
+    "id": "fernando-alonso",
+    "name": "Fernando Alonso",
+    "flag": "🇪🇸",
+    "code": "ALO",
+    "number": "14",
+    "country": "Spain",
+    "born": "1981-07-29",
+    "died": null,
+    "birthplace": "Oviedo, Spain",
+    "active": true,
+    "titles": [2005, 2006],
+    "stats": {
+      "starts": 449,
+      "wins": 32,
+      "podiums": 106,
+      "poles": 22,
+      "fastestLaps": 26,
+      "points": 2400,
+      "sprintWins": 0
+    },
+    "firstRace": "2001 Australian Grand Prix",
+    "firstWin": "2003 Hungarian Grand Prix",
+    "lastWin": "2013 Spanish Grand Prix",
+    "seasons": [
+      {
+        "year": 2026,
+        "teams": [
+          {
+            "id": "aston-martin",
+            "name": "Aston Martin"
+          }
+        ],
+        "position": "18",
+        "points": 7,
+        "starts": 23,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 2025,
+        "teams": [
+          {
+            "id": "aston-martin",
+            "name": "Aston Martin"
+          }
+        ],
+        "position": "10",
+        "points": 56,
+        "starts": 24,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 2024,
+        "teams": [
+          {
+            "id": "aston-martin",
+            "name": "Aston Martin"
+          }
+        ],
+        "position": "9",
+        "points": 70,
+        "starts": 24,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 2023,
+        "teams": [
+          {
+            "id": "aston-martin",
+            "name": "Aston Martin"
+          }
+        ],
+        "position": "4",
+        "points": 206,
+        "starts": 22,
+        "wins": 0,
+        "podiums": 8,
+        "poles": 0
+      },
+      {
+        "year": 2022,
+        "teams": [
+          {
+            "id": "alpine",
+            "name": "Alpine"
+          }
+        ],
+        "position": "9",
+        "points": 81,
+        "starts": 22,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 2021,
+        "teams": [
+          {
+            "id": "alpine",
+            "name": "Alpine"
+          }
+        ],
+        "position": "10",
+        "points": 81,
+        "starts": 22,
+        "wins": 0,
+        "podiums": 1,
+        "poles": 0
+      },
+      {
+        "year": 2018,
+        "teams": [
+          {
+            "id": "mclaren",
+            "name": "McLaren"
+          }
+        ],
+        "position": "11",
+        "points": 50,
+        "starts": 21,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 2017,
+        "teams": [
+          {
+            "id": "mclaren",
+            "name": "McLaren"
+          }
+        ],
+        "position": "15",
+        "points": 17,
+        "starts": 18,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 2016,
+        "teams": [
+          {
+            "id": "mclaren",
+            "name": "McLaren"
+          }
+        ],
+        "position": "10",
+        "points": 54,
+        "starts": 20,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 2015,
+        "teams": [
+          {
+            "id": "mclaren",
+            "name": "McLaren"
+          }
+        ],
+        "position": "17",
+        "points": 11,
+        "starts": 18,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 2014,
+        "teams": [
+          {
+            "id": "ferrari",
+            "name": "Ferrari"
+          }
+        ],
+        "position": "6",
+        "points": 161,
+        "starts": 19,
+        "wins": 0,
+        "podiums": 2,
+        "poles": 0
+      },
+      {
+        "year": 2013,
+        "teams": [
+          {
+            "id": "ferrari",
+            "name": "Ferrari"
+          }
+        ],
+        "position": "2",
+        "points": 242,
+        "starts": 19,
+        "wins": 2,
+        "podiums": 9,
+        "poles": 0
+      },
+      {
+        "year": 2012,
+        "teams": [
+          {
+            "id": "ferrari",
+            "name": "Ferrari"
+          }
+        ],
+        "position": "2",
+        "points": 278,
+        "starts": 20,
+        "wins": 3,
+        "podiums": 13,
+        "poles": 2
+      },
+      {
+        "year": 2011,
+        "teams": [
+          {
+            "id": "ferrari",
+            "name": "Ferrari"
+          }
+        ],
+        "position": "4",
+        "points": 257,
+        "starts": 19,
+        "wins": 1,
+        "podiums": 10,
+        "poles": 0
+      },
+      {
+        "year": 2010,
+        "teams": [
+          {
+            "id": "ferrari",
+            "name": "Ferrari"
+          }
+        ],
+        "position": "2",
+        "points": 252,
+        "starts": 19,
+        "wins": 5,
+        "podiums": 10,
+        "poles": 2
+      },
+      {
+        "year": 2009,
+        "teams": [
+          {
+            "id": "renault",
+            "name": "Renault"
+          }
+        ],
+        "position": "9",
+        "points": 26,
+        "starts": 17,
+        "wins": 0,
+        "podiums": 1,
+        "poles": 1
+      },
+      {
+        "year": 2008,
+        "teams": [
+          {
+            "id": "renault",
+            "name": "Renault"
+          }
+        ],
+        "position": "5",
+        "points": 61,
+        "starts": 18,
+        "wins": 2,
+        "podiums": 3,
+        "poles": 0
+      },
+      {
+        "year": 2007,
+        "teams": [
+          {
+            "id": "mclaren",
+            "name": "McLaren"
+          }
+        ],
+        "position": "3",
+        "points": 109,
+        "starts": 17,
+        "wins": 4,
+        "podiums": 12,
+        "poles": 2
+      },
+      {
+        "year": 2006,
+        "teams": [
+          {
+            "id": "renault",
+            "name": "Renault"
+          }
+        ],
+        "position": "1",
+        "points": 134,
+        "starts": 18,
+        "wins": 7,
+        "podiums": 14,
+        "poles": 6
+      },
+      {
+        "year": 2005,
+        "teams": [
+          {
+            "id": "renault",
+            "name": "Renault"
+          }
+        ],
+        "position": "1",
+        "points": 133,
+        "starts": 18,
+        "wins": 7,
+        "podiums": 15,
+        "poles": 6
+      },
+      {
+        "year": 2004,
+        "teams": [
+          {
+            "id": "renault",
+            "name": "Renault"
+          }
+        ],
+        "position": "4",
+        "points": 59,
+        "starts": 18,
+        "wins": 0,
+        "podiums": 4,
+        "poles": 1
+      },
+      {
+        "year": 2003,
+        "teams": [
+          {
+            "id": "renault",
+            "name": "Renault"
+          }
+        ],
+        "position": "6",
+        "points": 55,
+        "starts": 16,
+        "wins": 1,
+        "podiums": 4,
+        "poles": 2
+      },
+      {
+        "year": 2001,
+        "teams": [
+          {
+            "id": "minardi",
+            "name": "Minardi"
+          }
+        ],
+        "position": "23",
+        "points": 0,
+        "starts": 17,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      }
+    ]
+  },
+  {
+    "id": "lance-stroll",
+    "name": "Lance Stroll",
+    "flag": "🇨🇦",
+    "code": "STR",
+    "number": "18",
+    "country": "Canada",
+    "born": "1998-10-29",
+    "died": null,
+    "birthplace": "Montreal, Canada",
+    "active": true,
+    "titles": [],
+    "stats": {
+      "starts": 212,
+      "wins": 0,
+      "podiums": 3,
+      "poles": 1,
+      "fastestLaps": 0,
+      "points": 325,
+      "sprintWins": 0
+    },
+    "firstRace": "2017 Australian Grand Prix",
+    "firstWin": null,
+    "lastWin": null,
+    "seasons": [
+      {
+        "year": 2026,
+        "teams": [
+          {
+            "id": "aston-martin",
+            "name": "Aston Martin"
+          }
+        ],
+        "position": "22",
+        "points": 0,
+        "starts": 23,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 2025,
+        "teams": [
+          {
+            "id": "aston-martin",
+            "name": "Aston Martin"
+          }
+        ],
+        "position": "16",
+        "points": 33,
+        "starts": 23,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 2024,
+        "teams": [
+          {
+            "id": "aston-martin",
+            "name": "Aston Martin"
+          }
+        ],
+        "position": "13",
+        "points": 24,
+        "starts": 23,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 2023,
+        "teams": [
+          {
+            "id": "aston-martin",
+            "name": "Aston Martin"
+          }
+        ],
+        "position": "10",
+        "points": 74,
+        "starts": 21,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 2022,
+        "teams": [
+          {
+            "id": "aston-martin",
+            "name": "Aston Martin"
+          }
+        ],
+        "position": "15",
+        "points": 18,
+        "starts": 22,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 2021,
+        "teams": [
+          {
+            "id": "aston-martin",
+            "name": "Aston Martin"
+          }
+        ],
+        "position": "13",
+        "points": 34,
+        "starts": 22,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 2020,
+        "teams": [
+          {
+            "id": "racing-point",
+            "name": "Racing Point"
+          }
+        ],
+        "position": "11",
+        "points": 75,
+        "starts": 16,
+        "wins": 0,
+        "podiums": 2,
+        "poles": 1
+      },
+      {
+        "year": 2019,
+        "teams": [
+          {
+            "id": "racing-point",
+            "name": "Racing Point"
+          }
+        ],
+        "position": "15",
+        "points": 21,
+        "starts": 21,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 2018,
+        "teams": [
+          {
+            "id": "williams",
+            "name": "Williams"
+          }
+        ],
+        "position": "18",
+        "points": 6,
+        "starts": 21,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 2017,
+        "teams": [
+          {
+            "id": "williams",
+            "name": "Williams"
+          }
+        ],
+        "position": "12",
+        "points": 40,
+        "starts": 20,
+        "wins": 0,
+        "podiums": 1,
+        "poles": 0
+      }
+    ]
+  },
+  {
+    "id": "oliver-bearman",
+    "name": "Oliver Bearman",
+    "flag": "🇬🇧",
+    "code": "BEA",
+    "number": "87",
+    "country": "United Kingdom",
+    "born": "2005-05-08",
+    "died": null,
+    "birthplace": "Havering, United Kingdom",
+    "active": true,
+    "titles": [],
+    "stats": {
+      "starts": 50,
+      "wins": 0,
+      "podiums": 0,
+      "poles": 0,
+      "fastestLaps": 0,
+      "points": 72,
+      "sprintWins": 0
+    },
+    "firstRace": "2024 Saudi Arabian Grand Prix",
+    "firstWin": null,
+    "lastWin": null,
+    "seasons": [
+      {
+        "year": 2026,
+        "teams": [
+          {
+            "id": "haas",
+            "name": "Haas"
+          }
+        ],
+        "position": "13",
+        "points": 24,
+        "starts": 23,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 2025,
+        "teams": [
+          {
+            "id": "haas",
+            "name": "Haas"
+          }
+        ],
+        "position": "13",
+        "points": 41,
+        "starts": 24,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 2024,
+        "teams": [
+          {
+            "id": "ferrari",
+            "name": "Ferrari"
+          },
+          {
+            "id": "haas",
+            "name": "Haas"
+          }
+        ],
+        "position": "18",
+        "points": 7,
+        "starts": 3,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      }
+    ]
+  },
+  {
+    "id": "rafael-camara",
+    "name": "Rafael Câmara",
+    "flag": "🇧🇷",
+    "code": "CAM",
+    "number": "50",
+    "country": "Brazil",
+    "born": "2005-05-05",
+    "died": null,
+    "birthplace": "Recife, Brazil",
+    "active": true,
+    "titles": [],
+    "stats": {
+      "starts": 4,
+      "wins": 0,
+      "podiums": 0,
+      "poles": 0,
+      "fastestLaps": 0,
+      "points": 0,
+      "sprintWins": 0
+    },
+    "firstRace": "2026 São Paulo Grand Prix",
+    "firstWin": null,
+    "lastWin": null,
+    "seasons": [
+      {
+        "year": 2026,
+        "teams": [
+          {
+            "id": "haas",
+            "name": "Haas"
+          }
+        ],
+        "position": "25",
+        "points": 0,
+        "starts": 4,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      }
+    ]
+  },
+  {
+    "id": "nico-hulkenberg",
+    "name": "Nico Hülkenberg",
+    "flag": "🇩🇪",
+    "code": "HUL",
+    "number": "27",
+    "country": "Germany",
+    "born": "1987-08-19",
+    "died": null,
+    "birthplace": "Emmerich am Rhein, Germany",
+    "active": true,
+    "titles": [],
+    "stats": {
+      "starts": 272,
+      "wins": 0,
+      "podiums": 1,
+      "poles": 1,
+      "fastestLaps": 2,
+      "points": 636,
+      "sprintWins": 0
+    },
+    "firstRace": "2010 Bahrain Grand Prix",
+    "firstWin": null,
+    "lastWin": null,
+    "seasons": [
+      {
+        "year": 2026,
+        "teams": [
+          {
+            "id": "audi",
+            "name": "Audi"
+          }
+        ],
+        "position": "15",
+        "points": 14,
+        "starts": 22,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 2025,
+        "teams": [
+          {
+            "id": "kick-sauber",
+            "name": "Kick Sauber"
+          }
+        ],
+        "position": "11",
+        "points": 51,
+        "starts": 23,
+        "wins": 0,
+        "podiums": 1,
+        "poles": 0
+      },
+      {
+        "year": 2024,
+        "teams": [
+          {
+            "id": "haas",
+            "name": "Haas"
+          }
+        ],
+        "position": "11",
+        "points": 41,
+        "starts": 24,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 2023,
+        "teams": [
+          {
+            "id": "haas",
+            "name": "Haas"
+          }
+        ],
+        "position": "16",
+        "points": 9,
+        "starts": 22,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 2022,
+        "teams": [
+          {
+            "id": "aston-martin",
+            "name": "Aston Martin"
+          }
+        ],
+        "position": "22",
+        "points": 0,
+        "starts": 2,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 2020,
+        "teams": [
+          {
+            "id": "racing-point",
+            "name": "Racing Point"
+          }
+        ],
+        "position": "15",
+        "points": 10,
+        "starts": 2,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 2019,
+        "teams": [
+          {
+            "id": "renault",
+            "name": "Renault"
+          }
+        ],
+        "position": "14",
+        "points": 37,
+        "starts": 21,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 2018,
+        "teams": [
+          {
+            "id": "renault",
+            "name": "Renault"
+          }
+        ],
+        "position": "7",
+        "points": 69,
+        "starts": 21,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 2017,
+        "teams": [
+          {
+            "id": "renault",
+            "name": "Renault"
+          }
+        ],
+        "position": "10",
+        "points": 43,
+        "starts": 20,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 2016,
+        "teams": [
+          {
+            "id": "force-india",
+            "name": "Force India"
+          }
+        ],
+        "position": "9",
+        "points": 72,
+        "starts": 21,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 2015,
+        "teams": [
+          {
+            "id": "force-india",
+            "name": "Force India"
+          }
+        ],
+        "position": "10",
+        "points": 58,
+        "starts": 18,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 2014,
+        "teams": [
+          {
+            "id": "force-india",
+            "name": "Force India"
+          }
+        ],
+        "position": "9",
+        "points": 96,
+        "starts": 19,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 2013,
+        "teams": [
+          {
+            "id": "sauber",
+            "name": "Sauber"
+          }
+        ],
+        "position": "10",
+        "points": 51,
+        "starts": 18,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 2012,
+        "teams": [
+          {
+            "id": "force-india",
+            "name": "Force India"
+          }
+        ],
+        "position": "11",
+        "points": 63,
+        "starts": 20,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 2010,
+        "teams": [
+          {
+            "id": "williams",
+            "name": "Williams"
+          }
+        ],
+        "position": "14",
+        "points": 22,
+        "starts": 19,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 1
+      }
+    ]
+  },
+  {
+    "id": "gabriel-bortoleto",
+    "name": "Gabriel Bortoleto",
+    "flag": "🇧🇷",
+    "code": "BOR",
+    "number": "5",
+    "country": "Brazil",
+    "born": "2004-10-14",
+    "died": null,
+    "birthplace": "Osasco, Brazil",
+    "active": true,
+    "titles": [],
+    "stats": {
+      "starts": 46,
+      "wins": 0,
+      "podiums": 0,
+      "poles": 0,
+      "fastestLaps": 0,
+      "points": 34,
+      "sprintWins": 0
+    },
+    "firstRace": "2025 Australian Grand Prix",
+    "firstWin": null,
+    "lastWin": null,
+    "seasons": [
+      {
+        "year": 2026,
+        "teams": [
+          {
+            "id": "audi",
+            "name": "Audi"
+          }
+        ],
+        "position": "14",
+        "points": 15,
+        "starts": 22,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 2025,
+        "teams": [
+          {
+            "id": "kick-sauber",
+            "name": "Kick Sauber"
+          }
+        ],
+        "position": "19",
+        "points": 19,
+        "starts": 24,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      }
+    ]
+  },
+  {
+    "id": "pierre-gasly",
+    "name": "Pierre Gasly",
+    "flag": "🇫🇷",
+    "code": "GAS",
+    "number": "10",
+    "country": "France",
+    "born": "1996-02-07",
+    "died": null,
+    "birthplace": "Rouen, France",
+    "active": true,
+    "titles": [],
+    "stats": {
+      "starts": 200,
+      "wins": 1,
+      "podiums": 5,
+      "poles": 1,
+      "fastestLaps": 3,
+      "points": 512,
+      "sprintWins": 0
+    },
+    "firstRace": "2017 Malaysian Grand Prix",
+    "firstWin": "2020 Italian Grand Prix",
+    "lastWin": null,
+    "seasons": [
+      {
+        "year": 2026,
+        "teams": [
+          {
+            "id": "alpine",
+            "name": "Alpine"
+          }
+        ],
+        "position": "10",
+        "points": 54,
+        "starts": 23,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 1
+      },
+      {
+        "year": 2025,
+        "teams": [
+          {
+            "id": "alpine",
+            "name": "Alpine"
+          }
+        ],
+        "position": "18",
+        "points": 22,
+        "starts": 24,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 2024,
+        "teams": [
+          {
+            "id": "alpine",
+            "name": "Alpine"
+          }
+        ],
+        "position": "10",
+        "points": 42,
+        "starts": 23,
+        "wins": 0,
+        "podiums": 1,
+        "poles": 0
+      },
+      {
+        "year": 2023,
+        "teams": [
+          {
+            "id": "alpine",
+            "name": "Alpine"
+          }
+        ],
+        "position": "11",
+        "points": 62,
+        "starts": 22,
+        "wins": 0,
+        "podiums": 1,
+        "poles": 0
+      },
+      {
+        "year": 2022,
+        "teams": [
+          {
+            "id": "alphatauri",
+            "name": "AlphaTauri"
+          }
+        ],
+        "position": "14",
+        "points": 23,
+        "starts": 22,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 2021,
+        "teams": [
+          {
+            "id": "alphatauri",
+            "name": "AlphaTauri"
+          }
+        ],
+        "position": "9",
+        "points": 110,
+        "starts": 22,
+        "wins": 0,
+        "podiums": 1,
+        "poles": 0
+      },
+      {
+        "year": 2020,
+        "teams": [
+          {
+            "id": "alphatauri",
+            "name": "AlphaTauri"
+          }
+        ],
+        "position": "10",
+        "points": 75,
+        "starts": 17,
+        "wins": 1,
+        "podiums": 1,
+        "poles": 0
+      },
+      {
+        "year": 2019,
+        "teams": [
+          {
+            "id": "red-bull",
+            "name": "Red Bull"
+          },
+          {
+            "id": "toro-rosso",
+            "name": "Toro Rosso"
+          }
+        ],
+        "position": "7",
+        "points": 95,
+        "starts": 21,
+        "wins": 0,
+        "podiums": 1,
+        "poles": 0
+      },
+      {
+        "year": 2018,
+        "teams": [
+          {
+            "id": "toro-rosso",
+            "name": "Toro Rosso"
+          }
+        ],
+        "position": "15",
+        "points": 29,
+        "starts": 21,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 2017,
+        "teams": [
+          {
+            "id": "toro-rosso",
+            "name": "Toro Rosso"
+          }
+        ],
+        "position": "21",
+        "points": 0,
+        "starts": 5,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      }
+    ]
+  },
+  {
+    "id": "franco-colapinto",
+    "name": "Franco Colapinto",
+    "flag": "🇦🇷",
+    "code": "COL",
+    "number": "43",
+    "country": "Argentina",
+    "born": "2003-05-27",
+    "died": null,
+    "birthplace": "Pilar, Argentina",
+    "active": true,
+    "titles": [],
+    "stats": {
+      "starts": 49,
+      "wins": 0,
+      "podiums": 0,
+      "poles": 0,
+      "fastestLaps": 0,
+      "points": 40,
+      "sprintWins": 0
+    },
+    "firstRace": "2024 Italian Grand Prix",
+    "firstWin": null,
+    "lastWin": null,
+    "seasons": [
+      {
+        "year": 2026,
+        "teams": [
+          {
+            "id": "alpine",
+            "name": "Alpine"
+          }
+        ],
+        "position": "12",
+        "points": 35,
+        "starts": 23,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 2025,
+        "teams": [
+          {
+            "id": "alpine",
+            "name": "Alpine"
+          }
+        ],
+        "position": "20",
+        "points": 0,
+        "starts": 17,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 2024,
+        "teams": [
+          {
+            "id": "williams",
+            "name": "Williams"
+          }
+        ],
+        "position": "19",
+        "points": 5,
+        "starts": 9,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      }
+    ]
+  },
+  {
+    "id": "sergio-perez",
+    "name": "Sergio Pérez",
+    "flag": "🇲🇽",
+    "code": "PER",
+    "number": "11",
+    "country": "Mexico",
+    "born": "1990-01-26",
+    "died": null,
+    "birthplace": "Guadalajara, Mexico",
+    "active": true,
+    "titles": [],
+    "stats": {
+      "starts": 304,
+      "wins": 6,
+      "podiums": 39,
+      "poles": 3,
+      "fastestLaps": 12,
+      "points": 1638,
+      "sprintWins": 1
+    },
+    "firstRace": "2011 Australian Grand Prix",
+    "firstWin": "2020 Sakhir Grand Prix",
+    "lastWin": "2023 Azerbaijan Grand Prix",
+    "seasons": [
+      {
+        "year": 2026,
+        "teams": [
+          {
+            "id": "cadillac",
+            "name": "Cadillac"
+          }
+        ],
+        "position": "24",
+        "points": 0,
+        "starts": 23,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 2024,
+        "teams": [
+          {
+            "id": "red-bull",
+            "name": "Red Bull"
+          }
+        ],
+        "position": "8",
+        "points": 152,
+        "starts": 24,
+        "wins": 0,
+        "podiums": 4,
+        "poles": 0
+      },
+      {
+        "year": 2023,
+        "teams": [
+          {
+            "id": "red-bull",
+            "name": "Red Bull"
+          }
+        ],
+        "position": "2",
+        "points": 285,
+        "starts": 22,
+        "wins": 2,
+        "podiums": 9,
+        "poles": 2
+      },
+      {
+        "year": 2022,
+        "teams": [
+          {
+            "id": "red-bull",
+            "name": "Red Bull"
+          }
+        ],
+        "position": "3",
+        "points": 305,
+        "starts": 22,
+        "wins": 2,
+        "podiums": 11,
+        "poles": 1
+      },
+      {
+        "year": 2021,
+        "teams": [
+          {
+            "id": "red-bull",
+            "name": "Red Bull"
+          }
+        ],
+        "position": "4",
+        "points": 190,
+        "starts": 22,
+        "wins": 1,
+        "podiums": 5,
+        "poles": 0
+      },
+      {
+        "year": 2020,
+        "teams": [
+          {
+            "id": "racing-point",
+            "name": "Racing Point"
+          }
+        ],
+        "position": "4",
+        "points": 125,
+        "starts": 15,
+        "wins": 1,
+        "podiums": 2,
+        "poles": 0
+      },
+      {
+        "year": 2019,
+        "teams": [
+          {
+            "id": "racing-point",
+            "name": "Racing Point"
+          }
+        ],
+        "position": "10",
+        "points": 52,
+        "starts": 21,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 2018,
+        "teams": [
+          {
+            "id": "force-india",
+            "name": "Force India"
+          }
+        ],
+        "position": "8",
+        "points": 62,
+        "starts": 21,
+        "wins": 0,
+        "podiums": 1,
+        "poles": 0
+      },
+      {
+        "year": 2017,
+        "teams": [
+          {
+            "id": "force-india",
+            "name": "Force India"
+          }
+        ],
+        "position": "7",
+        "points": 100,
+        "starts": 20,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 2016,
+        "teams": [
+          {
+            "id": "force-india",
+            "name": "Force India"
+          }
+        ],
+        "position": "7",
+        "points": 101,
+        "starts": 21,
+        "wins": 0,
+        "podiums": 2,
+        "poles": 0
+      },
+      {
+        "year": 2015,
+        "teams": [
+          {
+            "id": "force-india",
+            "name": "Force India"
+          }
+        ],
+        "position": "9",
+        "points": 78,
+        "starts": 19,
+        "wins": 0,
+        "podiums": 1,
+        "poles": 0
+      },
+      {
+        "year": 2014,
+        "teams": [
+          {
+            "id": "force-india",
+            "name": "Force India"
+          }
+        ],
+        "position": "10",
+        "points": 59,
+        "starts": 18,
+        "wins": 0,
+        "podiums": 1,
+        "poles": 0
+      },
+      {
+        "year": 2013,
+        "teams": [
+          {
+            "id": "mclaren",
+            "name": "McLaren"
+          }
+        ],
+        "position": "11",
+        "points": 49,
+        "starts": 19,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 2012,
+        "teams": [
+          {
+            "id": "sauber",
+            "name": "Sauber"
+          }
+        ],
+        "position": "10",
+        "points": 66,
+        "starts": 20,
+        "wins": 0,
+        "podiums": 3,
+        "poles": 0
+      },
+      {
+        "year": 2011,
+        "teams": [
+          {
+            "id": "sauber",
+            "name": "Sauber"
+          }
+        ],
+        "position": "16",
+        "points": 14,
+        "starts": 17,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      }
+    ]
+  },
+  {
+    "id": "valtteri-bottas",
+    "name": "Valtteri Bottas",
+    "flag": "🇫🇮",
+    "code": "BOT",
+    "number": "77",
+    "country": "Finland",
+    "born": "1989-08-28",
+    "died": null,
+    "birthplace": "Nastola, Finland",
+    "active": true,
+    "titles": [],
+    "stats": {
+      "starts": 268,
+      "wins": 10,
+      "podiums": 67,
+      "poles": 20,
+      "fastestLaps": 19,
+      "points": 1797,
+      "sprintWins": 2
+    },
+    "firstRace": "2013 Australian Grand Prix",
+    "firstWin": "2017 Russian Grand Prix",
+    "lastWin": "2021 Turkish Grand Prix",
+    "seasons": [
+      {
+        "year": 2026,
+        "teams": [
+          {
+            "id": "cadillac",
+            "name": "Cadillac"
+          }
+        ],
+        "position": "23",
+        "points": 0,
+        "starts": 22,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 2024,
+        "teams": [
+          {
+            "id": "kick-sauber",
+            "name": "Kick Sauber"
+          }
+        ],
+        "position": "22",
+        "points": 0,
+        "starts": 24,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 2023,
+        "teams": [
+          {
+            "id": "alfa-romeo",
+            "name": "Alfa Romeo"
+          }
+        ],
+        "position": "15",
+        "points": 10,
+        "starts": 22,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 2022,
+        "teams": [
+          {
+            "id": "alfa-romeo",
+            "name": "Alfa Romeo"
+          }
+        ],
+        "position": "10",
+        "points": 49,
+        "starts": 22,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 2021,
+        "teams": [
+          {
+            "id": "mercedes",
+            "name": "Mercedes"
+          }
+        ],
+        "position": "3",
+        "points": 226,
+        "starts": 22,
+        "wins": 1,
+        "podiums": 11,
+        "poles": 4
+      },
+      {
+        "year": 2020,
+        "teams": [
+          {
+            "id": "mercedes",
+            "name": "Mercedes"
+          }
+        ],
+        "position": "2",
+        "points": 223,
+        "starts": 17,
+        "wins": 2,
+        "podiums": 11,
+        "poles": 5
+      },
+      {
+        "year": 2019,
+        "teams": [
+          {
+            "id": "mercedes",
+            "name": "Mercedes"
+          }
+        ],
+        "position": "2",
+        "points": 326,
+        "starts": 21,
+        "wins": 4,
+        "podiums": 15,
+        "poles": 5
+      },
+      {
+        "year": 2018,
+        "teams": [
+          {
+            "id": "mercedes",
+            "name": "Mercedes"
+          }
+        ],
+        "position": "5",
+        "points": 247,
+        "starts": 21,
+        "wins": 0,
+        "podiums": 8,
+        "poles": 2
+      },
+      {
+        "year": 2017,
+        "teams": [
+          {
+            "id": "mercedes",
+            "name": "Mercedes"
+          }
+        ],
+        "position": "3",
+        "points": 305,
+        "starts": 20,
+        "wins": 3,
+        "podiums": 13,
+        "poles": 4
+      },
+      {
+        "year": 2016,
+        "teams": [
+          {
+            "id": "williams",
+            "name": "Williams"
+          }
+        ],
+        "position": "8",
+        "points": 85,
+        "starts": 21,
+        "wins": 0,
+        "podiums": 1,
+        "poles": 0
+      },
+      {
+        "year": 2015,
+        "teams": [
+          {
+            "id": "williams",
+            "name": "Williams"
+          }
+        ],
+        "position": "5",
+        "points": 136,
+        "starts": 18,
+        "wins": 0,
+        "podiums": 2,
+        "poles": 0
+      },
+      {
+        "year": 2014,
+        "teams": [
+          {
+            "id": "williams",
+            "name": "Williams"
+          }
+        ],
+        "position": "4",
+        "points": 186,
+        "starts": 19,
+        "wins": 0,
+        "podiums": 6,
+        "poles": 0
+      },
+      {
+        "year": 2013,
+        "teams": [
+          {
+            "id": "williams",
+            "name": "Williams"
+          }
+        ],
+        "position": "17",
+        "points": 4,
+        "starts": 19,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      }
+    ]
+  },
+  {
+    "id": "michael-schumacher",
+    "name": "Michael Schumacher",
+    "flag": "🇩🇪",
+    "code": "MSC",
+    "number": null,
+    "country": "Germany",
+    "born": "1969-01-03",
+    "died": null,
+    "birthplace": "Hürth, Germany",
+    "active": false,
+    "titles": [1994, 1995, 2000, 2001, 2002, 2003, 2004],
+    "stats": {
+      "starts": 306,
+      "wins": 91,
+      "podiums": 155,
+      "poles": 68,
+      "fastestLaps": 77,
+      "points": 1566,
+      "sprintWins": 0
+    },
+    "firstRace": "1991 Belgian Grand Prix",
+    "firstWin": "1992 Belgian Grand Prix",
+    "lastWin": "2006 Chinese Grand Prix",
+    "seasons": [
+      {
+        "year": 2012,
+        "teams": [
+          {
+            "id": "mercedes",
+            "name": "Mercedes"
+          }
+        ],
+        "position": "13",
+        "points": 49,
+        "starts": 20,
+        "wins": 0,
+        "podiums": 1,
+        "poles": 0
+      },
+      {
+        "year": 2011,
+        "teams": [
+          {
+            "id": "mercedes",
+            "name": "Mercedes"
+          }
+        ],
+        "position": "8",
+        "points": 76,
+        "starts": 19,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 2010,
+        "teams": [
+          {
+            "id": "mercedes",
+            "name": "Mercedes"
+          }
+        ],
+        "position": "9",
+        "points": 72,
+        "starts": 19,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 2006,
+        "teams": [
+          {
+            "id": "ferrari",
+            "name": "Ferrari"
+          }
+        ],
+        "position": "2",
+        "points": 121,
+        "starts": 18,
+        "wins": 7,
+        "podiums": 12,
+        "poles": 4
+      },
+      {
+        "year": 2005,
+        "teams": [
+          {
+            "id": "ferrari",
+            "name": "Ferrari"
+          }
+        ],
+        "position": "3",
+        "points": 62,
+        "starts": 19,
+        "wins": 1,
+        "podiums": 5,
+        "poles": 1
+      },
+      {
+        "year": 2004,
+        "teams": [
+          {
+            "id": "ferrari",
+            "name": "Ferrari"
+          }
+        ],
+        "position": "1",
+        "points": 148,
+        "starts": 18,
+        "wins": 13,
+        "podiums": 15,
+        "poles": 8
+      },
+      {
+        "year": 2003,
+        "teams": [
+          {
+            "id": "ferrari",
+            "name": "Ferrari"
+          }
+        ],
+        "position": "1",
+        "points": 93,
+        "starts": 16,
+        "wins": 6,
+        "podiums": 8,
+        "poles": 5
+      },
+      {
+        "year": 2002,
+        "teams": [
+          {
+            "id": "ferrari",
+            "name": "Ferrari"
+          }
+        ],
+        "position": "1",
+        "points": 144,
+        "starts": 17,
+        "wins": 11,
+        "podiums": 17,
+        "poles": 7
+      },
+      {
+        "year": 2001,
+        "teams": [
+          {
+            "id": "ferrari",
+            "name": "Ferrari"
+          }
+        ],
+        "position": "1",
+        "points": 123,
+        "starts": 17,
+        "wins": 9,
+        "podiums": 14,
+        "poles": 11
+      },
+      {
+        "year": 2000,
+        "teams": [
+          {
+            "id": "ferrari",
+            "name": "Ferrari"
+          }
+        ],
+        "position": "1",
+        "points": 108,
+        "starts": 17,
+        "wins": 9,
+        "podiums": 12,
+        "poles": 9
+      },
+      {
+        "year": 1999,
+        "teams": [
+          {
+            "id": "ferrari",
+            "name": "Ferrari"
+          }
+        ],
+        "position": "5",
+        "points": 44,
+        "starts": 9,
+        "wins": 2,
+        "podiums": 6,
+        "poles": 3
+      },
+      {
+        "year": 1998,
+        "teams": [
+          {
+            "id": "ferrari",
+            "name": "Ferrari"
+          }
+        ],
+        "position": "2",
+        "points": 86,
+        "starts": 16,
+        "wins": 6,
+        "podiums": 11,
+        "poles": 3
+      },
+      {
+        "year": 1997,
+        "teams": [
+          {
+            "id": "ferrari",
+            "name": "Ferrari"
+          }
+        ],
+        "position": "DSQ",
+        "points": 78,
+        "starts": 17,
+        "wins": 5,
+        "podiums": 8,
+        "poles": 3
+      },
+      {
+        "year": 1996,
+        "teams": [
+          {
+            "id": "ferrari",
+            "name": "Ferrari"
+          }
+        ],
+        "position": "3",
+        "points": 59,
+        "starts": 15,
+        "wins": 3,
+        "podiums": 8,
+        "poles": 4
+      },
+      {
+        "year": 1995,
+        "teams": [
+          {
+            "id": "benetton",
+            "name": "Benetton"
+          }
+        ],
+        "position": "1",
+        "points": 102,
+        "starts": 17,
+        "wins": 9,
+        "podiums": 11,
+        "poles": 4
+      },
+      {
+        "year": 1994,
+        "teams": [
+          {
+            "id": "benetton",
+            "name": "Benetton"
+          }
+        ],
+        "position": "1",
+        "points": 92,
+        "starts": 14,
+        "wins": 8,
+        "podiums": 10,
+        "poles": 6
+      },
+      {
+        "year": 1993,
+        "teams": [
+          {
+            "id": "benetton",
+            "name": "Benetton"
+          }
+        ],
+        "position": "4",
+        "points": 52,
+        "starts": 16,
+        "wins": 1,
+        "podiums": 9,
+        "poles": 0
+      },
+      {
+        "year": 1992,
+        "teams": [
+          {
+            "id": "benetton",
+            "name": "Benetton"
+          }
+        ],
+        "position": "3",
+        "points": 53,
+        "starts": 16,
+        "wins": 1,
+        "podiums": 8,
+        "poles": 0
+      },
+      {
+        "year": 1991,
+        "teams": [
+          {
+            "id": "jordan",
+            "name": "Jordan"
+          },
+          {
+            "id": "benetton",
+            "name": "Benetton"
+          }
+        ],
+        "position": "13",
+        "points": 4,
+        "starts": 6,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      }
+    ]
+  },
+  {
+    "id": "juan-manuel-fangio",
+    "name": "Juan Manuel Fangio",
+    "flag": "🇦🇷",
+    "code": "FAN",
+    "number": null,
+    "country": "Argentina",
+    "born": "1911-06-24",
+    "died": "1995-07-17",
+    "birthplace": "Balcarce, Argentina",
+    "active": false,
+    "titles": [1951, 1954, 1955, 1956, 1957],
+    "stats": {
+      "starts": 51,
+      "wins": 24,
+      "podiums": 35,
+      "poles": 29,
+      "fastestLaps": 23,
+      "points": 277.64,
+      "sprintWins": 0
+    },
+    "firstRace": "1950 British Grand Prix",
+    "firstWin": "1950 Monaco Grand Prix",
+    "lastWin": "1957 German Grand Prix",
+    "seasons": [
+      {
+        "year": 1958,
+        "teams": [
+          {
+            "id": "maserati",
+            "name": "Maserati"
+          }
+        ],
+        "position": "14",
+        "points": 7,
+        "starts": 2,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 1
+      },
+      {
+        "year": 1957,
+        "teams": [
+          {
+            "id": "maserati",
+            "name": "Maserati"
+          }
+        ],
+        "position": "1",
+        "points": 46,
+        "starts": 7,
+        "wins": 4,
+        "podiums": 6,
+        "poles": 4
+      },
+      {
+        "year": 1956,
+        "teams": [
+          {
+            "id": "ferrari",
+            "name": "Ferrari"
+          }
+        ],
+        "position": "1",
+        "points": 33,
+        "starts": 7,
+        "wins": 3,
+        "podiums": 5,
+        "poles": 6
+      },
+      {
+        "year": 1955,
+        "teams": [
+          {
+            "id": "mercedes",
+            "name": "Mercedes"
+          }
+        ],
+        "position": "1",
+        "points": 41,
+        "starts": 6,
+        "wins": 4,
+        "podiums": 5,
+        "poles": 3
+      },
+      {
+        "year": 1954,
+        "teams": [
+          {
+            "id": "maserati",
+            "name": "Maserati"
+          },
+          {
+            "id": "mercedes",
+            "name": "Mercedes"
+          }
+        ],
+        "position": "1",
+        "points": 57.14,
+        "starts": 8,
+        "wins": 6,
+        "podiums": 7,
+        "poles": 5
+      },
+      {
+        "year": 1953,
+        "teams": [
+          {
+            "id": "maserati",
+            "name": "Maserati"
+          }
+        ],
+        "position": "2",
+        "points": 29.5,
+        "starts": 8,
+        "wins": 1,
+        "podiums": 4,
+        "poles": 2
+      },
+      {
+        "year": 1951,
+        "teams": [
+          {
+            "id": "alfa-romeo",
+            "name": "Alfa Romeo"
+          }
+        ],
+        "position": "1",
+        "points": 37,
+        "starts": 7,
+        "wins": 3,
+        "podiums": 5,
+        "poles": 4
+      },
+      {
+        "year": 1950,
+        "teams": [
+          {
+            "id": "alfa-romeo",
+            "name": "Alfa Romeo"
+          }
+        ],
+        "position": "2",
+        "points": 27,
+        "starts": 6,
+        "wins": 3,
+        "podiums": 3,
+        "poles": 4
+      }
+    ]
+  },
+  {
+    "id": "alain-prost",
+    "name": "Alain Prost",
+    "flag": "🇫🇷",
+    "code": "PRO",
+    "number": null,
+    "country": "France",
+    "born": "1955-02-24",
+    "died": null,
+    "birthplace": "Lorette, France",
+    "active": false,
+    "titles": [1985, 1986, 1989, 1993],
+    "stats": {
+      "starts": 199,
+      "wins": 51,
+      "podiums": 106,
+      "poles": 33,
+      "fastestLaps": 41,
+      "points": 798.5,
+      "sprintWins": 0
+    },
+    "firstRace": "1980 Argentine Grand Prix",
+    "firstWin": "1981 French Grand Prix",
+    "lastWin": "1993 German Grand Prix",
+    "seasons": [
+      {
+        "year": 1993,
+        "teams": [
+          {
+            "id": "williams",
+            "name": "Williams"
+          }
+        ],
+        "position": "1",
+        "points": 99,
+        "starts": 16,
+        "wins": 7,
+        "podiums": 12,
+        "poles": 13
+      },
+      {
+        "year": 1991,
+        "teams": [
+          {
+            "id": "ferrari",
+            "name": "Ferrari"
+          }
+        ],
+        "position": "5",
+        "points": 34,
+        "starts": 14,
+        "wins": 0,
+        "podiums": 5,
+        "poles": 0
+      },
+      {
+        "year": 1990,
+        "teams": [
+          {
+            "id": "ferrari",
+            "name": "Ferrari"
+          }
+        ],
+        "position": "2",
+        "points": 73,
+        "starts": 16,
+        "wins": 5,
+        "podiums": 9,
+        "poles": 0
+      },
+      {
+        "year": 1989,
+        "teams": [
+          {
+            "id": "mclaren",
+            "name": "McLaren"
+          }
+        ],
+        "position": "1",
+        "points": 81,
+        "starts": 16,
+        "wins": 4,
+        "podiums": 11,
+        "poles": 2
+      },
+      {
+        "year": 1988,
+        "teams": [
+          {
+            "id": "mclaren",
+            "name": "McLaren"
+          }
+        ],
+        "position": "2",
+        "points": 105,
+        "starts": 16,
+        "wins": 7,
+        "podiums": 14,
+        "poles": 2
+      },
+      {
+        "year": 1987,
+        "teams": [
+          {
+            "id": "mclaren",
+            "name": "McLaren"
+          }
+        ],
+        "position": "4",
+        "points": 46,
+        "starts": 16,
+        "wins": 3,
+        "podiums": 7,
+        "poles": 0
+      },
+      {
+        "year": 1986,
+        "teams": [
+          {
+            "id": "mclaren",
+            "name": "McLaren"
+          }
+        ],
+        "position": "1",
+        "points": 74,
+        "starts": 16,
+        "wins": 4,
+        "podiums": 11,
+        "poles": 1
+      },
+      {
+        "year": 1985,
+        "teams": [
+          {
+            "id": "mclaren",
+            "name": "McLaren"
+          }
+        ],
+        "position": "1",
+        "points": 76,
+        "starts": 16,
+        "wins": 5,
+        "podiums": 11,
+        "poles": 2
+      },
+      {
+        "year": 1984,
+        "teams": [
+          {
+            "id": "mclaren",
+            "name": "McLaren"
+          }
+        ],
+        "position": "2",
+        "points": 71.5,
+        "starts": 16,
+        "wins": 7,
+        "podiums": 9,
+        "poles": 3
+      },
+      {
+        "year": 1983,
+        "teams": [
+          {
+            "id": "renault",
+            "name": "Renault"
+          }
+        ],
+        "position": "2",
+        "points": 57,
+        "starts": 15,
+        "wins": 4,
+        "podiums": 7,
+        "poles": 3
+      },
+      {
+        "year": 1982,
+        "teams": [
+          {
+            "id": "renault",
+            "name": "Renault"
+          }
+        ],
+        "position": "4",
+        "points": 34,
+        "starts": 16,
+        "wins": 2,
+        "podiums": 4,
+        "poles": 5
+      },
+      {
+        "year": 1981,
+        "teams": [
+          {
+            "id": "renault",
+            "name": "Renault"
+          }
+        ],
+        "position": "5",
+        "points": 43,
+        "starts": 15,
+        "wins": 3,
+        "podiums": 6,
+        "poles": 2
+      },
+      {
+        "year": 1980,
+        "teams": [
+          {
+            "id": "mclaren",
+            "name": "McLaren"
+          }
+        ],
+        "position": "16",
+        "points": 5,
+        "starts": 11,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      }
+    ]
+  },
+  {
+    "id": "sebastian-vettel",
+    "name": "Sebastian Vettel",
+    "flag": "🇩🇪",
+    "code": "VET",
+    "number": null,
+    "country": "Germany",
+    "born": "1987-07-03",
+    "died": null,
+    "birthplace": "Heppenheim, Germany",
+    "active": false,
+    "titles": [2010, 2011, 2012, 2013],
+    "stats": {
+      "starts": 299,
+      "wins": 53,
+      "podiums": 122,
+      "poles": 57,
+      "fastestLaps": 38,
+      "points": 3098,
+      "sprintWins": 0
+    },
+    "firstRace": "2007 United States Grand Prix",
+    "firstWin": "2008 Italian Grand Prix",
+    "lastWin": "2019 Singapore Grand Prix",
+    "seasons": [
+      {
+        "year": 2022,
+        "teams": [
+          {
+            "id": "aston-martin",
+            "name": "Aston Martin"
+          }
+        ],
+        "position": "12",
+        "points": 37,
+        "starts": 20,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 2021,
+        "teams": [
+          {
+            "id": "aston-martin",
+            "name": "Aston Martin"
+          }
+        ],
+        "position": "12",
+        "points": 43,
+        "starts": 22,
+        "wins": 0,
+        "podiums": 1,
+        "poles": 0
+      },
+      {
+        "year": 2020,
+        "teams": [
+          {
+            "id": "ferrari",
+            "name": "Ferrari"
+          }
+        ],
+        "position": "13",
+        "points": 33,
+        "starts": 17,
+        "wins": 0,
+        "podiums": 1,
+        "poles": 0
+      },
+      {
+        "year": 2019,
+        "teams": [
+          {
+            "id": "ferrari",
+            "name": "Ferrari"
+          }
+        ],
+        "position": "5",
+        "points": 240,
+        "starts": 21,
+        "wins": 1,
+        "podiums": 9,
+        "poles": 2
+      },
+      {
+        "year": 2018,
+        "teams": [
+          {
+            "id": "ferrari",
+            "name": "Ferrari"
+          }
+        ],
+        "position": "2",
+        "points": 320,
+        "starts": 21,
+        "wins": 5,
+        "podiums": 12,
+        "poles": 5
+      },
+      {
+        "year": 2017,
+        "teams": [
+          {
+            "id": "ferrari",
+            "name": "Ferrari"
+          }
+        ],
+        "position": "2",
+        "points": 317,
+        "starts": 20,
+        "wins": 5,
+        "podiums": 13,
+        "poles": 4
+      },
+      {
+        "year": 2016,
+        "teams": [
+          {
+            "id": "ferrari",
+            "name": "Ferrari"
+          }
+        ],
+        "position": "4",
+        "points": 212,
+        "starts": 20,
+        "wins": 0,
+        "podiums": 7,
+        "poles": 0
+      },
+      {
+        "year": 2015,
+        "teams": [
+          {
+            "id": "ferrari",
+            "name": "Ferrari"
+          }
+        ],
+        "position": "3",
+        "points": 278,
+        "starts": 19,
+        "wins": 3,
+        "podiums": 13,
+        "poles": 1
+      },
+      {
+        "year": 2014,
+        "teams": [
+          {
+            "id": "red-bull",
+            "name": "Red Bull"
+          }
+        ],
+        "position": "5",
+        "points": 167,
+        "starts": 19,
+        "wins": 0,
+        "podiums": 4,
+        "poles": 0
+      },
+      {
+        "year": 2013,
+        "teams": [
+          {
+            "id": "red-bull",
+            "name": "Red Bull"
+          }
+        ],
+        "position": "1",
+        "points": 397,
+        "starts": 19,
+        "wins": 13,
+        "podiums": 16,
+        "poles": 9
+      },
+      {
+        "year": 2012,
+        "teams": [
+          {
+            "id": "red-bull",
+            "name": "Red Bull"
+          }
+        ],
+        "position": "1",
+        "points": 281,
+        "starts": 20,
+        "wins": 5,
+        "podiums": 10,
+        "poles": 6
+      },
+      {
+        "year": 2011,
+        "teams": [
+          {
+            "id": "red-bull",
+            "name": "Red Bull"
+          }
+        ],
+        "position": "1",
+        "points": 392,
+        "starts": 19,
+        "wins": 11,
+        "podiums": 17,
+        "poles": 15
+      },
+      {
+        "year": 2010,
+        "teams": [
+          {
+            "id": "red-bull",
+            "name": "Red Bull"
+          }
+        ],
+        "position": "1",
+        "points": 256,
+        "starts": 19,
+        "wins": 5,
+        "podiums": 10,
+        "poles": 10
+      },
+      {
+        "year": 2009,
+        "teams": [
+          {
+            "id": "red-bull",
+            "name": "Red Bull"
+          }
+        ],
+        "position": "2",
+        "points": 84,
+        "starts": 17,
+        "wins": 4,
+        "podiums": 8,
+        "poles": 4
+      },
+      {
+        "year": 2008,
+        "teams": [
+          {
+            "id": "toro-rosso",
+            "name": "Toro Rosso"
+          }
+        ],
+        "position": "8",
+        "points": 35,
+        "starts": 18,
+        "wins": 1,
+        "podiums": 1,
+        "poles": 1
+      },
+      {
+        "year": 2007,
+        "teams": [
+          {
+            "id": "bmw-sauber",
+            "name": "BMW Sauber"
+          },
+          {
+            "id": "toro-rosso",
+            "name": "Toro Rosso"
+          }
+        ],
+        "position": "14",
+        "points": 6,
+        "starts": 8,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      }
+    ]
+  },
+  {
+    "id": "jack-brabham",
+    "name": "Jack Brabham",
+    "flag": "🇦🇺",
+    "code": "BRA",
+    "number": null,
+    "country": "Australia",
+    "born": "1926-04-02",
+    "died": "2014-05-19",
+    "birthplace": "Hurstville, Australia",
+    "active": false,
+    "titles": [1959, 1960, 1966],
+    "stats": {
+      "starts": 126,
+      "wins": 14,
+      "podiums": 31,
+      "poles": 13,
+      "fastestLaps": 12,
+      "points": 261,
+      "sprintWins": 0
+    },
+    "firstRace": "1955 British Grand Prix",
+    "firstWin": "1959 Monaco Grand Prix",
+    "lastWin": "1970 South African Grand Prix",
+    "seasons": [
+      {
+        "year": 1970,
+        "teams": [
+          {
+            "id": "brabham",
+            "name": "Brabham"
+          }
+        ],
+        "position": "5",
+        "points": 25,
+        "starts": 13,
+        "wins": 1,
+        "podiums": 4,
+        "poles": 1
+      },
+      {
+        "year": 1969,
+        "teams": [
+          {
+            "id": "brabham",
+            "name": "Brabham"
+          }
+        ],
+        "position": "10",
+        "points": 14,
+        "starts": 8,
+        "wins": 0,
+        "podiums": 2,
+        "poles": 2
+      },
+      {
+        "year": 1968,
+        "teams": [
+          {
+            "id": "brabham",
+            "name": "Brabham"
+          }
+        ],
+        "position": "23",
+        "points": 2,
+        "starts": 11,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 1967,
+        "teams": [
+          {
+            "id": "brabham",
+            "name": "Brabham"
+          }
+        ],
+        "position": "2",
+        "points": 48,
+        "starts": 11,
+        "wins": 2,
+        "podiums": 6,
+        "poles": 2
+      },
+      {
+        "year": 1966,
+        "teams": [
+          {
+            "id": "brabham",
+            "name": "Brabham"
+          }
+        ],
+        "position": "1",
+        "points": 45,
+        "starts": 9,
+        "wins": 4,
+        "podiums": 5,
+        "poles": 3
+      },
+      {
+        "year": 1965,
+        "teams": [
+          {
+            "id": "brabham",
+            "name": "Brabham"
+          }
+        ],
+        "position": "10",
+        "points": 9,
+        "starts": 6,
+        "wins": 0,
+        "podiums": 1,
+        "poles": 0
+      },
+      {
+        "year": 1964,
+        "teams": [
+          {
+            "id": "brabham",
+            "name": "Brabham"
+          }
+        ],
+        "position": "8",
+        "points": 11,
+        "starts": 10,
+        "wins": 0,
+        "podiums": 2,
+        "poles": 0
+      },
+      {
+        "year": 1963,
+        "teams": [
+          {
+            "id": "lotus",
+            "name": "Lotus"
+          },
+          {
+            "id": "brabham",
+            "name": "Brabham"
+          }
+        ],
+        "position": "7",
+        "points": 14,
+        "starts": 10,
+        "wins": 0,
+        "podiums": 1,
+        "poles": 0
+      },
+      {
+        "year": 1962,
+        "teams": [
+          {
+            "id": "lotus",
+            "name": "Lotus"
+          },
+          {
+            "id": "brabham",
+            "name": "Brabham"
+          }
+        ],
+        "position": "9",
+        "points": 9,
+        "starts": 8,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 1961,
+        "teams": [
+          {
+            "id": "cooper",
+            "name": "Cooper"
+          }
+        ],
+        "position": "11",
+        "points": 4,
+        "starts": 8,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 1
+      },
+      {
+        "year": 1960,
+        "teams": [
+          {
+            "id": "cooper",
+            "name": "Cooper"
+          }
+        ],
+        "position": "1",
+        "points": 43,
+        "starts": 8,
+        "wins": 5,
+        "podiums": 5,
+        "poles": 3
+      },
+      {
+        "year": 1959,
+        "teams": [
+          {
+            "id": "cooper",
+            "name": "Cooper"
+          }
+        ],
+        "position": "1",
+        "points": 34,
+        "starts": 8,
+        "wins": 2,
+        "podiums": 5,
+        "poles": 1
+      },
+      {
+        "year": 1958,
+        "teams": [
+          {
+            "id": "cooper",
+            "name": "Cooper"
+          }
+        ],
+        "position": "18",
+        "points": 3,
+        "starts": 9,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 1957,
+        "teams": [
+          {
+            "id": "cooper",
+            "name": "Cooper"
+          }
+        ],
+        "position": null,
+        "points": 0,
+        "starts": 5,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 1956,
+        "teams": [
+          {
+            "id": "maserati",
+            "name": "Maserati"
+          }
+        ],
+        "position": null,
+        "points": 0,
+        "starts": 1,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 1955,
+        "teams": [
+          {
+            "id": "cooper",
+            "name": "Cooper"
+          }
+        ],
+        "position": null,
+        "points": 0,
+        "starts": 1,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      }
+    ]
+  },
+  {
+    "id": "jackie-stewart",
+    "name": "Jackie Stewart",
+    "flag": "🇬🇧",
+    "code": "STE",
+    "number": null,
+    "country": "United Kingdom",
+    "born": "1939-06-11",
+    "died": null,
+    "birthplace": "Milton, United Kingdom",
+    "active": false,
+    "titles": [1969, 1971, 1973],
+    "stats": {
+      "starts": 99,
+      "wins": 27,
+      "podiums": 43,
+      "poles": 17,
+      "fastestLaps": 15,
+      "points": 360,
+      "sprintWins": 0
+    },
+    "firstRace": "1965 South African Grand Prix",
+    "firstWin": "1965 Italian Grand Prix",
+    "lastWin": "1973 German Grand Prix",
+    "seasons": [
+      {
+        "year": 1973,
+        "teams": [
+          {
+            "id": "tyrrell",
+            "name": "Tyrrell"
+          }
+        ],
+        "position": "1",
+        "points": 71,
+        "starts": 14,
+        "wins": 5,
+        "podiums": 8,
+        "poles": 3
+      },
+      {
+        "year": 1972,
+        "teams": [
+          {
+            "id": "tyrrell",
+            "name": "Tyrrell"
+          }
+        ],
+        "position": "2",
+        "points": 45,
+        "starts": 11,
+        "wins": 4,
+        "podiums": 5,
+        "poles": 2
+      },
+      {
+        "year": 1971,
+        "teams": [
+          {
+            "id": "tyrrell",
+            "name": "Tyrrell"
+          }
+        ],
+        "position": "1",
+        "points": 62,
+        "starts": 11,
+        "wins": 6,
+        "podiums": 7,
+        "poles": 6
+      },
+      {
+        "year": 1970,
+        "teams": [
+          {
+            "id": "march",
+            "name": "March"
+          },
+          {
+            "id": "tyrrell",
+            "name": "Tyrrell"
+          }
+        ],
+        "position": "5",
+        "points": 25,
+        "starts": 13,
+        "wins": 1,
+        "podiums": 4,
+        "poles": 4
+      },
+      {
+        "year": 1969,
+        "teams": [
+          {
+            "id": "matra",
+            "name": "Matra"
+          }
+        ],
+        "position": "1",
+        "points": 63,
+        "starts": 11,
+        "wins": 6,
+        "podiums": 7,
+        "poles": 2
+      },
+      {
+        "year": 1968,
+        "teams": [
+          {
+            "id": "matra",
+            "name": "Matra"
+          }
+        ],
+        "position": "2",
+        "points": 36,
+        "starts": 10,
+        "wins": 3,
+        "podiums": 4,
+        "poles": 0
+      },
+      {
+        "year": 1967,
+        "teams": [
+          {
+            "id": "brm",
+            "name": "BRM"
+          }
+        ],
+        "position": "9",
+        "points": 10,
+        "starts": 11,
+        "wins": 0,
+        "podiums": 2,
+        "poles": 0
+      },
+      {
+        "year": 1966,
+        "teams": [
+          {
+            "id": "brm",
+            "name": "BRM"
+          }
+        ],
+        "position": "7",
+        "points": 14,
+        "starts": 8,
+        "wins": 1,
+        "podiums": 1,
+        "poles": 0
+      },
+      {
+        "year": 1965,
+        "teams": [
+          {
+            "id": "brm",
+            "name": "BRM"
+          }
+        ],
+        "position": "3",
+        "points": 34,
+        "starts": 10,
+        "wins": 1,
+        "podiums": 5,
+        "poles": 0
+      }
+    ]
+  },
+  {
+    "id": "niki-lauda",
+    "name": "Niki Lauda",
+    "flag": "🇦🇹",
+    "code": "LAU",
+    "number": null,
+    "country": "Austria",
+    "born": "1949-02-22",
+    "died": "2019-05-20",
+    "birthplace": "Vienna, Austria",
+    "active": false,
+    "titles": [1975, 1977, 1984],
+    "stats": {
+      "starts": 171,
+      "wins": 25,
+      "podiums": 54,
+      "poles": 24,
+      "fastestLaps": 24,
+      "points": 420.5,
+      "sprintWins": 0
+    },
+    "firstRace": "1971 Austrian Grand Prix",
+    "firstWin": "1974 Spanish Grand Prix",
+    "lastWin": "1985 Dutch Grand Prix",
+    "seasons": [
+      {
+        "year": 1985,
+        "teams": [
+          {
+            "id": "mclaren",
+            "name": "McLaren"
+          }
+        ],
+        "position": "10",
+        "points": 14,
+        "starts": 14,
+        "wins": 1,
+        "podiums": 1,
+        "poles": 0
+      },
+      {
+        "year": 1984,
+        "teams": [
+          {
+            "id": "mclaren",
+            "name": "McLaren"
+          }
+        ],
+        "position": "1",
+        "points": 72,
+        "starts": 16,
+        "wins": 5,
+        "podiums": 9,
+        "poles": 0
+      },
+      {
+        "year": 1983,
+        "teams": [
+          {
+            "id": "mclaren",
+            "name": "McLaren"
+          }
+        ],
+        "position": "10",
+        "points": 12,
+        "starts": 14,
+        "wins": 0,
+        "podiums": 2,
+        "poles": 0
+      },
+      {
+        "year": 1982,
+        "teams": [
+          {
+            "id": "mclaren",
+            "name": "McLaren"
+          }
+        ],
+        "position": "5",
+        "points": 30,
+        "starts": 14,
+        "wins": 2,
+        "podiums": 3,
+        "poles": 0
+      },
+      {
+        "year": 1979,
+        "teams": [
+          {
+            "id": "brabham",
+            "name": "Brabham"
+          }
+        ],
+        "position": "14",
+        "points": 4,
+        "starts": 13,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 1978,
+        "teams": [
+          {
+            "id": "brabham",
+            "name": "Brabham"
+          }
+        ],
+        "position": "4",
+        "points": 44,
+        "starts": 16,
+        "wins": 2,
+        "podiums": 7,
+        "poles": 1
+      },
+      {
+        "year": 1977,
+        "teams": [
+          {
+            "id": "ferrari",
+            "name": "Ferrari"
+          }
+        ],
+        "position": "1",
+        "points": 72,
+        "starts": 14,
+        "wins": 3,
+        "podiums": 10,
+        "poles": 2
+      },
+      {
+        "year": 1976,
+        "teams": [
+          {
+            "id": "ferrari",
+            "name": "Ferrari"
+          }
+        ],
+        "position": "2",
+        "points": 68,
+        "starts": 14,
+        "wins": 5,
+        "podiums": 9,
+        "poles": 3
+      },
+      {
+        "year": 1975,
+        "teams": [
+          {
+            "id": "ferrari",
+            "name": "Ferrari"
+          }
+        ],
+        "position": "1",
+        "points": 64.5,
+        "starts": 14,
+        "wins": 5,
+        "podiums": 8,
+        "poles": 9
+      },
+      {
+        "year": 1974,
+        "teams": [
+          {
+            "id": "ferrari",
+            "name": "Ferrari"
+          }
+        ],
+        "position": "4",
+        "points": 38,
+        "starts": 15,
+        "wins": 2,
+        "podiums": 5,
+        "poles": 9
+      },
+      {
+        "year": 1973,
+        "teams": [
+          {
+            "id": "brm",
+            "name": "BRM"
+          }
+        ],
+        "position": "17",
+        "points": 2,
+        "starts": 14,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 1972,
+        "teams": [
+          {
+            "id": "march",
+            "name": "March"
+          }
+        ],
+        "position": null,
+        "points": 0,
+        "starts": 12,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 1971,
+        "teams": [
+          {
+            "id": "march",
+            "name": "March"
+          }
+        ],
+        "position": null,
+        "points": 0,
+        "starts": 1,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      }
+    ]
+  },
+  {
+    "id": "nelson-piquet",
+    "name": "Nelson Piquet",
+    "flag": "🇧🇷",
+    "code": "PIQ",
+    "number": null,
+    "country": "Brazil",
+    "born": "1952-08-17",
+    "died": null,
+    "birthplace": "Rio de Janeiro, Brazil",
+    "active": false,
+    "titles": [1981, 1983, 1987],
+    "stats": {
+      "starts": 203,
+      "wins": 23,
+      "podiums": 60,
+      "poles": 24,
+      "fastestLaps": 23,
+      "points": 485.5,
+      "sprintWins": 0
+    },
+    "firstRace": "1978 German Grand Prix",
+    "firstWin": "1980 United States Grand Prix West",
+    "lastWin": "1991 Canadian Grand Prix",
+    "seasons": [
+      {
+        "year": 1991,
+        "teams": [
+          {
+            "id": "benetton",
+            "name": "Benetton"
+          }
+        ],
+        "position": "6",
+        "points": 26.5,
+        "starts": 16,
+        "wins": 1,
+        "podiums": 3,
+        "poles": 0
+      },
+      {
+        "year": 1990,
+        "teams": [
+          {
+            "id": "benetton",
+            "name": "Benetton"
+          }
+        ],
+        "position": "3",
+        "points": 44,
+        "starts": 16,
+        "wins": 2,
+        "podiums": 4,
+        "poles": 0
+      },
+      {
+        "year": 1989,
+        "teams": [
+          {
+            "id": "lotus",
+            "name": "Lotus"
+          }
+        ],
+        "position": "8",
+        "points": 12,
+        "starts": 15,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 1988,
+        "teams": [
+          {
+            "id": "lotus",
+            "name": "Lotus"
+          }
+        ],
+        "position": "6",
+        "points": 22,
+        "starts": 16,
+        "wins": 0,
+        "podiums": 3,
+        "poles": 0
+      },
+      {
+        "year": 1987,
+        "teams": [
+          {
+            "id": "williams",
+            "name": "Williams"
+          }
+        ],
+        "position": "1",
+        "points": 76,
+        "starts": 15,
+        "wins": 3,
+        "podiums": 11,
+        "poles": 4
+      },
+      {
+        "year": 1986,
+        "teams": [
+          {
+            "id": "williams",
+            "name": "Williams"
+          }
+        ],
+        "position": "3",
+        "points": 69,
+        "starts": 16,
+        "wins": 4,
+        "podiums": 10,
+        "poles": 2
+      },
+      {
+        "year": 1985,
+        "teams": [
+          {
+            "id": "brabham",
+            "name": "Brabham"
+          }
+        ],
+        "position": "8",
+        "points": 21,
+        "starts": 15,
+        "wins": 1,
+        "podiums": 2,
+        "poles": 1
+      },
+      {
+        "year": 1984,
+        "teams": [
+          {
+            "id": "brabham",
+            "name": "Brabham"
+          }
+        ],
+        "position": "5",
+        "points": 29,
+        "starts": 16,
+        "wins": 2,
+        "podiums": 4,
+        "poles": 9
+      },
+      {
+        "year": 1983,
+        "teams": [
+          {
+            "id": "brabham",
+            "name": "Brabham"
+          }
+        ],
+        "position": "1",
+        "points": 59,
+        "starts": 15,
+        "wins": 3,
+        "podiums": 8,
+        "poles": 1
+      },
+      {
+        "year": 1982,
+        "teams": [
+          {
+            "id": "brabham",
+            "name": "Brabham"
+          }
+        ],
+        "position": "11",
+        "points": 20,
+        "starts": 14,
+        "wins": 1,
+        "podiums": 2,
+        "poles": 1
+      },
+      {
+        "year": 1981,
+        "teams": [
+          {
+            "id": "brabham",
+            "name": "Brabham"
+          }
+        ],
+        "position": "1",
+        "points": 50,
+        "starts": 15,
+        "wins": 3,
+        "podiums": 7,
+        "poles": 4
+      },
+      {
+        "year": 1980,
+        "teams": [
+          {
+            "id": "brabham",
+            "name": "Brabham"
+          }
+        ],
+        "position": "2",
+        "points": 54,
+        "starts": 14,
+        "wins": 3,
+        "podiums": 6,
+        "poles": 2
+      },
+      {
+        "year": 1979,
+        "teams": [
+          {
+            "id": "brabham",
+            "name": "Brabham"
+          }
+        ],
+        "position": "15",
+        "points": 3,
+        "starts": 15,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 1978,
+        "teams": [
+          {
+            "id": "ensign",
+            "name": "Ensign"
+          },
+          {
+            "id": "mclaren",
+            "name": "McLaren"
+          },
+          {
+            "id": "brabham",
+            "name": "Brabham"
+          }
+        ],
+        "position": null,
+        "points": 0,
+        "starts": 5,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      }
+    ]
+  },
+  {
+    "id": "ayrton-senna",
+    "name": "Ayrton Senna",
+    "flag": "🇧🇷",
+    "code": "SEN",
+    "number": null,
+    "country": "Brazil",
+    "born": "1960-03-21",
+    "died": "1994-05-01",
+    "birthplace": "São Paulo, Brazil",
+    "active": false,
+    "titles": [1988, 1990, 1991],
+    "stats": {
+      "starts": 161,
+      "wins": 41,
+      "podiums": 80,
+      "poles": 65,
+      "fastestLaps": 19,
+      "points": 614,
+      "sprintWins": 0
+    },
+    "firstRace": "1984 Brazilian Grand Prix",
+    "firstWin": "1985 Portuguese Grand Prix",
+    "lastWin": "1993 Australian Grand Prix",
+    "seasons": [
+      {
+        "year": 1994,
+        "teams": [
+          {
+            "id": "williams",
+            "name": "Williams"
+          }
+        ],
+        "position": null,
+        "points": 0,
+        "starts": 3,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 3
+      },
+      {
+        "year": 1993,
+        "teams": [
+          {
+            "id": "mclaren",
+            "name": "McLaren"
+          }
+        ],
+        "position": "2",
+        "points": 73,
+        "starts": 16,
+        "wins": 5,
+        "podiums": 7,
+        "poles": 1
+      },
+      {
+        "year": 1992,
+        "teams": [
+          {
+            "id": "mclaren",
+            "name": "McLaren"
+          }
+        ],
+        "position": "4",
+        "points": 50,
+        "starts": 16,
+        "wins": 3,
+        "podiums": 7,
+        "poles": 1
+      },
+      {
+        "year": 1991,
+        "teams": [
+          {
+            "id": "mclaren",
+            "name": "McLaren"
+          }
+        ],
+        "position": "1",
+        "points": 96,
+        "starts": 16,
+        "wins": 7,
+        "podiums": 12,
+        "poles": 8
+      },
+      {
+        "year": 1990,
+        "teams": [
+          {
+            "id": "mclaren",
+            "name": "McLaren"
+          }
+        ],
+        "position": "1",
+        "points": 78,
+        "starts": 16,
+        "wins": 6,
+        "podiums": 11,
+        "poles": 10
+      },
+      {
+        "year": 1989,
+        "teams": [
+          {
+            "id": "mclaren",
+            "name": "McLaren"
+          }
+        ],
+        "position": "2",
+        "points": 60,
+        "starts": 16,
+        "wins": 6,
+        "podiums": 7,
+        "poles": 13
+      },
+      {
+        "year": 1988,
+        "teams": [
+          {
+            "id": "mclaren",
+            "name": "McLaren"
+          }
+        ],
+        "position": "1",
+        "points": 94,
+        "starts": 16,
+        "wins": 8,
+        "podiums": 11,
+        "poles": 13
+      },
+      {
+        "year": 1987,
+        "teams": [
+          {
+            "id": "lotus",
+            "name": "Lotus"
+          }
+        ],
+        "position": "3",
+        "points": 57,
+        "starts": 16,
+        "wins": 2,
+        "podiums": 8,
+        "poles": 1
+      },
+      {
+        "year": 1986,
+        "teams": [
+          {
+            "id": "lotus",
+            "name": "Lotus"
+          }
+        ],
+        "position": "4",
+        "points": 55,
+        "starts": 16,
+        "wins": 2,
+        "podiums": 8,
+        "poles": 8
+      },
+      {
+        "year": 1985,
+        "teams": [
+          {
+            "id": "lotus",
+            "name": "Lotus"
+          }
+        ],
+        "position": "4",
+        "points": 38,
+        "starts": 16,
+        "wins": 2,
+        "podiums": 6,
+        "poles": 7
+      },
+      {
+        "year": 1984,
+        "teams": [
+          {
+            "id": "toleman",
+            "name": "Toleman"
+          }
+        ],
+        "position": "9",
+        "points": 13,
+        "starts": 14,
+        "wins": 0,
+        "podiums": 3,
+        "poles": 0
+      }
+    ]
+  },
+  {
+    "id": "alberto-ascari",
+    "name": "Alberto Ascari",
+    "flag": "🇮🇹",
+    "code": "ASC",
+    "number": null,
+    "country": "Italy",
+    "born": "1918-07-13",
+    "died": "1955-05-26",
+    "birthplace": "Milan, Italy",
+    "active": false,
+    "titles": [1952, 1953],
+    "stats": {
+      "starts": 32,
+      "wins": 13,
+      "podiums": 17,
+      "poles": 14,
+      "fastestLaps": 13,
+      "points": 140.14,
+      "sprintWins": 0
+    },
+    "firstRace": "1950 Monaco Grand Prix",
+    "firstWin": "1951 German Grand Prix",
+    "lastWin": "1953 Swiss Grand Prix",
+    "seasons": [
+      {
+        "year": 1955,
+        "teams": [
+          {
+            "id": "lancia",
+            "name": "Lancia"
+          }
+        ],
+        "position": null,
+        "points": 0,
+        "starts": 2,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 1954,
+        "teams": [
+          {
+            "id": "maserati",
+            "name": "Maserati"
+          },
+          {
+            "id": "ferrari",
+            "name": "Ferrari"
+          },
+          {
+            "id": "lancia",
+            "name": "Lancia"
+          }
+        ],
+        "position": "25",
+        "points": 1.14,
+        "starts": 4,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 1
+      },
+      {
+        "year": 1953,
+        "teams": [
+          {
+            "id": "ferrari",
+            "name": "Ferrari"
+          }
+        ],
+        "position": "1",
+        "points": 46.5,
+        "starts": 8,
+        "wins": 5,
+        "podiums": 5,
+        "poles": 6
+      },
+      {
+        "year": 1952,
+        "teams": [
+          {
+            "id": "ferrari",
+            "name": "Ferrari"
+          }
+        ],
+        "position": "1",
+        "points": 53.5,
+        "starts": 7,
+        "wins": 6,
+        "podiums": 6,
+        "poles": 5
+      },
+      {
+        "year": 1951,
+        "teams": [
+          {
+            "id": "ferrari",
+            "name": "Ferrari"
+          }
+        ],
+        "position": "2",
+        "points": 28,
+        "starts": 7,
+        "wins": 2,
+        "podiums": 4,
+        "poles": 2
+      },
+      {
+        "year": 1950,
+        "teams": [
+          {
+            "id": "ferrari",
+            "name": "Ferrari"
+          }
+        ],
+        "position": "5",
+        "points": 11,
+        "starts": 4,
+        "wins": 0,
+        "podiums": 2,
+        "poles": 0
+      }
+    ]
+  },
+  {
+    "id": "graham-hill",
+    "name": "Graham Hill",
+    "flag": "🇬🇧",
+    "code": "HIL",
+    "number": null,
+    "country": "United Kingdom",
+    "born": "1929-02-15",
+    "died": "1975-11-29",
+    "birthplace": "Hampstead, United Kingdom",
+    "active": false,
+    "titles": [1962, 1968],
+    "stats": {
+      "starts": 176,
+      "wins": 14,
+      "podiums": 36,
+      "poles": 13,
+      "fastestLaps": 10,
+      "points": 289,
+      "sprintWins": 0
+    },
+    "firstRace": "1958 Monaco Grand Prix",
+    "firstWin": "1962 Dutch Grand Prix",
+    "lastWin": "1969 Monaco Grand Prix",
+    "seasons": [
+      {
+        "year": 1975,
+        "teams": [
+          {
+            "id": "lola",
+            "name": "Lola"
+          },
+          {
+            "id": "hill",
+            "name": "Hill"
+          }
+        ],
+        "position": null,
+        "points": 0,
+        "starts": 2,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 1974,
+        "teams": [
+          {
+            "id": "lola",
+            "name": "Lola"
+          }
+        ],
+        "position": "18",
+        "points": 1,
+        "starts": 15,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 1973,
+        "teams": [
+          {
+            "id": "shadow",
+            "name": "Shadow"
+          }
+        ],
+        "position": null,
+        "points": 0,
+        "starts": 12,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 1972,
+        "teams": [
+          {
+            "id": "brabham",
+            "name": "Brabham"
+          }
+        ],
+        "position": "15",
+        "points": 4,
+        "starts": 12,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 1971,
+        "teams": [
+          {
+            "id": "brabham",
+            "name": "Brabham"
+          }
+        ],
+        "position": "21",
+        "points": 2,
+        "starts": 11,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 1970,
+        "teams": [
+          {
+            "id": "lotus",
+            "name": "Lotus"
+          }
+        ],
+        "position": "13",
+        "points": 7,
+        "starts": 11,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 1969,
+        "teams": [
+          {
+            "id": "lotus",
+            "name": "Lotus"
+          }
+        ],
+        "position": "7",
+        "points": 19,
+        "starts": 10,
+        "wins": 1,
+        "podiums": 2,
+        "poles": 0
+      },
+      {
+        "year": 1968,
+        "teams": [
+          {
+            "id": "lotus",
+            "name": "Lotus"
+          }
+        ],
+        "position": "1",
+        "points": 48,
+        "starts": 12,
+        "wins": 3,
+        "podiums": 6,
+        "poles": 2
+      },
+      {
+        "year": 1967,
+        "teams": [
+          {
+            "id": "lotus",
+            "name": "Lotus"
+          }
+        ],
+        "position": "7",
+        "points": 15,
+        "starts": 11,
+        "wins": 0,
+        "podiums": 2,
+        "poles": 3
+      },
+      {
+        "year": 1966,
+        "teams": [
+          {
+            "id": "brm",
+            "name": "BRM"
+          }
+        ],
+        "position": "5",
+        "points": 17,
+        "starts": 9,
+        "wins": 0,
+        "podiums": 3,
+        "poles": 0
+      },
+      {
+        "year": 1965,
+        "teams": [
+          {
+            "id": "brm",
+            "name": "BRM"
+          }
+        ],
+        "position": "2",
+        "points": 47,
+        "starts": 10,
+        "wins": 2,
+        "podiums": 6,
+        "poles": 4
+      },
+      {
+        "year": 1964,
+        "teams": [
+          {
+            "id": "brm",
+            "name": "BRM"
+          }
+        ],
+        "position": "2",
+        "points": 41,
+        "starts": 10,
+        "wins": 2,
+        "podiums": 5,
+        "poles": 1
+      },
+      {
+        "year": 1963,
+        "teams": [
+          {
+            "id": "brm",
+            "name": "BRM"
+          }
+        ],
+        "position": "2",
+        "points": 29,
+        "starts": 10,
+        "wins": 2,
+        "podiums": 5,
+        "poles": 2
+      },
+      {
+        "year": 1962,
+        "teams": [
+          {
+            "id": "brm",
+            "name": "BRM"
+          }
+        ],
+        "position": "1",
+        "points": 52,
+        "starts": 9,
+        "wins": 4,
+        "podiums": 6,
+        "poles": 1
+      },
+      {
+        "year": 1961,
+        "teams": [
+          {
+            "id": "brm",
+            "name": "BRM"
+          }
+        ],
+        "position": "15",
+        "points": 3,
+        "starts": 8,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 1960,
+        "teams": [
+          {
+            "id": "brm",
+            "name": "BRM"
+          }
+        ],
+        "position": "15",
+        "points": 4,
+        "starts": 8,
+        "wins": 0,
+        "podiums": 1,
+        "poles": 0
+      },
+      {
+        "year": 1959,
+        "teams": [
+          {
+            "id": "lotus",
+            "name": "Lotus"
+          }
+        ],
+        "position": null,
+        "points": 0,
+        "starts": 7,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 1958,
+        "teams": [
+          {
+            "id": "lotus",
+            "name": "Lotus"
+          }
+        ],
+        "position": null,
+        "points": 0,
+        "starts": 9,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      }
+    ]
+  },
+  {
+    "id": "jim-clark",
+    "name": "Jim Clark",
+    "flag": "🇬🇧",
+    "code": "CLA",
+    "number": null,
+    "country": "United Kingdom",
+    "born": "1936-03-04",
+    "died": "1968-04-07",
+    "birthplace": "Kilmany, United Kingdom",
+    "active": false,
+    "titles": [1963, 1965],
+    "stats": {
+      "starts": 72,
+      "wins": 25,
+      "podiums": 32,
+      "poles": 33,
+      "fastestLaps": 28,
+      "points": 274,
+      "sprintWins": 0
+    },
+    "firstRace": "1960 Dutch Grand Prix",
+    "firstWin": "1962 Belgian Grand Prix",
+    "lastWin": "1968 South African Grand Prix",
+    "seasons": [
+      {
+        "year": 1968,
+        "teams": [
+          {
+            "id": "lotus",
+            "name": "Lotus"
+          }
+        ],
+        "position": "11",
+        "points": 9,
+        "starts": 1,
+        "wins": 1,
+        "podiums": 1,
+        "poles": 1
+      },
+      {
+        "year": 1967,
+        "teams": [
+          {
+            "id": "lotus",
+            "name": "Lotus"
+          }
+        ],
+        "position": "3",
+        "points": 41,
+        "starts": 11,
+        "wins": 4,
+        "podiums": 5,
+        "poles": 6
+      },
+      {
+        "year": 1966,
+        "teams": [
+          {
+            "id": "lotus",
+            "name": "Lotus"
+          }
+        ],
+        "position": "6",
+        "points": 16,
+        "starts": 8,
+        "wins": 1,
+        "podiums": 2,
+        "poles": 2
+      },
+      {
+        "year": 1965,
+        "teams": [
+          {
+            "id": "lotus",
+            "name": "Lotus"
+          }
+        ],
+        "position": "1",
+        "points": 54,
+        "starts": 9,
+        "wins": 6,
+        "podiums": 6,
+        "poles": 6
+      },
+      {
+        "year": 1964,
+        "teams": [
+          {
+            "id": "lotus",
+            "name": "Lotus"
+          }
+        ],
+        "position": "3",
+        "points": 32,
+        "starts": 10,
+        "wins": 3,
+        "podiums": 3,
+        "poles": 5
+      },
+      {
+        "year": 1963,
+        "teams": [
+          {
+            "id": "lotus",
+            "name": "Lotus"
+          }
+        ],
+        "position": "1",
+        "points": 73,
+        "starts": 10,
+        "wins": 7,
+        "podiums": 9,
+        "poles": 7
+      },
+      {
+        "year": 1962,
+        "teams": [
+          {
+            "id": "lotus",
+            "name": "Lotus"
+          }
+        ],
+        "position": "2",
+        "points": 30,
+        "starts": 9,
+        "wins": 3,
+        "podiums": 3,
+        "poles": 6
+      },
+      {
+        "year": 1961,
+        "teams": [
+          {
+            "id": "lotus",
+            "name": "Lotus"
+          }
+        ],
+        "position": "7",
+        "points": 11,
+        "starts": 8,
+        "wins": 0,
+        "podiums": 2,
+        "poles": 0
+      },
+      {
+        "year": 1960,
+        "teams": [
+          {
+            "id": "lotus",
+            "name": "Lotus"
+          }
+        ],
+        "position": "10",
+        "points": 8,
+        "starts": 6,
+        "wins": 0,
+        "podiums": 1,
+        "poles": 0
+      }
+    ]
+  },
+  {
+    "id": "emerson-fittipaldi",
+    "name": "Emerson Fittipaldi",
+    "flag": "🇧🇷",
+    "code": "FIT",
+    "number": null,
+    "country": "Brazil",
+    "born": "1946-12-12",
+    "died": null,
+    "birthplace": "São Paulo, Brazil",
+    "active": false,
+    "titles": [1972, 1974],
+    "stats": {
+      "starts": 144,
+      "wins": 14,
+      "podiums": 35,
+      "poles": 6,
+      "fastestLaps": 6,
+      "points": 281,
+      "sprintWins": 0
+    },
+    "firstRace": "1970 British Grand Prix",
+    "firstWin": "1970 United States Grand Prix",
+    "lastWin": "1975 British Grand Prix",
+    "seasons": [
+      {
+        "year": 1980,
+        "teams": [
+          {
+            "id": "fittipaldi",
+            "name": "Fittipaldi"
+          }
+        ],
+        "position": "15",
+        "points": 5,
+        "starts": 14,
+        "wins": 0,
+        "podiums": 1,
+        "poles": 0
+      },
+      {
+        "year": 1979,
+        "teams": [
+          {
+            "id": "fittipaldi",
+            "name": "Fittipaldi"
+          }
+        ],
+        "position": "21",
+        "points": 1,
+        "starts": 15,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 1978,
+        "teams": [
+          {
+            "id": "fittipaldi",
+            "name": "Fittipaldi"
+          }
+        ],
+        "position": "10",
+        "points": 17,
+        "starts": 16,
+        "wins": 0,
+        "podiums": 1,
+        "poles": 0
+      },
+      {
+        "year": 1977,
+        "teams": [
+          {
+            "id": "fittipaldi",
+            "name": "Fittipaldi"
+          }
+        ],
+        "position": "12",
+        "points": 11,
+        "starts": 14,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 1976,
+        "teams": [
+          {
+            "id": "fittipaldi",
+            "name": "Fittipaldi"
+          }
+        ],
+        "position": "17",
+        "points": 3,
+        "starts": 15,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 1975,
+        "teams": [
+          {
+            "id": "mclaren",
+            "name": "McLaren"
+          }
+        ],
+        "position": "2",
+        "points": 45,
+        "starts": 13,
+        "wins": 2,
+        "podiums": 6,
+        "poles": 0
+      },
+      {
+        "year": 1974,
+        "teams": [
+          {
+            "id": "mclaren",
+            "name": "McLaren"
+          }
+        ],
+        "position": "1",
+        "points": 55,
+        "starts": 15,
+        "wins": 3,
+        "podiums": 7,
+        "poles": 2
+      },
+      {
+        "year": 1973,
+        "teams": [
+          {
+            "id": "lotus",
+            "name": "Lotus"
+          }
+        ],
+        "position": "2",
+        "points": 55,
+        "starts": 15,
+        "wins": 3,
+        "podiums": 8,
+        "poles": 1
+      },
+      {
+        "year": 1972,
+        "teams": [
+          {
+            "id": "lotus",
+            "name": "Lotus"
+          }
+        ],
+        "position": "1",
+        "points": 61,
+        "starts": 12,
+        "wins": 5,
+        "podiums": 8,
+        "poles": 3
+      },
+      {
+        "year": 1971,
+        "teams": [
+          {
+            "id": "lotus",
+            "name": "Lotus"
+          }
+        ],
+        "position": "6",
+        "points": 16,
+        "starts": 10,
+        "wins": 0,
+        "podiums": 3,
+        "poles": 0
+      },
+      {
+        "year": 1970,
+        "teams": [
+          {
+            "id": "lotus",
+            "name": "Lotus"
+          }
+        ],
+        "position": "10",
+        "points": 12,
+        "starts": 5,
+        "wins": 1,
+        "podiums": 1,
+        "poles": 0
+      }
+    ]
+  },
+  {
+    "id": "mika-hakkinen",
+    "name": "Mika Häkkinen",
+    "flag": "🇫🇮",
+    "code": "HAK",
+    "number": null,
+    "country": "Finland",
+    "born": "1968-09-28",
+    "died": null,
+    "birthplace": "Vantaa, Finland",
+    "active": false,
+    "titles": [1998, 1999],
+    "stats": {
+      "starts": 161,
+      "wins": 20,
+      "podiums": 51,
+      "poles": 26,
+      "fastestLaps": 25,
+      "points": 420,
+      "sprintWins": 0
+    },
+    "firstRace": "1991 United States Grand Prix",
+    "firstWin": "1997 European Grand Prix",
+    "lastWin": "2001 United States Grand Prix",
+    "seasons": [
+      {
+        "year": 2001,
+        "teams": [
+          {
+            "id": "mclaren",
+            "name": "McLaren"
+          }
+        ],
+        "position": "5",
+        "points": 37,
+        "starts": 16,
+        "wins": 2,
+        "podiums": 3,
+        "poles": 0
+      },
+      {
+        "year": 2000,
+        "teams": [
+          {
+            "id": "mclaren",
+            "name": "McLaren"
+          }
+        ],
+        "position": "2",
+        "points": 89,
+        "starts": 17,
+        "wins": 4,
+        "podiums": 11,
+        "poles": 5
+      },
+      {
+        "year": 1999,
+        "teams": [
+          {
+            "id": "mclaren",
+            "name": "McLaren"
+          }
+        ],
+        "position": "1",
+        "points": 76,
+        "starts": 16,
+        "wins": 5,
+        "podiums": 10,
+        "poles": 11
+      },
+      {
+        "year": 1998,
+        "teams": [
+          {
+            "id": "mclaren",
+            "name": "McLaren"
+          }
+        ],
+        "position": "1",
+        "points": 100,
+        "starts": 16,
+        "wins": 8,
+        "podiums": 11,
+        "poles": 9
+      },
+      {
+        "year": 1997,
+        "teams": [
+          {
+            "id": "mclaren",
+            "name": "McLaren"
+          }
+        ],
+        "position": "6",
+        "points": 27,
+        "starts": 17,
+        "wins": 1,
+        "podiums": 3,
+        "poles": 1
+      },
+      {
+        "year": 1996,
+        "teams": [
+          {
+            "id": "mclaren",
+            "name": "McLaren"
+          }
+        ],
+        "position": "5",
+        "points": 31,
+        "starts": 16,
+        "wins": 0,
+        "podiums": 4,
+        "poles": 0
+      },
+      {
+        "year": 1995,
+        "teams": [
+          {
+            "id": "mclaren",
+            "name": "McLaren"
+          }
+        ],
+        "position": "7",
+        "points": 17,
+        "starts": 15,
+        "wins": 0,
+        "podiums": 2,
+        "poles": 0
+      },
+      {
+        "year": 1994,
+        "teams": [
+          {
+            "id": "mclaren",
+            "name": "McLaren"
+          }
+        ],
+        "position": "4",
+        "points": 26,
+        "starts": 15,
+        "wins": 0,
+        "podiums": 6,
+        "poles": 0
+      },
+      {
+        "year": 1993,
+        "teams": [
+          {
+            "id": "mclaren",
+            "name": "McLaren"
+          }
+        ],
+        "position": "15",
+        "points": 4,
+        "starts": 3,
+        "wins": 0,
+        "podiums": 1,
+        "poles": 0
+      },
+      {
+        "year": 1992,
+        "teams": [
+          {
+            "id": "lotus",
+            "name": "Lotus"
+          }
+        ],
+        "position": "8",
+        "points": 11,
+        "starts": 15,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 1991,
+        "teams": [
+          {
+            "id": "lotus",
+            "name": "Lotus"
+          }
+        ],
+        "position": "15",
+        "points": 2,
+        "starts": 15,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      }
+    ]
+  },
+  {
+    "id": "nino-farina",
+    "name": "Nino Farina",
+    "flag": "🇮🇹",
+    "code": "FAR",
+    "number": null,
+    "country": "Italy",
+    "born": "1906-10-30",
+    "died": "1966-06-30",
+    "birthplace": "Turin, Italy",
+    "active": false,
+    "titles": [1950],
+    "stats": {
+      "starts": 33,
+      "wins": 5,
+      "podiums": 19,
+      "poles": 5,
+      "fastestLaps": 5,
+      "points": 127.33,
+      "sprintWins": 0
+    },
+    "firstRace": "1950 British Grand Prix",
+    "firstWin": "1950 British Grand Prix",
+    "lastWin": "1953 German Grand Prix",
+    "seasons": [
+      {
+        "year": 1955,
+        "teams": [
+          {
+            "id": "ferrari",
+            "name": "Ferrari"
+          },
+          {
+            "id": "lancia",
+            "name": "Lancia"
+          }
+        ],
+        "position": "5",
+        "points": 10.33,
+        "starts": 3,
+        "wins": 0,
+        "podiums": 2,
+        "poles": 0
+      },
+      {
+        "year": 1954,
+        "teams": [
+          {
+            "id": "ferrari",
+            "name": "Ferrari"
+          }
+        ],
+        "position": "8",
+        "points": 6,
+        "starts": 2,
+        "wins": 0,
+        "podiums": 1,
+        "poles": 1
+      },
+      {
+        "year": 1953,
+        "teams": [
+          {
+            "id": "ferrari",
+            "name": "Ferrari"
+          }
+        ],
+        "position": "3",
+        "points": 32,
+        "starts": 8,
+        "wins": 1,
+        "podiums": 5,
+        "poles": 0
+      },
+      {
+        "year": 1952,
+        "teams": [
+          {
+            "id": "ferrari",
+            "name": "Ferrari"
+          }
+        ],
+        "position": "2",
+        "points": 27,
+        "starts": 7,
+        "wins": 0,
+        "podiums": 4,
+        "poles": 2
+      },
+      {
+        "year": 1951,
+        "teams": [
+          {
+            "id": "alfa-romeo",
+            "name": "Alfa Romeo"
+          }
+        ],
+        "position": "4",
+        "points": 22,
+        "starts": 7,
+        "wins": 1,
+        "podiums": 4,
+        "poles": 0
+      },
+      {
+        "year": 1950,
+        "teams": [
+          {
+            "id": "alfa-romeo",
+            "name": "Alfa Romeo"
+          }
+        ],
+        "position": "1",
+        "points": 30,
+        "starts": 6,
+        "wins": 3,
+        "podiums": 3,
+        "poles": 2
+      }
+    ]
+  },
+  {
+    "id": "mike-hawthorn",
+    "name": "Mike Hawthorn",
+    "flag": "🇬🇧",
+    "code": "HAW",
+    "number": null,
+    "country": "United Kingdom",
+    "born": "1929-04-10",
+    "died": "1959-01-22",
+    "birthplace": "Mexborough, United Kingdom",
+    "active": false,
+    "titles": [1958],
+    "stats": {
+      "starts": 45,
+      "wins": 3,
+      "podiums": 18,
+      "poles": 4,
+      "fastestLaps": 6,
+      "points": 127.64,
+      "sprintWins": 0
+    },
+    "firstRace": "1952 Belgian Grand Prix",
+    "firstWin": "1953 French Grand Prix",
+    "lastWin": "1958 French Grand Prix",
+    "seasons": [
+      {
+        "year": 1958,
+        "teams": [
+          {
+            "id": "ferrari",
+            "name": "Ferrari"
+          }
+        ],
+        "position": "1",
+        "points": 49,
+        "starts": 10,
+        "wins": 1,
+        "podiums": 7,
+        "poles": 4
+      },
+      {
+        "year": 1957,
+        "teams": [
+          {
+            "id": "ferrari",
+            "name": "Ferrari"
+          }
+        ],
+        "position": "4",
+        "points": 13,
+        "starts": 6,
+        "wins": 0,
+        "podiums": 2,
+        "poles": 0
+      },
+      {
+        "year": 1956,
+        "teams": [
+          {
+            "id": "maserati",
+            "name": "Maserati"
+          },
+          {
+            "id": "brm",
+            "name": "BRM"
+          },
+          {
+            "id": "vanwall",
+            "name": "Vanwall"
+          }
+        ],
+        "position": "12",
+        "points": 4,
+        "starts": 3,
+        "wins": 0,
+        "podiums": 1,
+        "poles": 0
+      },
+      {
+        "year": 1955,
+        "teams": [
+          {
+            "id": "vanwall",
+            "name": "Vanwall"
+          },
+          {
+            "id": "ferrari",
+            "name": "Ferrari"
+          }
+        ],
+        "position": null,
+        "points": 0,
+        "starts": 5,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 1954,
+        "teams": [
+          {
+            "id": "ferrari",
+            "name": "Ferrari"
+          }
+        ],
+        "position": "3",
+        "points": 24.64,
+        "starts": 8,
+        "wins": 1,
+        "podiums": 4,
+        "poles": 0
+      },
+      {
+        "year": 1953,
+        "teams": [
+          {
+            "id": "ferrari",
+            "name": "Ferrari"
+          }
+        ],
+        "position": "4",
+        "points": 27,
+        "starts": 8,
+        "wins": 1,
+        "podiums": 3,
+        "poles": 0
+      },
+      {
+        "year": 1952,
+        "teams": [
+          {
+            "id": "cooper",
+            "name": "Cooper"
+          }
+        ],
+        "position": "5",
+        "points": 10,
+        "starts": 5,
+        "wins": 0,
+        "podiums": 1,
+        "poles": 0
+      }
+    ]
+  },
+  {
+    "id": "phil-hill",
+    "name": "Phil Hill",
+    "flag": "🇺🇸",
+    "code": "HIL",
+    "number": null,
+    "country": "United States of America",
+    "born": "1927-04-20",
+    "died": "2008-08-28",
+    "birthplace": "Miami, United States of America",
+    "active": false,
+    "titles": [1961],
+    "stats": {
+      "starts": 48,
+      "wins": 3,
+      "podiums": 16,
+      "poles": 6,
+      "fastestLaps": 6,
+      "points": 98,
+      "sprintWins": 0
+    },
+    "firstRace": "1958 French Grand Prix",
+    "firstWin": "1960 Italian Grand Prix",
+    "lastWin": "1961 Italian Grand Prix",
+    "seasons": [
+      {
+        "year": 1964,
+        "teams": [
+          {
+            "id": "cooper",
+            "name": "Cooper"
+          }
+        ],
+        "position": "19",
+        "points": 1,
+        "starts": 9,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 1963,
+        "teams": [
+          {
+            "id": "ats",
+            "name": "ATS"
+          },
+          {
+            "id": "lotus",
+            "name": "Lotus"
+          }
+        ],
+        "position": null,
+        "points": 0,
+        "starts": 6,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 1962,
+        "teams": [
+          {
+            "id": "ferrari",
+            "name": "Ferrari"
+          },
+          {
+            "id": "porsche",
+            "name": "Porsche"
+          }
+        ],
+        "position": "6",
+        "points": 14,
+        "starts": 6,
+        "wins": 0,
+        "podiums": 3,
+        "poles": 0
+      },
+      {
+        "year": 1961,
+        "teams": [
+          {
+            "id": "ferrari",
+            "name": "Ferrari"
+          }
+        ],
+        "position": "1",
+        "points": 38,
+        "starts": 7,
+        "wins": 2,
+        "podiums": 6,
+        "poles": 5
+      },
+      {
+        "year": 1960,
+        "teams": [
+          {
+            "id": "ferrari",
+            "name": "Ferrari"
+          },
+          {
+            "id": "cooper",
+            "name": "Cooper"
+          }
+        ],
+        "position": "5",
+        "points": 16,
+        "starts": 9,
+        "wins": 1,
+        "podiums": 2,
+        "poles": 1
+      },
+      {
+        "year": 1959,
+        "teams": [
+          {
+            "id": "ferrari",
+            "name": "Ferrari"
+          }
+        ],
+        "position": "4",
+        "points": 20,
+        "starts": 7,
+        "wins": 0,
+        "podiums": 3,
+        "poles": 0
+      },
+      {
+        "year": 1958,
+        "teams": [
+          {
+            "id": "maserati",
+            "name": "Maserati"
+          },
+          {
+            "id": "ferrari",
+            "name": "Ferrari"
+          }
+        ],
+        "position": "10",
+        "points": 9,
+        "starts": 4,
+        "wins": 0,
+        "podiums": 2,
+        "poles": 0
+      }
+    ]
+  },
+  {
+    "id": "john-surtees",
+    "name": "John Surtees",
+    "flag": "🇬🇧",
+    "code": "SUR",
+    "number": null,
+    "country": "United Kingdom",
+    "born": "1934-02-11",
+    "died": "2017-03-10",
+    "birthplace": "Tatsfield, United Kingdom",
+    "active": false,
+    "titles": [1964],
+    "stats": {
+      "starts": 111,
+      "wins": 6,
+      "podiums": 24,
+      "poles": 8,
+      "fastestLaps": 11,
+      "points": 180,
+      "sprintWins": 0
+    },
+    "firstRace": "1960 Monaco Grand Prix",
+    "firstWin": "1963 German Grand Prix",
+    "lastWin": "1967 Italian Grand Prix",
+    "seasons": [
+      {
+        "year": 1972,
+        "teams": [
+          {
+            "id": "surtees",
+            "name": "Surtees"
+          }
+        ],
+        "position": null,
+        "points": 0,
+        "starts": 1,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 1971,
+        "teams": [
+          {
+            "id": "surtees",
+            "name": "Surtees"
+          }
+        ],
+        "position": "19",
+        "points": 3,
+        "starts": 11,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 1970,
+        "teams": [
+          {
+            "id": "mclaren",
+            "name": "McLaren"
+          },
+          {
+            "id": "surtees",
+            "name": "Surtees"
+          }
+        ],
+        "position": "18",
+        "points": 3,
+        "starts": 11,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 1969,
+        "teams": [
+          {
+            "id": "brm",
+            "name": "BRM"
+          }
+        ],
+        "position": "11",
+        "points": 6,
+        "starts": 9,
+        "wins": 0,
+        "podiums": 1,
+        "poles": 0
+      },
+      {
+        "year": 1968,
+        "teams": [
+          {
+            "id": "honda",
+            "name": "Honda"
+          }
+        ],
+        "position": "8",
+        "points": 12,
+        "starts": 12,
+        "wins": 0,
+        "podiums": 2,
+        "poles": 1
+      },
+      {
+        "year": 1967,
+        "teams": [
+          {
+            "id": "honda",
+            "name": "Honda"
+          }
+        ],
+        "position": "4",
+        "points": 20,
+        "starts": 9,
+        "wins": 1,
+        "podiums": 2,
+        "poles": 0
+      },
+      {
+        "year": 1966,
+        "teams": [
+          {
+            "id": "ferrari",
+            "name": "Ferrari"
+          },
+          {
+            "id": "cooper",
+            "name": "Cooper"
+          }
+        ],
+        "position": "2",
+        "points": 28,
+        "starts": 9,
+        "wins": 2,
+        "podiums": 4,
+        "poles": 2
+      },
+      {
+        "year": 1965,
+        "teams": [
+          {
+            "id": "ferrari",
+            "name": "Ferrari"
+          }
+        ],
+        "position": "5",
+        "points": 17,
+        "starts": 8,
+        "wins": 0,
+        "podiums": 3,
+        "poles": 0
+      },
+      {
+        "year": 1964,
+        "teams": [
+          {
+            "id": "ferrari",
+            "name": "Ferrari"
+          }
+        ],
+        "position": "1",
+        "points": 40,
+        "starts": 10,
+        "wins": 2,
+        "podiums": 6,
+        "poles": 2
+      },
+      {
+        "year": 1963,
+        "teams": [
+          {
+            "id": "ferrari",
+            "name": "Ferrari"
+          }
+        ],
+        "position": "4",
+        "points": 22,
+        "starts": 10,
+        "wins": 1,
+        "podiums": 3,
+        "poles": 1
+      },
+      {
+        "year": 1962,
+        "teams": [
+          {
+            "id": "lola",
+            "name": "Lola"
+          }
+        ],
+        "position": "4",
+        "points": 19,
+        "starts": 9,
+        "wins": 0,
+        "podiums": 2,
+        "poles": 1
+      },
+      {
+        "year": 1961,
+        "teams": [
+          {
+            "id": "cooper",
+            "name": "Cooper"
+          }
+        ],
+        "position": "12",
+        "points": 4,
+        "starts": 8,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 1960,
+        "teams": [
+          {
+            "id": "lotus",
+            "name": "Lotus"
+          }
+        ],
+        "position": "12",
+        "points": 6,
+        "starts": 4,
+        "wins": 0,
+        "podiums": 1,
+        "poles": 1
+      }
+    ]
+  },
+  {
+    "id": "denny-hulme",
+    "name": "Denny Hulme",
+    "flag": "🇳🇿",
+    "code": "HUL",
+    "number": null,
+    "country": "New Zealand",
+    "born": "1936-06-18",
+    "died": "1992-10-04",
+    "birthplace": "Motueka, New Zealand",
+    "active": false,
+    "titles": [1967],
+    "stats": {
+      "starts": 112,
+      "wins": 8,
+      "podiums": 33,
+      "poles": 1,
+      "fastestLaps": 9,
+      "points": 248,
+      "sprintWins": 0
+    },
+    "firstRace": "1965 Monaco Grand Prix",
+    "firstWin": "1967 Monaco Grand Prix",
+    "lastWin": "1974 Argentine Grand Prix",
+    "seasons": [
+      {
+        "year": 1974,
+        "teams": [
+          {
+            "id": "mclaren",
+            "name": "McLaren"
+          }
+        ],
+        "position": "7",
+        "points": 20,
+        "starts": 15,
+        "wins": 1,
+        "podiums": 2,
+        "poles": 0
+      },
+      {
+        "year": 1973,
+        "teams": [
+          {
+            "id": "mclaren",
+            "name": "McLaren"
+          }
+        ],
+        "position": "6",
+        "points": 26,
+        "starts": 15,
+        "wins": 1,
+        "podiums": 3,
+        "poles": 1
+      },
+      {
+        "year": 1972,
+        "teams": [
+          {
+            "id": "mclaren",
+            "name": "McLaren"
+          }
+        ],
+        "position": "3",
+        "points": 39,
+        "starts": 12,
+        "wins": 1,
+        "podiums": 7,
+        "poles": 0
+      },
+      {
+        "year": 1971,
+        "teams": [
+          {
+            "id": "mclaren",
+            "name": "McLaren"
+          }
+        ],
+        "position": "12",
+        "points": 9,
+        "starts": 10,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 1970,
+        "teams": [
+          {
+            "id": "mclaren",
+            "name": "McLaren"
+          }
+        ],
+        "position": "4",
+        "points": 27,
+        "starts": 11,
+        "wins": 0,
+        "podiums": 4,
+        "poles": 0
+      },
+      {
+        "year": 1969,
+        "teams": [
+          {
+            "id": "mclaren",
+            "name": "McLaren"
+          }
+        ],
+        "position": "6",
+        "points": 20,
+        "starts": 11,
+        "wins": 1,
+        "podiums": 2,
+        "poles": 0
+      },
+      {
+        "year": 1968,
+        "teams": [
+          {
+            "id": "mclaren",
+            "name": "McLaren"
+          }
+        ],
+        "position": "3",
+        "points": 33,
+        "starts": 12,
+        "wins": 2,
+        "podiums": 3,
+        "poles": 0
+      },
+      {
+        "year": 1967,
+        "teams": [
+          {
+            "id": "brabham",
+            "name": "Brabham"
+          }
+        ],
+        "position": "1",
+        "points": 51,
+        "starts": 11,
+        "wins": 2,
+        "podiums": 8,
+        "poles": 0
+      },
+      {
+        "year": 1966,
+        "teams": [
+          {
+            "id": "brabham",
+            "name": "Brabham"
+          }
+        ],
+        "position": "4",
+        "points": 18,
+        "starts": 9,
+        "wins": 0,
+        "podiums": 4,
+        "poles": 0
+      },
+      {
+        "year": 1965,
+        "teams": [
+          {
+            "id": "brabham",
+            "name": "Brabham"
+          }
+        ],
+        "position": "11",
+        "points": 5,
+        "starts": 6,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      }
+    ]
+  },
+  {
+    "id": "jochen-rindt",
+    "name": "Jochen Rindt",
+    "flag": "🇦🇹",
+    "code": "RIN",
+    "number": null,
+    "country": "Austria",
+    "born": "1942-04-18",
+    "died": "1970-09-05",
+    "birthplace": "Mainz, Germany",
+    "active": false,
+    "titles": [1970],
+    "stats": {
+      "starts": 60,
+      "wins": 6,
+      "podiums": 13,
+      "poles": 10,
+      "fastestLaps": 3,
+      "points": 109,
+      "sprintWins": 0
+    },
+    "firstRace": "1964 Austrian Grand Prix",
+    "firstWin": "1969 United States Grand Prix",
+    "lastWin": "1970 German Grand Prix",
+    "seasons": [
+      {
+        "year": 1970,
+        "teams": [
+          {
+            "id": "lotus",
+            "name": "Lotus"
+          }
+        ],
+        "position": "1",
+        "points": 45,
+        "starts": 9,
+        "wins": 5,
+        "podiums": 5,
+        "poles": 3
+      },
+      {
+        "year": 1969,
+        "teams": [
+          {
+            "id": "lotus",
+            "name": "Lotus"
+          }
+        ],
+        "position": "4",
+        "points": 22,
+        "starts": 10,
+        "wins": 1,
+        "podiums": 3,
+        "poles": 5
+      },
+      {
+        "year": 1968,
+        "teams": [
+          {
+            "id": "brabham",
+            "name": "Brabham"
+          }
+        ],
+        "position": "12",
+        "points": 8,
+        "starts": 12,
+        "wins": 0,
+        "podiums": 2,
+        "poles": 2
+      },
+      {
+        "year": 1967,
+        "teams": [
+          {
+            "id": "cooper",
+            "name": "Cooper"
+          }
+        ],
+        "position": "12",
+        "points": 6,
+        "starts": 10,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 1966,
+        "teams": [
+          {
+            "id": "cooper",
+            "name": "Cooper"
+          }
+        ],
+        "position": "3",
+        "points": 24,
+        "starts": 9,
+        "wins": 0,
+        "podiums": 3,
+        "poles": 0
+      },
+      {
+        "year": 1965,
+        "teams": [
+          {
+            "id": "cooper",
+            "name": "Cooper"
+          }
+        ],
+        "position": "13",
+        "points": 4,
+        "starts": 9,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 1964,
+        "teams": [
+          {
+            "id": "brabham",
+            "name": "Brabham"
+          }
+        ],
+        "position": null,
+        "points": 0,
+        "starts": 1,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      }
+    ]
+  },
+  {
+    "id": "james-hunt",
+    "name": "James Hunt",
+    "flag": "🇬🇧",
+    "code": "HUN",
+    "number": null,
+    "country": "United Kingdom",
+    "born": "1947-08-29",
+    "died": "1993-06-15",
+    "birthplace": "Belmont, United Kingdom",
+    "active": false,
+    "titles": [1976],
+    "stats": {
+      "starts": 92,
+      "wins": 10,
+      "podiums": 23,
+      "poles": 14,
+      "fastestLaps": 8,
+      "points": 179,
+      "sprintWins": 0
+    },
+    "firstRace": "1973 Monaco Grand Prix",
+    "firstWin": "1975 Dutch Grand Prix",
+    "lastWin": "1977 Japanese Grand Prix",
+    "seasons": [
+      {
+        "year": 1979,
+        "teams": [
+          {
+            "id": "wolf",
+            "name": "Wolf"
+          }
+        ],
+        "position": null,
+        "points": 0,
+        "starts": 7,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 1978,
+        "teams": [
+          {
+            "id": "mclaren",
+            "name": "McLaren"
+          }
+        ],
+        "position": "13",
+        "points": 8,
+        "starts": 16,
+        "wins": 0,
+        "podiums": 1,
+        "poles": 0
+      },
+      {
+        "year": 1977,
+        "teams": [
+          {
+            "id": "mclaren",
+            "name": "McLaren"
+          }
+        ],
+        "position": "5",
+        "points": 40,
+        "starts": 17,
+        "wins": 3,
+        "podiums": 5,
+        "poles": 6
+      },
+      {
+        "year": 1976,
+        "teams": [
+          {
+            "id": "mclaren",
+            "name": "McLaren"
+          }
+        ],
+        "position": "1",
+        "points": 69,
+        "starts": 16,
+        "wins": 6,
+        "podiums": 8,
+        "poles": 8
+      },
+      {
+        "year": 1975,
+        "teams": [
+          {
+            "id": "hesketh",
+            "name": "Hesketh"
+          }
+        ],
+        "position": "4",
+        "points": 33,
+        "starts": 14,
+        "wins": 1,
+        "podiums": 4,
+        "poles": 0
+      },
+      {
+        "year": 1974,
+        "teams": [
+          {
+            "id": "march",
+            "name": "March"
+          },
+          {
+            "id": "hesketh",
+            "name": "Hesketh"
+          }
+        ],
+        "position": "8",
+        "points": 15,
+        "starts": 15,
+        "wins": 0,
+        "podiums": 3,
+        "poles": 0
+      },
+      {
+        "year": 1973,
+        "teams": [
+          {
+            "id": "march",
+            "name": "March"
+          }
+        ],
+        "position": "8",
+        "points": 14,
+        "starts": 7,
+        "wins": 0,
+        "podiums": 2,
+        "poles": 0
+      }
+    ]
+  },
+  {
+    "id": "mario-andretti",
+    "name": "Mario Andretti",
+    "flag": "🇺🇸",
+    "code": "AND",
+    "number": null,
+    "country": "United States of America",
+    "born": "1940-02-28",
+    "died": null,
+    "birthplace": "Montona, Croatia",
+    "active": false,
+    "titles": [1978],
+    "stats": {
+      "starts": 128,
+      "wins": 12,
+      "podiums": 19,
+      "poles": 18,
+      "fastestLaps": 10,
+      "points": 180,
+      "sprintWins": 0
+    },
+    "firstRace": "1968 United States Grand Prix",
+    "firstWin": "1971 South African Grand Prix",
+    "lastWin": "1978 Dutch Grand Prix",
+    "seasons": [
+      {
+        "year": 1982,
+        "teams": [
+          {
+            "id": "williams",
+            "name": "Williams"
+          },
+          {
+            "id": "ferrari",
+            "name": "Ferrari"
+          }
+        ],
+        "position": "19",
+        "points": 4,
+        "starts": 3,
+        "wins": 0,
+        "podiums": 1,
+        "poles": 1
+      },
+      {
+        "year": 1981,
+        "teams": [
+          {
+            "id": "alfa-romeo",
+            "name": "Alfa Romeo"
+          }
+        ],
+        "position": "17",
+        "points": 3,
+        "starts": 15,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 1980,
+        "teams": [
+          {
+            "id": "lotus",
+            "name": "Lotus"
+          }
+        ],
+        "position": "20",
+        "points": 1,
+        "starts": 14,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 1979,
+        "teams": [
+          {
+            "id": "lotus",
+            "name": "Lotus"
+          }
+        ],
+        "position": "12",
+        "points": 14,
+        "starts": 15,
+        "wins": 0,
+        "podiums": 1,
+        "poles": 0
+      },
+      {
+        "year": 1978,
+        "teams": [
+          {
+            "id": "lotus",
+            "name": "Lotus"
+          }
+        ],
+        "position": "1",
+        "points": 64,
+        "starts": 16,
+        "wins": 6,
+        "podiums": 7,
+        "poles": 8
+      },
+      {
+        "year": 1977,
+        "teams": [
+          {
+            "id": "lotus",
+            "name": "Lotus"
+          }
+        ],
+        "position": "3",
+        "points": 47,
+        "starts": 17,
+        "wins": 4,
+        "podiums": 5,
+        "poles": 7
+      },
+      {
+        "year": 1976,
+        "teams": [
+          {
+            "id": "lotus",
+            "name": "Lotus"
+          },
+          {
+            "id": "parnelli",
+            "name": "Parnelli"
+          }
+        ],
+        "position": "6",
+        "points": 22,
+        "starts": 15,
+        "wins": 1,
+        "podiums": 3,
+        "poles": 1
+      },
+      {
+        "year": 1975,
+        "teams": [
+          {
+            "id": "parnelli",
+            "name": "Parnelli"
+          }
+        ],
+        "position": "14",
+        "points": 5,
+        "starts": 12,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 1974,
+        "teams": [
+          {
+            "id": "parnelli",
+            "name": "Parnelli"
+          }
+        ],
+        "position": null,
+        "points": 0,
+        "starts": 2,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 1972,
+        "teams": [
+          {
+            "id": "ferrari",
+            "name": "Ferrari"
+          }
+        ],
+        "position": "12",
+        "points": 4,
+        "starts": 5,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 1971,
+        "teams": [
+          {
+            "id": "ferrari",
+            "name": "Ferrari"
+          }
+        ],
+        "position": "8",
+        "points": 12,
+        "starts": 5,
+        "wins": 1,
+        "podiums": 1,
+        "poles": 0
+      },
+      {
+        "year": 1970,
+        "teams": [
+          {
+            "id": "march",
+            "name": "March"
+          }
+        ],
+        "position": "15",
+        "points": 4,
+        "starts": 5,
+        "wins": 0,
+        "podiums": 1,
+        "poles": 0
+      },
+      {
+        "year": 1969,
+        "teams": [
+          {
+            "id": "lotus",
+            "name": "Lotus"
+          }
+        ],
+        "position": null,
+        "points": 0,
+        "starts": 3,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 1968,
+        "teams": [
+          {
+            "id": "lotus",
+            "name": "Lotus"
+          }
+        ],
+        "position": null,
+        "points": 0,
+        "starts": 1,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 1
+      }
+    ]
+  },
+  {
+    "id": "jody-scheckter",
+    "name": "Jody Scheckter",
+    "flag": "🇿🇦",
+    "code": "SCH",
+    "number": null,
+    "country": "South Africa",
+    "born": "1950-01-29",
+    "died": null,
+    "birthplace": "East London, South Africa",
+    "active": false,
+    "titles": [1979],
+    "stats": {
+      "starts": 112,
+      "wins": 10,
+      "podiums": 33,
+      "poles": 3,
+      "fastestLaps": 5,
+      "points": 255,
+      "sprintWins": 0
+    },
+    "firstRace": "1972 United States Grand Prix",
+    "firstWin": "1974 Swedish Grand Prix",
+    "lastWin": "1979 Italian Grand Prix",
+    "seasons": [
+      {
+        "year": 1980,
+        "teams": [
+          {
+            "id": "ferrari",
+            "name": "Ferrari"
+          }
+        ],
+        "position": "19",
+        "points": 2,
+        "starts": 13,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 1979,
+        "teams": [
+          {
+            "id": "ferrari",
+            "name": "Ferrari"
+          }
+        ],
+        "position": "1",
+        "points": 60,
+        "starts": 15,
+        "wins": 3,
+        "podiums": 6,
+        "poles": 1
+      },
+      {
+        "year": 1978,
+        "teams": [
+          {
+            "id": "wolf",
+            "name": "Wolf"
+          }
+        ],
+        "position": "7",
+        "points": 24,
+        "starts": 16,
+        "wins": 0,
+        "podiums": 4,
+        "poles": 0
+      },
+      {
+        "year": 1977,
+        "teams": [
+          {
+            "id": "wolf",
+            "name": "Wolf"
+          }
+        ],
+        "position": "2",
+        "points": 55,
+        "starts": 17,
+        "wins": 3,
+        "podiums": 9,
+        "poles": 1
+      },
+      {
+        "year": 1976,
+        "teams": [
+          {
+            "id": "tyrrell",
+            "name": "Tyrrell"
+          }
+        ],
+        "position": "3",
+        "points": 49,
+        "starts": 16,
+        "wins": 1,
+        "podiums": 5,
+        "poles": 1
+      },
+      {
+        "year": 1975,
+        "teams": [
+          {
+            "id": "tyrrell",
+            "name": "Tyrrell"
+          }
+        ],
+        "position": "7",
+        "points": 20,
+        "starts": 14,
+        "wins": 1,
+        "podiums": 3,
+        "poles": 0
+      },
+      {
+        "year": 1974,
+        "teams": [
+          {
+            "id": "tyrrell",
+            "name": "Tyrrell"
+          }
+        ],
+        "position": "3",
+        "points": 45,
+        "starts": 15,
+        "wins": 2,
+        "podiums": 6,
+        "poles": 0
+      },
+      {
+        "year": 1973,
+        "teams": [
+          {
+            "id": "mclaren",
+            "name": "McLaren"
+          }
+        ],
+        "position": null,
+        "points": 0,
+        "starts": 5,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 1972,
+        "teams": [
+          {
+            "id": "mclaren",
+            "name": "McLaren"
+          }
+        ],
+        "position": null,
+        "points": 0,
+        "starts": 1,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      }
+    ]
+  },
+  {
+    "id": "alan-jones",
+    "name": "Alan Jones",
+    "flag": "🇦🇺",
+    "code": "JON",
+    "number": null,
+    "country": "Australia",
+    "born": "1946-11-02",
+    "died": "2026-11-05",
+    "birthplace": "Melbourne, Australia",
+    "active": false,
+    "titles": [1980],
+    "stats": {
+      "starts": 116,
+      "wins": 12,
+      "podiums": 24,
+      "poles": 6,
+      "fastestLaps": 13,
+      "points": 206,
+      "sprintWins": 0
+    },
+    "firstRace": "1975 Spanish Grand Prix",
+    "firstWin": "1977 Austrian Grand Prix",
+    "lastWin": "1981 Caesars Palace Grand Prix",
+    "seasons": [
+      {
+        "year": 1986,
+        "teams": [
+          {
+            "id": "lola",
+            "name": "Lola"
+          }
+        ],
+        "position": "12",
+        "points": 4,
+        "starts": 16,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 1985,
+        "teams": [
+          {
+            "id": "lola",
+            "name": "Lola"
+          }
+        ],
+        "position": null,
+        "points": 0,
+        "starts": 3,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 1983,
+        "teams": [
+          {
+            "id": "arrows",
+            "name": "Arrows"
+          }
+        ],
+        "position": null,
+        "points": 0,
+        "starts": 1,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 1981,
+        "teams": [
+          {
+            "id": "williams",
+            "name": "Williams"
+          }
+        ],
+        "position": "3",
+        "points": 46,
+        "starts": 15,
+        "wins": 2,
+        "podiums": 6,
+        "poles": 0
+      },
+      {
+        "year": 1980,
+        "teams": [
+          {
+            "id": "williams",
+            "name": "Williams"
+          }
+        ],
+        "position": "1",
+        "points": 71,
+        "starts": 14,
+        "wins": 5,
+        "podiums": 10,
+        "poles": 3
+      },
+      {
+        "year": 1979,
+        "teams": [
+          {
+            "id": "williams",
+            "name": "Williams"
+          }
+        ],
+        "position": "3",
+        "points": 43,
+        "starts": 15,
+        "wins": 4,
+        "podiums": 5,
+        "poles": 3
+      },
+      {
+        "year": 1978,
+        "teams": [
+          {
+            "id": "williams",
+            "name": "Williams"
+          }
+        ],
+        "position": "11",
+        "points": 11,
+        "starts": 16,
+        "wins": 0,
+        "podiums": 1,
+        "poles": 0
+      },
+      {
+        "year": 1977,
+        "teams": [
+          {
+            "id": "shadow",
+            "name": "Shadow"
+          }
+        ],
+        "position": "7",
+        "points": 22,
+        "starts": 14,
+        "wins": 1,
+        "podiums": 2,
+        "poles": 0
+      },
+      {
+        "year": 1976,
+        "teams": [
+          {
+            "id": "surtees",
+            "name": "Surtees"
+          }
+        ],
+        "position": "15",
+        "points": 7,
+        "starts": 14,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 1975,
+        "teams": [
+          {
+            "id": "hesketh",
+            "name": "Hesketh"
+          },
+          {
+            "id": "hill",
+            "name": "Hill"
+          }
+        ],
+        "position": "17",
+        "points": 2,
+        "starts": 8,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      }
+    ]
+  },
+  {
+    "id": "keke-rosberg",
+    "name": "Keke Rosberg",
+    "flag": "🇫🇮",
+    "code": "ROS",
+    "number": null,
+    "country": "Finland",
+    "born": "1948-12-06",
+    "died": null,
+    "birthplace": "Solna, Sweden",
+    "active": false,
+    "titles": [1982],
+    "stats": {
+      "starts": 114,
+      "wins": 5,
+      "podiums": 17,
+      "poles": 5,
+      "fastestLaps": 3,
+      "points": 159.5,
+      "sprintWins": 0
+    },
+    "firstRace": "1978 South African Grand Prix",
+    "firstWin": "1982 Swiss Grand Prix",
+    "lastWin": "1985 Australian Grand Prix",
+    "seasons": [
+      {
+        "year": 1986,
+        "teams": [
+          {
+            "id": "mclaren",
+            "name": "McLaren"
+          }
+        ],
+        "position": "6",
+        "points": 22,
+        "starts": 16,
+        "wins": 0,
+        "podiums": 1,
+        "poles": 1
+      },
+      {
+        "year": 1985,
+        "teams": [
+          {
+            "id": "williams",
+            "name": "Williams"
+          }
+        ],
+        "position": "3",
+        "points": 40,
+        "starts": 16,
+        "wins": 2,
+        "podiums": 5,
+        "poles": 2
+      },
+      {
+        "year": 1984,
+        "teams": [
+          {
+            "id": "williams",
+            "name": "Williams"
+          }
+        ],
+        "position": "8",
+        "points": 20.5,
+        "starts": 16,
+        "wins": 1,
+        "podiums": 2,
+        "poles": 0
+      },
+      {
+        "year": 1983,
+        "teams": [
+          {
+            "id": "williams",
+            "name": "Williams"
+          }
+        ],
+        "position": "5",
+        "points": 27,
+        "starts": 15,
+        "wins": 1,
+        "podiums": 2,
+        "poles": 1
+      },
+      {
+        "year": 1982,
+        "teams": [
+          {
+            "id": "williams",
+            "name": "Williams"
+          }
+        ],
+        "position": "1",
+        "points": 44,
+        "starts": 15,
+        "wins": 1,
+        "podiums": 6,
+        "poles": 1
+      },
+      {
+        "year": 1981,
+        "teams": [
+          {
+            "id": "fittipaldi",
+            "name": "Fittipaldi"
+          }
+        ],
+        "position": null,
+        "points": 0,
+        "starts": 9,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 1980,
+        "teams": [
+          {
+            "id": "fittipaldi",
+            "name": "Fittipaldi"
+          }
+        ],
+        "position": "10",
+        "points": 6,
+        "starts": 11,
+        "wins": 0,
+        "podiums": 1,
+        "poles": 0
+      },
+      {
+        "year": 1979,
+        "teams": [
+          {
+            "id": "wolf",
+            "name": "Wolf"
+          }
+        ],
+        "position": null,
+        "points": 0,
+        "starts": 7,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 1978,
+        "teams": [
+          {
+            "id": "theodore",
+            "name": "Theodore"
+          },
+          {
+            "id": "ats-wheels",
+            "name": "ATS"
+          },
+          {
+            "id": "wolf",
+            "name": "Wolf"
+          }
+        ],
+        "position": null,
+        "points": 0,
+        "starts": 9,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      }
+    ]
+  },
+  {
+    "id": "nigel-mansell",
+    "name": "Nigel Mansell",
+    "flag": "🇬🇧",
+    "code": "MAN",
+    "number": null,
+    "country": "United Kingdom",
+    "born": "1953-08-08",
+    "died": null,
+    "birthplace": "Upton-upon-Severn, United Kingdom",
+    "active": false,
+    "titles": [1992],
+    "stats": {
+      "starts": 187,
+      "wins": 31,
+      "podiums": 59,
+      "poles": 32,
+      "fastestLaps": 30,
+      "points": 482,
+      "sprintWins": 0
+    },
+    "firstRace": "1980 Austrian Grand Prix",
+    "firstWin": "1985 European Grand Prix",
+    "lastWin": "1994 Australian Grand Prix",
+    "seasons": [
+      {
+        "year": 1995,
+        "teams": [
+          {
+            "id": "mclaren",
+            "name": "McLaren"
+          }
+        ],
+        "position": null,
+        "points": 0,
+        "starts": 2,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 1994,
+        "teams": [
+          {
+            "id": "williams",
+            "name": "Williams"
+          }
+        ],
+        "position": "9",
+        "points": 13,
+        "starts": 4,
+        "wins": 1,
+        "podiums": 1,
+        "poles": 1
+      },
+      {
+        "year": 1992,
+        "teams": [
+          {
+            "id": "williams",
+            "name": "Williams"
+          }
+        ],
+        "position": "1",
+        "points": 108,
+        "starts": 16,
+        "wins": 9,
+        "podiums": 12,
+        "poles": 14
+      },
+      {
+        "year": 1991,
+        "teams": [
+          {
+            "id": "williams",
+            "name": "Williams"
+          }
+        ],
+        "position": "2",
+        "points": 72,
+        "starts": 16,
+        "wins": 5,
+        "podiums": 9,
+        "poles": 2
+      },
+      {
+        "year": 1990,
+        "teams": [
+          {
+            "id": "ferrari",
+            "name": "Ferrari"
+          }
+        ],
+        "position": "5",
+        "points": 37,
+        "starts": 16,
+        "wins": 1,
+        "podiums": 5,
+        "poles": 3
+      },
+      {
+        "year": 1989,
+        "teams": [
+          {
+            "id": "ferrari",
+            "name": "Ferrari"
+          }
+        ],
+        "position": "4",
+        "points": 38,
+        "starts": 15,
+        "wins": 2,
+        "podiums": 6,
+        "poles": 0
+      },
+      {
+        "year": 1988,
+        "teams": [
+          {
+            "id": "williams",
+            "name": "Williams"
+          }
+        ],
+        "position": "9",
+        "points": 12,
+        "starts": 14,
+        "wins": 0,
+        "podiums": 2,
+        "poles": 0
+      },
+      {
+        "year": 1987,
+        "teams": [
+          {
+            "id": "williams",
+            "name": "Williams"
+          }
+        ],
+        "position": "2",
+        "points": 61,
+        "starts": 14,
+        "wins": 6,
+        "podiums": 7,
+        "poles": 8
+      },
+      {
+        "year": 1986,
+        "teams": [
+          {
+            "id": "williams",
+            "name": "Williams"
+          }
+        ],
+        "position": "2",
+        "points": 72,
+        "starts": 16,
+        "wins": 5,
+        "podiums": 9,
+        "poles": 2
+      },
+      {
+        "year": 1985,
+        "teams": [
+          {
+            "id": "williams",
+            "name": "Williams"
+          }
+        ],
+        "position": "6",
+        "points": 31,
+        "starts": 15,
+        "wins": 2,
+        "podiums": 3,
+        "poles": 1
+      },
+      {
+        "year": 1984,
+        "teams": [
+          {
+            "id": "lotus",
+            "name": "Lotus"
+          }
+        ],
+        "position": "10",
+        "points": 13,
+        "starts": 16,
+        "wins": 0,
+        "podiums": 2,
+        "poles": 1
+      },
+      {
+        "year": 1983,
+        "teams": [
+          {
+            "id": "lotus",
+            "name": "Lotus"
+          }
+        ],
+        "position": "13",
+        "points": 10,
+        "starts": 15,
+        "wins": 0,
+        "podiums": 1,
+        "poles": 0
+      },
+      {
+        "year": 1982,
+        "teams": [
+          {
+            "id": "lotus",
+            "name": "Lotus"
+          }
+        ],
+        "position": "14",
+        "points": 7,
+        "starts": 13,
+        "wins": 0,
+        "podiums": 1,
+        "poles": 0
+      },
+      {
+        "year": 1981,
+        "teams": [
+          {
+            "id": "lotus",
+            "name": "Lotus"
+          }
+        ],
+        "position": "14",
+        "points": 8,
+        "starts": 13,
+        "wins": 0,
+        "podiums": 1,
+        "poles": 0
+      },
+      {
+        "year": 1980,
+        "teams": [
+          {
+            "id": "lotus",
+            "name": "Lotus"
+          }
+        ],
+        "position": null,
+        "points": 0,
+        "starts": 2,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      }
+    ]
+  },
+  {
+    "id": "damon-hill",
+    "name": "Damon Hill",
+    "flag": "🇬🇧",
+    "code": "HIL",
+    "number": null,
+    "country": "United Kingdom",
+    "born": "1960-09-17",
+    "died": null,
+    "birthplace": "Hampstead, United Kingdom",
+    "active": false,
+    "titles": [1996],
+    "stats": {
+      "starts": 115,
+      "wins": 22,
+      "podiums": 42,
+      "poles": 20,
+      "fastestLaps": 19,
+      "points": 360,
+      "sprintWins": 0
+    },
+    "firstRace": "1992 British Grand Prix",
+    "firstWin": "1993 Hungarian Grand Prix",
+    "lastWin": "1998 Belgian Grand Prix",
+    "seasons": [
+      {
+        "year": 1999,
+        "teams": [
+          {
+            "id": "jordan",
+            "name": "Jordan"
+          }
+        ],
+        "position": "12",
+        "points": 7,
+        "starts": 16,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 1998,
+        "teams": [
+          {
+            "id": "jordan",
+            "name": "Jordan"
+          }
+        ],
+        "position": "6",
+        "points": 20,
+        "starts": 16,
+        "wins": 1,
+        "podiums": 1,
+        "poles": 0
+      },
+      {
+        "year": 1997,
+        "teams": [
+          {
+            "id": "arrows",
+            "name": "Arrows"
+          }
+        ],
+        "position": "12",
+        "points": 7,
+        "starts": 16,
+        "wins": 0,
+        "podiums": 1,
+        "poles": 0
+      },
+      {
+        "year": 1996,
+        "teams": [
+          {
+            "id": "williams",
+            "name": "Williams"
+          }
+        ],
+        "position": "1",
+        "points": 97,
+        "starts": 16,
+        "wins": 8,
+        "podiums": 10,
+        "poles": 9
+      },
+      {
+        "year": 1995,
+        "teams": [
+          {
+            "id": "williams",
+            "name": "Williams"
+          }
+        ],
+        "position": "2",
+        "points": 69,
+        "starts": 17,
+        "wins": 4,
+        "podiums": 9,
+        "poles": 7
+      },
+      {
+        "year": 1994,
+        "teams": [
+          {
+            "id": "williams",
+            "name": "Williams"
+          }
+        ],
+        "position": "2",
+        "points": 91,
+        "starts": 16,
+        "wins": 6,
+        "podiums": 11,
+        "poles": 2
+      },
+      {
+        "year": 1993,
+        "teams": [
+          {
+            "id": "williams",
+            "name": "Williams"
+          }
+        ],
+        "position": "3",
+        "points": 69,
+        "starts": 16,
+        "wins": 3,
+        "podiums": 10,
+        "poles": 2
+      },
+      {
+        "year": 1992,
+        "teams": [
+          {
+            "id": "brabham",
+            "name": "Brabham"
+          }
+        ],
+        "position": null,
+        "points": 0,
+        "starts": 2,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      }
+    ]
+  },
+  {
+    "id": "jacques-villeneuve",
+    "name": "Jacques Villeneuve",
+    "flag": "🇨🇦",
+    "code": "VIL",
+    "number": null,
+    "country": "Canada",
+    "born": "1971-04-09",
+    "died": null,
+    "birthplace": "Saint-Jean-sur-Richelieu, Canada",
+    "active": false,
+    "titles": [1997],
+    "stats": {
+      "starts": 163,
+      "wins": 11,
+      "podiums": 23,
+      "poles": 13,
+      "fastestLaps": 9,
+      "points": 235,
+      "sprintWins": 0
+    },
+    "firstRace": "1996 Australian Grand Prix",
+    "firstWin": "1996 European Grand Prix",
+    "lastWin": "1997 Luxembourg Grand Prix",
+    "seasons": [
+      {
+        "year": 2006,
+        "teams": [
+          {
+            "id": "bmw-sauber",
+            "name": "BMW Sauber"
+          }
+        ],
+        "position": "15",
+        "points": 7,
+        "starts": 12,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 2005,
+        "teams": [
+          {
+            "id": "sauber",
+            "name": "Sauber"
+          }
+        ],
+        "position": "14",
+        "points": 9,
+        "starts": 18,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 2004,
+        "teams": [
+          {
+            "id": "renault",
+            "name": "Renault"
+          }
+        ],
+        "position": "21",
+        "points": 0,
+        "starts": 3,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 2003,
+        "teams": [
+          {
+            "id": "bar",
+            "name": "BAR"
+          }
+        ],
+        "position": "16",
+        "points": 6,
+        "starts": 14,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 2002,
+        "teams": [
+          {
+            "id": "bar",
+            "name": "BAR"
+          }
+        ],
+        "position": "12",
+        "points": 4,
+        "starts": 17,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 2001,
+        "teams": [
+          {
+            "id": "bar",
+            "name": "BAR"
+          }
+        ],
+        "position": "7",
+        "points": 12,
+        "starts": 17,
+        "wins": 0,
+        "podiums": 2,
+        "poles": 0
+      },
+      {
+        "year": 2000,
+        "teams": [
+          {
+            "id": "bar",
+            "name": "BAR"
+          }
+        ],
+        "position": "7",
+        "points": 17,
+        "starts": 17,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 1999,
+        "teams": [
+          {
+            "id": "bar",
+            "name": "BAR"
+          }
+        ],
+        "position": null,
+        "points": 0,
+        "starts": 16,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 1998,
+        "teams": [
+          {
+            "id": "williams",
+            "name": "Williams"
+          }
+        ],
+        "position": "5",
+        "points": 21,
+        "starts": 16,
+        "wins": 0,
+        "podiums": 2,
+        "poles": 0
+      },
+      {
+        "year": 1997,
+        "teams": [
+          {
+            "id": "williams",
+            "name": "Williams"
+          }
+        ],
+        "position": "1",
+        "points": 81,
+        "starts": 17,
+        "wins": 7,
+        "podiums": 8,
+        "poles": 10
+      },
+      {
+        "year": 1996,
+        "teams": [
+          {
+            "id": "williams",
+            "name": "Williams"
+          }
+        ],
+        "position": "2",
+        "points": 78,
+        "starts": 16,
+        "wins": 4,
+        "podiums": 11,
+        "poles": 3
+      }
+    ]
+  },
+  {
+    "id": "kimi-raikkonen",
+    "name": "Kimi Räikkönen",
+    "flag": "🇫🇮",
+    "code": "RAI",
+    "number": null,
+    "country": "Finland",
+    "born": "1979-10-17",
+    "died": null,
+    "birthplace": "Espoo, Finland",
+    "active": false,
+    "titles": [2007],
+    "stats": {
+      "starts": 350,
+      "wins": 21,
+      "podiums": 103,
+      "poles": 18,
+      "fastestLaps": 46,
+      "points": 1873,
+      "sprintWins": 0
+    },
+    "firstRace": "2001 Australian Grand Prix",
+    "firstWin": "2003 Malaysian Grand Prix",
+    "lastWin": "2018 United States Grand Prix",
+    "seasons": [
+      {
+        "year": 2021,
+        "teams": [
+          {
+            "id": "alfa-romeo",
+            "name": "Alfa Romeo"
+          }
+        ],
+        "position": "16",
+        "points": 10,
+        "starts": 20,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 2020,
+        "teams": [
+          {
+            "id": "alfa-romeo",
+            "name": "Alfa Romeo"
+          }
+        ],
+        "position": "16",
+        "points": 4,
+        "starts": 17,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 2019,
+        "teams": [
+          {
+            "id": "alfa-romeo",
+            "name": "Alfa Romeo"
+          }
+        ],
+        "position": "12",
+        "points": 43,
+        "starts": 21,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 2018,
+        "teams": [
+          {
+            "id": "ferrari",
+            "name": "Ferrari"
+          }
+        ],
+        "position": "3",
+        "points": 251,
+        "starts": 21,
+        "wins": 1,
+        "podiums": 12,
+        "poles": 1
+      },
+      {
+        "year": 2017,
+        "teams": [
+          {
+            "id": "ferrari",
+            "name": "Ferrari"
+          }
+        ],
+        "position": "4",
+        "points": 205,
+        "starts": 19,
+        "wins": 0,
+        "podiums": 7,
+        "poles": 1
+      },
+      {
+        "year": 2016,
+        "teams": [
+          {
+            "id": "ferrari",
+            "name": "Ferrari"
+          }
+        ],
+        "position": "6",
+        "points": 186,
+        "starts": 21,
+        "wins": 0,
+        "podiums": 4,
+        "poles": 0
+      },
+      {
+        "year": 2015,
+        "teams": [
+          {
+            "id": "ferrari",
+            "name": "Ferrari"
+          }
+        ],
+        "position": "4",
+        "points": 150,
+        "starts": 19,
+        "wins": 0,
+        "podiums": 3,
+        "poles": 0
+      },
+      {
+        "year": 2014,
+        "teams": [
+          {
+            "id": "ferrari",
+            "name": "Ferrari"
+          }
+        ],
+        "position": "12",
+        "points": 55,
+        "starts": 19,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 2013,
+        "teams": [
+          {
+            "id": "lotus-f1",
+            "name": "Lotus"
+          }
+        ],
+        "position": "5",
+        "points": 183,
+        "starts": 17,
+        "wins": 1,
+        "podiums": 8,
+        "poles": 0
+      },
+      {
+        "year": 2012,
+        "teams": [
+          {
+            "id": "lotus-f1",
+            "name": "Lotus"
+          }
+        ],
+        "position": "3",
+        "points": 207,
+        "starts": 20,
+        "wins": 1,
+        "podiums": 7,
+        "poles": 0
+      },
+      {
+        "year": 2009,
+        "teams": [
+          {
+            "id": "ferrari",
+            "name": "Ferrari"
+          }
+        ],
+        "position": "6",
+        "points": 48,
+        "starts": 17,
+        "wins": 1,
+        "podiums": 5,
+        "poles": 0
+      },
+      {
+        "year": 2008,
+        "teams": [
+          {
+            "id": "ferrari",
+            "name": "Ferrari"
+          }
+        ],
+        "position": "3",
+        "points": 75,
+        "starts": 18,
+        "wins": 2,
+        "podiums": 9,
+        "poles": 2
+      },
+      {
+        "year": 2007,
+        "teams": [
+          {
+            "id": "ferrari",
+            "name": "Ferrari"
+          }
+        ],
+        "position": "1",
+        "points": 110,
+        "starts": 17,
+        "wins": 6,
+        "podiums": 12,
+        "poles": 3
+      },
+      {
+        "year": 2006,
+        "teams": [
+          {
+            "id": "mclaren",
+            "name": "McLaren"
+          }
+        ],
+        "position": "5",
+        "points": 65,
+        "starts": 18,
+        "wins": 0,
+        "podiums": 6,
+        "poles": 3
+      },
+      {
+        "year": 2005,
+        "teams": [
+          {
+            "id": "mclaren",
+            "name": "McLaren"
+          }
+        ],
+        "position": "2",
+        "points": 112,
+        "starts": 18,
+        "wins": 7,
+        "podiums": 12,
+        "poles": 5
+      },
+      {
+        "year": 2004,
+        "teams": [
+          {
+            "id": "mclaren",
+            "name": "McLaren"
+          }
+        ],
+        "position": "7",
+        "points": 45,
+        "starts": 18,
+        "wins": 1,
+        "podiums": 4,
+        "poles": 1
+      },
+      {
+        "year": 2003,
+        "teams": [
+          {
+            "id": "mclaren",
+            "name": "McLaren"
+          }
+        ],
+        "position": "2",
+        "points": 91,
+        "starts": 16,
+        "wins": 1,
+        "podiums": 10,
+        "poles": 2
+      },
+      {
+        "year": 2002,
+        "teams": [
+          {
+            "id": "mclaren",
+            "name": "McLaren"
+          }
+        ],
+        "position": "6",
+        "points": 24,
+        "starts": 17,
+        "wins": 0,
+        "podiums": 4,
+        "poles": 0
+      },
+      {
+        "year": 2001,
+        "teams": [
+          {
+            "id": "sauber",
+            "name": "Sauber"
+          }
+        ],
+        "position": "10",
+        "points": 9,
+        "starts": 17,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      }
+    ]
+  },
+  {
+    "id": "jenson-button",
+    "name": "Jenson Button",
+    "flag": "🇬🇧",
+    "code": "BUT",
+    "number": null,
+    "country": "United Kingdom",
+    "born": "1980-01-19",
+    "died": null,
+    "birthplace": "Frome, United Kingdom",
+    "active": false,
+    "titles": [2009],
+    "stats": {
+      "starts": 306,
+      "wins": 15,
+      "podiums": 50,
+      "poles": 8,
+      "fastestLaps": 8,
+      "points": 1235,
+      "sprintWins": 0
+    },
+    "firstRace": "2000 Australian Grand Prix",
+    "firstWin": "2006 Hungarian Grand Prix",
+    "lastWin": "2012 Brazilian Grand Prix",
+    "seasons": [
+      {
+        "year": 2017,
+        "teams": [
+          {
+            "id": "mclaren",
+            "name": "McLaren"
+          }
+        ],
+        "position": null,
+        "points": 0,
+        "starts": 1,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 2016,
+        "teams": [
+          {
+            "id": "mclaren",
+            "name": "McLaren"
+          }
+        ],
+        "position": "15",
+        "points": 21,
+        "starts": 21,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 2015,
+        "teams": [
+          {
+            "id": "mclaren",
+            "name": "McLaren"
+          }
+        ],
+        "position": "16",
+        "points": 16,
+        "starts": 18,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 2014,
+        "teams": [
+          {
+            "id": "mclaren",
+            "name": "McLaren"
+          }
+        ],
+        "position": "8",
+        "points": 126,
+        "starts": 19,
+        "wins": 0,
+        "podiums": 1,
+        "poles": 0
+      },
+      {
+        "year": 2013,
+        "teams": [
+          {
+            "id": "mclaren",
+            "name": "McLaren"
+          }
+        ],
+        "position": "9",
+        "points": 73,
+        "starts": 19,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 2012,
+        "teams": [
+          {
+            "id": "mclaren",
+            "name": "McLaren"
+          }
+        ],
+        "position": "5",
+        "points": 188,
+        "starts": 20,
+        "wins": 3,
+        "podiums": 6,
+        "poles": 1
+      },
+      {
+        "year": 2011,
+        "teams": [
+          {
+            "id": "mclaren",
+            "name": "McLaren"
+          }
+        ],
+        "position": "2",
+        "points": 270,
+        "starts": 19,
+        "wins": 3,
+        "podiums": 12,
+        "poles": 0
+      },
+      {
+        "year": 2010,
+        "teams": [
+          {
+            "id": "mclaren",
+            "name": "McLaren"
+          }
+        ],
+        "position": "5",
+        "points": 214,
+        "starts": 19,
+        "wins": 2,
+        "podiums": 7,
+        "poles": 0
+      },
+      {
+        "year": 2009,
+        "teams": [
+          {
+            "id": "brawn",
+            "name": "Brawn"
+          }
+        ],
+        "position": "1",
+        "points": 95,
+        "starts": 17,
+        "wins": 6,
+        "podiums": 9,
+        "poles": 4
+      },
+      {
+        "year": 2008,
+        "teams": [
+          {
+            "id": "honda",
+            "name": "Honda"
+          }
+        ],
+        "position": "18",
+        "points": 3,
+        "starts": 18,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 2007,
+        "teams": [
+          {
+            "id": "honda",
+            "name": "Honda"
+          }
+        ],
+        "position": "15",
+        "points": 6,
+        "starts": 17,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 2006,
+        "teams": [
+          {
+            "id": "honda",
+            "name": "Honda"
+          }
+        ],
+        "position": "6",
+        "points": 56,
+        "starts": 18,
+        "wins": 1,
+        "podiums": 3,
+        "poles": 1
+      },
+      {
+        "year": 2005,
+        "teams": [
+          {
+            "id": "bar",
+            "name": "BAR"
+          }
+        ],
+        "position": "9",
+        "points": 37,
+        "starts": 16,
+        "wins": 0,
+        "podiums": 2,
+        "poles": 1
+      },
+      {
+        "year": 2004,
+        "teams": [
+          {
+            "id": "bar",
+            "name": "BAR"
+          }
+        ],
+        "position": "3",
+        "points": 85,
+        "starts": 18,
+        "wins": 0,
+        "podiums": 10,
+        "poles": 1
+      },
+      {
+        "year": 2003,
+        "teams": [
+          {
+            "id": "bar",
+            "name": "BAR"
+          }
+        ],
+        "position": "9",
+        "points": 17,
+        "starts": 15,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 2002,
+        "teams": [
+          {
+            "id": "renault",
+            "name": "Renault"
+          }
+        ],
+        "position": "7",
+        "points": 14,
+        "starts": 17,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 2001,
+        "teams": [
+          {
+            "id": "benetton",
+            "name": "Benetton"
+          }
+        ],
+        "position": "17",
+        "points": 2,
+        "starts": 17,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 2000,
+        "teams": [
+          {
+            "id": "williams",
+            "name": "Williams"
+          }
+        ],
+        "position": "8",
+        "points": 12,
+        "starts": 17,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      }
+    ]
+  },
+  {
+    "id": "nico-rosberg",
+    "name": "Nico Rosberg",
+    "flag": "🇩🇪",
+    "code": "ROS",
+    "number": null,
+    "country": "Germany",
+    "born": "1985-06-27",
+    "died": null,
+    "birthplace": "Wiesbaden, Germany",
+    "active": false,
+    "titles": [2016],
+    "stats": {
+      "starts": 206,
+      "wins": 23,
+      "podiums": 57,
+      "poles": 30,
+      "fastestLaps": 20,
+      "points": 1594.5,
+      "sprintWins": 0
+    },
+    "firstRace": "2006 Bahrain Grand Prix",
+    "firstWin": "2012 Chinese Grand Prix",
+    "lastWin": "2016 Japanese Grand Prix",
+    "seasons": [
+      {
+        "year": 2016,
+        "teams": [
+          {
+            "id": "mercedes",
+            "name": "Mercedes"
+          }
+        ],
+        "position": "1",
+        "points": 385,
+        "starts": 21,
+        "wins": 9,
+        "podiums": 16,
+        "poles": 8
+      },
+      {
+        "year": 2015,
+        "teams": [
+          {
+            "id": "mercedes",
+            "name": "Mercedes"
+          }
+        ],
+        "position": "2",
+        "points": 322,
+        "starts": 19,
+        "wins": 6,
+        "podiums": 15,
+        "poles": 7
+      },
+      {
+        "year": 2014,
+        "teams": [
+          {
+            "id": "mercedes",
+            "name": "Mercedes"
+          }
+        ],
+        "position": "2",
+        "points": 317,
+        "starts": 19,
+        "wins": 5,
+        "podiums": 15,
+        "poles": 11
+      },
+      {
+        "year": 2013,
+        "teams": [
+          {
+            "id": "mercedes",
+            "name": "Mercedes"
+          }
+        ],
+        "position": "6",
+        "points": 171,
+        "starts": 19,
+        "wins": 2,
+        "podiums": 4,
+        "poles": 3
+      },
+      {
+        "year": 2012,
+        "teams": [
+          {
+            "id": "mercedes",
+            "name": "Mercedes"
+          }
+        ],
+        "position": "9",
+        "points": 93,
+        "starts": 20,
+        "wins": 1,
+        "podiums": 2,
+        "poles": 1
+      },
+      {
+        "year": 2011,
+        "teams": [
+          {
+            "id": "mercedes",
+            "name": "Mercedes"
+          }
+        ],
+        "position": "7",
+        "points": 89,
+        "starts": 19,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 2010,
+        "teams": [
+          {
+            "id": "mercedes",
+            "name": "Mercedes"
+          }
+        ],
+        "position": "7",
+        "points": 142,
+        "starts": 19,
+        "wins": 0,
+        "podiums": 3,
+        "poles": 0
+      },
+      {
+        "year": 2009,
+        "teams": [
+          {
+            "id": "williams",
+            "name": "Williams"
+          }
+        ],
+        "position": "7",
+        "points": 34.5,
+        "starts": 17,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 2008,
+        "teams": [
+          {
+            "id": "williams",
+            "name": "Williams"
+          }
+        ],
+        "position": "13",
+        "points": 17,
+        "starts": 18,
+        "wins": 0,
+        "podiums": 2,
+        "poles": 0
+      },
+      {
+        "year": 2007,
+        "teams": [
+          {
+            "id": "williams",
+            "name": "Williams"
+          }
+        ],
+        "position": "9",
+        "points": 20,
+        "starts": 17,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      },
+      {
+        "year": 2006,
+        "teams": [
+          {
+            "id": "williams",
+            "name": "Williams"
+          }
+        ],
+        "position": "17",
+        "points": 4,
+        "starts": 18,
+        "wins": 0,
+        "podiums": 0,
+        "poles": 0
+      }
+    ]
+  }
+]

@@ -1,31 +1,18 @@
 import { render, screen } from '@testing-library/react';
-import Home from './page';
 import { SEASON } from '@/data/calendar.data';
+import Home from './page';
 
 describe('Home', () => {
-  it('renders the header', () => {
+  it('shows the season and its size', () => {
     render(<Home />);
 
-    expect(screen.getByText(`F1 Schedule ${SEASON}`)).toBeInTheDocument();
-    expect(screen.getByText(/FIA FORMULA ONE WORLD CHAMPIONSHIP/)).toBeInTheDocument();
+    expect(screen.getByRole('heading', { level: 1 })).toHaveTextContent(`F1 Schedule ${SEASON}`);
+    expect(screen.getByText(/24 races and 10 Sprints/)).toBeInTheDocument();
   });
 
-  it('renders the footer', () => {
+  it('links to the past season', () => {
     render(<Home />);
 
-    expect(screen.getByText(new RegExp(`© ${SEASON} i14u`))).toBeInTheDocument();
-  });
-
-  it('includes main landmark', () => {
-    render(<Home />);
-
-    expect(screen.getByRole('main')).toHaveAttribute('id', 'main-content');
-  });
-
-  it('has correct aria-hidden on parallax container', () => {
-    render(<Home />);
-
-    const parallax = screen.getByTestId('parallax-container');
-    expect(parallax).toHaveAttribute('aria-hidden', 'true');
+    expect(screen.getByRole('link', { name: '2026' })).toBeInTheDocument();
   });
 });

@@ -11,8 +11,8 @@ describe('RaceCountdown', () => {
   });
 
   it('shows the next race with countdown and proximity start lights', () => {
-    // 4 days before the Belgian GP (2026-07-19T13:00:00Z) -> 2 lights
-    jest.setSystemTime(new Date('2026-07-15T13:00:00Z'));
+    // 4 days before the Belgian GP (2027-07-25T13:00:00Z) -> 2 lights
+    jest.setSystemTime(new Date('2027-07-21T13:00:00Z'));
 
     render(<RaceCountdown />);
 
@@ -27,7 +27,7 @@ describe('RaceCountdown', () => {
   });
 
   it('lights all five in the final hour and ticks the countdown', () => {
-    jest.setSystemTime(new Date('2026-07-19T12:30:00Z'));
+    jest.setSystemTime(new Date('2027-07-25T12:30:00Z'));
 
     render(<RaceCountdown />);
 
@@ -45,7 +45,7 @@ describe('RaceCountdown', () => {
   });
 
   it('goes lights out while the race is live', () => {
-    jest.setSystemTime(new Date('2026-07-19T13:30:00Z'));
+    jest.setSystemTime(new Date('2027-07-25T13:30:00Z'));
 
     render(<RaceCountdown />);
 
@@ -59,7 +59,7 @@ describe('RaceCountdown', () => {
   });
 
   it('shows the season complete card after the finale', () => {
-    jest.setSystemTime(new Date('2026-12-31T00:00:00Z'));
+    jest.setSystemTime(new Date('2027-12-31T00:00:00Z'));
 
     render(<RaceCountdown />);
 

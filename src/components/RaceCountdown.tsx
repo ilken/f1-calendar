@@ -4,8 +4,7 @@ import { useEffect, useState } from 'react';
 import { useAtomValue } from 'jotai';
 import { timezoneAtom } from '@/atoms/timezone';
 import { formatInTimeZone } from 'date-fns-tz';
-import { intervalToDuration } from 'date-fns';
-import { getNextRace, getStartLightsState } from '@/lib/season';
+import { getCountdown, getNextRace, getStartLightsState } from '@/lib/season';
 
 const GANTRY = [1, 2, 3, 4, 5];
 
@@ -59,7 +58,7 @@ export function RaceCountdown() {
 
   const raceDate = new Date(nextRace.date);
   const { lit, lightsOut } = getStartLightsState(nextRace.date, now);
-  const timeLeft = raceDate > now ? intervalToDuration({ start: now, end: raceDate }) : {};
+  const timeLeft = getCountdown(nextRace.date, now);
 
   return (
     <div
@@ -88,21 +87,21 @@ export function RaceCountdown() {
             Lights out and away we go!
           </div>
         ) : (
-          <div className="grid min-w-[300px] grid-cols-4 gap-4 text-center">
+          <div className="grid grid-cols-4 gap-4 text-center lg:min-w-[300px]">
             <div>
-              <div className="text-2xl font-bold">{timeLeft.days || '0'}</div>
+              <div className="text-2xl font-bold">{timeLeft.days}</div>
               <div className="text-xs text-gray-400">DAYS</div>
             </div>
             <div>
-              <div className="text-2xl font-bold">{timeLeft.hours || '0'}</div>
+              <div className="text-2xl font-bold">{timeLeft.hours}</div>
               <div className="text-xs text-gray-400">HOURS</div>
             </div>
             <div>
-              <div className="text-2xl font-bold">{timeLeft.minutes || '00'}</div>
+              <div className="text-2xl font-bold">{timeLeft.minutes}</div>
               <div className="text-xs text-gray-400">MINUTES</div>
             </div>
             <div>
-              <div className="text-2xl font-bold">{timeLeft.seconds || '00'}</div>
+              <div className="text-2xl font-bold">{timeLeft.seconds}</div>
               <div className="text-xs text-gray-400">SECONDS</div>
             </div>
           </div>
@@ -124,7 +123,7 @@ function CountdownSkeleton() {
             <div className="h-4 w-32 rounded bg-gray-700" />
           </div>
         </div>
-        <div className="grid min-w-[300px] grid-cols-4 gap-4 text-center">
+        <div className="grid grid-cols-4 gap-4 text-center lg:min-w-[300px]">
           {[...Array(4)].map((_, i) => (
             <div key={i}>
               <div className="mx-auto mb-1 h-8 w-12 rounded bg-gray-700" />

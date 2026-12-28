@@ -1,98 +1,81 @@
-import { render, screen, fireEvent } from '@testing-library/react';
-import { RaceCalendar } from './RaceCalendar';
+import { fireEvent, render, screen, within } from '@testing-library/react';
 import { CALENDAR_DATA } from '@/data/calendar.data';
+import { RaceCalendar } from './RaceCalendar';
 
-// Mock window.open
-const mockOpen = jest.fn();
-window.open = mockOpen;
+const cardOf = (name: string) =>
+  screen.getByRole('link', { name }).closest('article') as HTMLElement;
 
 describe('RaceCalendar', () => {
   beforeEach(() => {
-    mockOpen.mockClear();
     jest.useFakeTimers();
-    // Mid-season: rounds 1-9 finished, Belgium (round 10) is next
-    jest.setSystemTime(new Date('2026-07-08T12:00:00Z'));
+    // Rounds 1-11 finished, Belgium (round 12) is next
+    jest.setSystemTime(new Date('2027-07-14T12:00:00Z'));
   });
 
   afterEach(() => {
     jest.useRealTimers();
   });
 
-  it('renders all race cards', () => {
+  it('links every race to its circuit page', () => {
     render(<RaceCalendar />);
 
-    // Check if all races are rendered
     CALENDAR_DATA.forEach((race) => {
-      expect(screen.getByText(race.name)).toBeInTheDocument();
+      expect(screen.getByRole('link', { name: race.name })).toHaveAttribute(
+        'href',
+        expect.stringContaining(`/circuits/${race.circuitId}`)
+      );
       expect(screen.getByText(`#${race.round}`)).toBeInTheDocument();
     });
-  });
-
-  it('opens race URL in new tab when clicked', () => {
-    render(<RaceCalendar />);
-
-    const firstRace = CALENDAR_DATA[0];
-    const raceCard = screen.getByRole('button', {
-      name: `${firstRace.name} Grand Prix details`,
-    });
-
-    fireEvent.click(raceCard);
-
-    expect(mockOpen).toHaveBeenCalledWith(firstRace.url, '_blank', 'noopener,noreferrer');
-  });
-
-  it('handles keyboard navigation', () => {
-    render(<RaceCalendar />);
-
-    const firstRace = CALENDAR_DATA[0];
-    const raceCard = screen.getByRole('button', {
-      name: `${firstRace.name} Grand Prix details`,
-    });
-
-    // Test Enter key
-    fireEvent.keyDown(raceCard, { key: 'Enter' });
-    expect(mockOpen).toHaveBeenCalledWith(firstRace.url, '_blank', 'noopener,noreferrer');
-
-    mockOpen.mockClear();
-
-    // Test Space key
-    fireEvent.keyDown(raceCard, { key: ' ' });
-    expect(mockOpen).toHaveBeenCalledWith(firstRace.url, '_blank', 'noopener,noreferrer');
   });
 
   it('dims finished races and marks the next one', () => {
     render(<RaceCalendar />);
 
-    const finished = screen.getByRole('button', { name: 'Australia Grand Prix details' });
-    expect(finished).toHaveClass('race-finished');
-    expect(screen.getAllByText(/🏁 Finished/)).toHaveLength(9);
-
-    const next = screen.getByRole('button', { name: 'Belgium Grand Prix details' });
-    expect(next).toHaveClass('next-race-card');
-    expect(next).not.toHaveClass('race-finished');
+    expect(cardOf('Australia')).toHaveClass('race-finished');
+    expect(screen.getAllByText(/🏁 Finished/)).toHaveLength(11);
+    expect(cardOf('Belgium')).toHaveClass('next-race-card');
+    expect(cardOf('Belgium')).not.toHaveClass('race-finished');
   });
 
-  it('badges the sprint weekends', () => {
+  it('badges the ten sprint weekends', () => {
     render(<RaceCalendar />);
 
-    const sprintCount = CALENDAR_DATA.filter((race) => race.isSprint).length;
-    expect(sprintCount).toBe(6);
-    expect(screen.getAllByText(/⚡ SPRINT/)).toHaveLength(sprintCount);
+    expect(screen.getAllByText(/⚡ SPRINT/)).toHaveLength(10);
   });
 
-  it('downloads an ics without triggering the card click', () => {
+  it('shows the sprint, qualifying and race times', () => {
     render(<RaceCalendar />);
 
-    const clickSpy = jest.fn();
-    HTMLAnchorElement.prototype.click = clickSpy;
+    const silverstone = within(cardOf('Great Britain'));
+    expect(silverstone.getByText('Sat 3 Jul, 12:00')).toBeInTheDocument();
+    expect(silverstone.getByText('Sat 3 Jul, 16:00')).toBeInTheDocument();
+    expect(silverstone.getByText('Sun 4 Jul 2027, 15:00')).toBeInTheDocument();
+    expect(within(cardOf('Austria')).queryByText('Sprint')).not.toBeInTheDocument();
+  });
+
+  it('shows the winner of a past race', () => {
+    render(
+      <RaceCalendar
+        winners={{ 1: { name: 'Kimi Antonelli', flag: '🇮🇹', href: '/drivers/kimi-antonelli/' } }}
+      />
+    );
+
+    expect(within(cardOf('Bahrain')).getByRole('link', { name: 'Kimi Antonelli' })).toBeVisible();
+    expect(cardOf('Bahrain')).not.toHaveClass('race-finished');
+  });
+
+  it('downloads an ics file for a race', () => {
+    render(<RaceCalendar />);
+
+    const clickSpy = jest.spyOn(HTMLAnchorElement.prototype, 'click').mockImplementation();
     URL.createObjectURL = jest.fn(() => 'blob:mock');
     URL.revokeObjectURL = jest.fn();
 
     fireEvent.click(
-      screen.getByRole('button', { name: 'Add Belgium Grand Prix to your calendar' })
+      screen.getByRole('button', { name: 'Add Belgian Grand Prix to your calendar' })
     );
 
     expect(clickSpy).toHaveBeenCalled();
-    expect(mockOpen).not.toHaveBeenCalled();
+    clickSpy.mockRestore();
   });
 });

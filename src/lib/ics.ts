@@ -1,4 +1,4 @@
-import { Race, SEASON } from '@/data/calendar.data';
+import type { Race } from '@/data/calendar.data';
 import { RACE_DURATION_MS } from './season';
 
 const CRLF = '\r\n';
@@ -22,13 +22,14 @@ function escapeText(value: string): string {
 
 function raceToVEvent(race: Race, dtStamp: Date): string[] {
   const start = new Date(race.date);
+  const season = start.getUTCFullYear();
   const end = new Date(start.getTime() + RACE_DURATION_MS);
-  const summary = `F1 · ${race.name} Grand Prix${race.isSprint ? ' (Sprint weekend)' : ''}`;
-  const description = `Round ${race.round} of the ${SEASON} Formula 1 season. ${race.url}`;
+  const summary = `F1 · ${race.grandPrix}${race.sprint ? ' (Sprint weekend)' : ''}`;
+  const description = `Round ${race.round} of the ${season} Formula 1 season. ${race.url}`;
 
   return [
     'BEGIN:VEVENT',
-    `UID:f1-${SEASON}-round-${race.round}@f1-calendar-one.vercel.app`,
+    `UID:f1-${season}-round-${race.round}@f1-calendar-one.vercel.app`,
     `DTSTAMP:${toIcsUtc(dtStamp)}`,
     `DTSTART:${toIcsUtc(start)}`,
     `DTEND:${toIcsUtc(end)}`,
@@ -44,7 +45,7 @@ function wrapCalendar(events: string[]): string {
   return [
     'BEGIN:VCALENDAR',
     'VERSION:2.0',
-    `PRODID:-//f1-calendar//F1 ${SEASON} Calendar//EN`,
+    `PRODID:-//f1-calendar//F1 Calendar//EN`,
     'CALSCALE:GREGORIAN',
     ...events,
     'END:VCALENDAR',

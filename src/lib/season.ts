@@ -16,12 +16,15 @@ export function isRaceLive(race: Race, now: Date = new Date()): boolean {
 }
 
 /** Next race to look forward to — stays on the current race while it is live. */
-export function getNextRace(now: Date = new Date()): Race | undefined {
-  return CALENDAR_DATA.find((race) => !isRaceFinished(race, now));
+export function getNextRace(
+  now: Date = new Date(),
+  races: Race[] = CALENDAR_DATA
+): Race | undefined {
+  return races.find((race) => !isRaceFinished(race, now));
 }
 
-export function countFinishedRaces(now: Date = new Date()): number {
-  return CALENDAR_DATA.filter((race) => isRaceFinished(race, now)).length;
+export function countFinishedRaces(now: Date = new Date(), races: Race[] = CALENDAR_DATA): number {
+  return races.filter((race) => isRaceFinished(race, now)).length;
 }
 
 export type StartLightsState = {
@@ -47,4 +50,16 @@ export function getStartLightsState(raceDate: string, now: Date = new Date()): S
   if (msUntil <= 2 * DAY_MS) return { lit: 3, lightsOut: false };
   if (msUntil <= 7 * DAY_MS) return { lit: 2, lightsOut: false };
   return { lit: 1, lightsOut: false };
+}
+
+export type Countdown = { days: number; hours: number; minutes: number; seconds: number };
+
+export function getCountdown(raceDate: string, now: Date = new Date()): Countdown {
+  const seconds = Math.max(0, Math.floor((new Date(raceDate).getTime() - now.getTime()) / 1000));
+  return {
+    days: Math.floor(seconds / 86400),
+    hours: Math.floor((seconds % 86400) / 3600),
+    minutes: Math.floor((seconds % 3600) / 60),
+    seconds: seconds % 60,
+  };
 }
