@@ -1,5 +1,14 @@
 import { CURRENT_SEASON, PAST_SEASONS } from './calendar.data';
-import { CHAMPIONS, getCircuit, getDriver, RECORDS, TEAMS, winnersOf } from './stats';
+import {
+  CHAMPIONS,
+  getCircuit,
+  getDriver,
+  RECORDS,
+  TEAMS,
+  TEAMS_BY_TITLES,
+  TEAMS_BY_WINS,
+  winnersOf,
+} from './stats';
 
 const titlesOf = (id: string) => CHAMPIONS.drivers.find((driver) => driver.id === id)?.titles;
 
@@ -29,6 +38,24 @@ describe('the grid', () => {
     expect(TEAMS).toHaveLength(11);
     expect(new Set(ids).size).toBe(22);
     ids.forEach((id) => expect(getDriver(id)).toBeDefined());
+  });
+});
+
+describe('team order', () => {
+  const ids = (teams: typeof TEAMS) => teams.slice(0, 5).map(({ id }) => id);
+
+  it('puts the most titles first and breaks ties on wins', () => {
+    expect(ids(TEAMS_BY_TITLES)).toEqual([
+      'ferrari',
+      'mclaren',
+      'mercedes',
+      'williams',
+      'red-bull',
+    ]);
+  });
+
+  it('puts the most wins first', () => {
+    expect(ids(TEAMS_BY_WINS)).toEqual(['ferrari', 'mclaren', 'mercedes', 'red-bull', 'williams']);
   });
 });
 

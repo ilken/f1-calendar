@@ -131,6 +131,13 @@ export const TEAMS: Team[] = gridJson.teams.map((entry) => {
   return { ...facts, ...entry };
 });
 
+const byWins = (a: Team, b: Team) =>
+  b.stats.wins - a.stats.wins || b.stats.podiums - a.stats.podiums;
+export const TEAMS_BY_WINS = [...TEAMS].sort(byWins);
+export const TEAMS_BY_TITLES = [...TEAMS].sort(
+  (a, b) => b.titles.length - a.titles.length || byWins(a, b)
+);
+
 const winners: Record<string, Record<string, DriverRef>> = winnersJson;
 export const winnersOf = (season: number) => winners[season] ?? {};
 
