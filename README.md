@@ -1,27 +1,29 @@
-# F1 2026 Race Calendar
+# F1 Race Calendar
 
-A modern, Ferrari-flavoured Formula 1 race calendar for the 2026 season with timezone support.
+Every Formula 1 race in your timezone, plus the drivers, teams, circuits, champions and all-time records.
 
-## Demo
-
-Check out the live demo: [F1 2026 Calendar](https://ilken.pages.dev/f1-calendar/)
-
-![localhost_3000_(iPad Pro)](https://github.com/user-attachments/assets/0f1652b7-2a79-4981-816c-34ae2f426dfb)
+Live site: [ilken.pages.dev/f1-calendar](https://ilken.pages.dev/f1-calendar/)
 
 ## Features
 
-- 🏎️ Complete 2026 F1 race schedule (22 rounds)
-- 🚦 F1 start-lights countdown — lights come on as the next race approaches
-- 🏁 Season progress track with a Ferrari marker
-- 📅 Add races (or the full season) to your calendar (.ics)
-- ⚡ Sprint weekend badges
-- 🌍 Automatic timezone detection and conversion
-- 🕒 Global timezone selector
-- 📱 Fully responsive design
-- 🌙 Dark mode optimized, rosso corsa themed
-- 🖼️ Background effects
-- ♿ Accessibility focused (respects reduced motion)
-- 📱 PWA support
+- 2027 calendar: 24 races, 10 Sprints, with Sprint, qualifying and race times
+- Start-lights countdown, season progress and calendar downloads (.ics)
+- Driver, team and circuit pages, with a drawn car for each team and a track map for each circuit
+- Every world champion since 1950, and all-time top 10s
+- Search (⌘K or Ctrl+K)
+- Past seasons with their winners
+
+## Yearly update
+
+Nothing here needs updating during a season. Once a year, after the last race:
+
+1. Copy `src/data/seasons/2027.json` to the new year and fill in the new calendar (times in UTC).
+2. In `src/data/calendar.data.ts`, make it `CURRENT_SEASON` and move the old one to `PAST_SEASONS`.
+3. Edit `src/data/grid.json`: the season, teams, colours and driver ids.
+4. Run `yarn update-data`. It rebuilds `src/data/generated` and `public/circuits` from the latest [F1DB](https://github.com/f1db/f1db) release, and stops if it doesn't know a driver, team or circuit.
+5. Run `yarn test` and update the dates the tests use.
+
+Statistics and track maps come from F1DB (CC BY 4.0). Map outlines come from Natural Earth (public domain).
 
 ## Tech Stack
 
@@ -67,15 +69,13 @@ yarn test:coverage
 ## Project Structure
 
 ```
-├── src/
-│   ├── app/             # Next.js app router
-│   ├── atoms/           # Jotai atoms
-│   ├── components/      # React components
-│   └── data/           # Static data
-├── public/             # Static assets
-│   ├── background/     # Background images
-│   └── icons/         # App icons
-└── tests/             # Test files
+scripts/update-data.mjs   Yearly data rebuild
+src/app/                  Pages
+src/components/           React components
+src/data/seasons/         Calendars, edited by hand
+src/data/grid.json        Teams and drivers, edited by hand
+src/data/generated/       Built by the script, never edited
+src/lib/                  Dates, search and calendar files
 ```
 
 ## Scripts
@@ -83,6 +83,7 @@ yarn test:coverage
 - `yarn dev` - Start development server
 - `yarn build` - Build for production
 - `yarn start` - Start production server
+- `yarn update-data` - Rebuild the statistics from F1DB
 - `yarn test` - Run tests
 - `yarn lint` - Run ESLint
 - `yarn format` - Format code with Prettier
@@ -102,18 +103,3 @@ MIT
 ## Author
 
 i14u
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.

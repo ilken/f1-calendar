@@ -1,0 +1,2901 @@
+[
+  {
+    "id": "mclaren",
+    "fullName": "McLaren Racing",
+    "flag": "🇬🇧",
+    "firstSeason": 1966,
+    "engine": "Mercedes",
+    "titles": [1974, 1984, 1985, 1988, 1989, 1990, 1991, 1998, 2024, 2025],
+    "driverTitles": [
+      {
+        "year": 1974,
+        "driver": {
+          "id": "emerson-fittipaldi",
+          "name": "Emerson Fittipaldi",
+          "flag": "🇧🇷"
+        }
+      },
+      {
+        "year": 1976,
+        "driver": {
+          "id": "james-hunt",
+          "name": "James Hunt",
+          "flag": "🇬🇧"
+        }
+      },
+      {
+        "year": 1984,
+        "driver": {
+          "id": "niki-lauda",
+          "name": "Niki Lauda",
+          "flag": "🇦🇹"
+        }
+      },
+      {
+        "year": 1985,
+        "driver": {
+          "id": "alain-prost",
+          "name": "Alain Prost",
+          "flag": "🇫🇷"
+        }
+      },
+      {
+        "year": 1986,
+        "driver": {
+          "id": "alain-prost",
+          "name": "Alain Prost",
+          "flag": "🇫🇷"
+        }
+      },
+      {
+        "year": 1988,
+        "driver": {
+          "id": "ayrton-senna",
+          "name": "Ayrton Senna",
+          "flag": "🇧🇷"
+        }
+      },
+      {
+        "year": 1989,
+        "driver": {
+          "id": "alain-prost",
+          "name": "Alain Prost",
+          "flag": "🇫🇷"
+        }
+      },
+      {
+        "year": 1990,
+        "driver": {
+          "id": "ayrton-senna",
+          "name": "Ayrton Senna",
+          "flag": "🇧🇷"
+        }
+      },
+      {
+        "year": 1991,
+        "driver": {
+          "id": "ayrton-senna",
+          "name": "Ayrton Senna",
+          "flag": "🇧🇷"
+        }
+      },
+      {
+        "year": 1998,
+        "driver": {
+          "id": "mika-hakkinen",
+          "name": "Mika Häkkinen",
+          "flag": "🇫🇮"
+        }
+      },
+      {
+        "year": 1999,
+        "driver": {
+          "id": "mika-hakkinen",
+          "name": "Mika Häkkinen",
+          "flag": "🇫🇮"
+        }
+      },
+      {
+        "year": 2008,
+        "driver": {
+          "id": "lewis-hamilton",
+          "name": "Lewis Hamilton",
+          "flag": "🇬🇧"
+        }
+      },
+      {
+        "year": 2025,
+        "driver": {
+          "id": "lando-norris",
+          "name": "Lando Norris",
+          "flag": "🇬🇧"
+        }
+      }
+    ],
+    "stats": {
+      "starts": 1016,
+      "wins": 206,
+      "podiums": 570,
+      "poles": 181,
+      "fastestLaps": 186,
+      "oneTwos": 56
+    },
+    "lineage": [],
+    "seasons": [
+      {
+        "year": 2026,
+        "cars": ["MCL40"],
+        "position": "4",
+        "points": 484,
+        "wins": 3,
+        "podiums": 12
+      },
+      {
+        "year": 2025,
+        "cars": ["MCL39"],
+        "position": "1",
+        "points": 833,
+        "wins": 14,
+        "podiums": 34
+      },
+      {
+        "year": 2024,
+        "cars": ["MCL38"],
+        "position": "1",
+        "points": 666,
+        "wins": 6,
+        "podiums": 21
+      },
+      {
+        "year": 2023,
+        "cars": ["MCL60"],
+        "position": "4",
+        "points": 302,
+        "wins": 0,
+        "podiums": 9
+      },
+      {
+        "year": 2022,
+        "cars": ["MCL36"],
+        "position": "5",
+        "points": 159,
+        "wins": 0,
+        "podiums": 1
+      },
+      {
+        "year": 2021,
+        "cars": ["MCL35M"],
+        "position": "4",
+        "points": 275,
+        "wins": 1,
+        "podiums": 5
+      },
+      {
+        "year": 2020,
+        "cars": ["MCL35"],
+        "position": "3",
+        "points": 202,
+        "wins": 0,
+        "podiums": 2
+      },
+      {
+        "year": 2019,
+        "cars": ["MCL34"],
+        "position": "4",
+        "points": 145,
+        "wins": 0,
+        "podiums": 1
+      },
+      {
+        "year": 2018,
+        "cars": ["MCL33"],
+        "position": "6",
+        "points": 62,
+        "wins": 0,
+        "podiums": 0
+      },
+      {
+        "year": 2017,
+        "cars": ["MCL32"],
+        "position": "9",
+        "points": 30,
+        "wins": 0,
+        "podiums": 0
+      },
+      {
+        "year": 2016,
+        "cars": ["MP4-31"],
+        "position": "6",
+        "points": 76,
+        "wins": 0,
+        "podiums": 0
+      },
+      {
+        "year": 2015,
+        "cars": ["MP4-30"],
+        "position": "9",
+        "points": 27,
+        "wins": 0,
+        "podiums": 0
+      },
+      {
+        "year": 2014,
+        "cars": ["MP4-29"],
+        "position": "5",
+        "points": 181,
+        "wins": 0,
+        "podiums": 2
+      },
+      {
+        "year": 2013,
+        "cars": ["MP4-28"],
+        "position": "5",
+        "points": 122,
+        "wins": 0,
+        "podiums": 0
+      },
+      {
+        "year": 2012,
+        "cars": ["MP4-27"],
+        "position": "3",
+        "points": 378,
+        "wins": 7,
+        "podiums": 13
+      },
+      {
+        "year": 2011,
+        "cars": ["MP4-26"],
+        "position": "2",
+        "points": 497,
+        "wins": 6,
+        "podiums": 18
+      },
+      {
+        "year": 2010,
+        "cars": ["MP4-25"],
+        "position": "2",
+        "points": 454,
+        "wins": 5,
+        "podiums": 16
+      },
+      {
+        "year": 2009,
+        "cars": ["MP4-24"],
+        "position": "3",
+        "points": 71,
+        "wins": 2,
+        "podiums": 5
+      },
+      {
+        "year": 2008,
+        "cars": ["MP4-23"],
+        "position": "2",
+        "points": 151,
+        "wins": 6,
+        "podiums": 13
+      },
+      {
+        "year": 2007,
+        "cars": ["MP4-22"],
+        "position": "EX",
+        "points": 218,
+        "wins": 8,
+        "podiums": 24
+      },
+      {
+        "year": 2006,
+        "cars": ["MP4-21"],
+        "position": "3",
+        "points": 110,
+        "wins": 0,
+        "podiums": 9
+      },
+      {
+        "year": 2005,
+        "cars": ["MP4-20"],
+        "position": "2",
+        "points": 182,
+        "wins": 10,
+        "podiums": 18
+      },
+      {
+        "year": 2004,
+        "cars": ["MP4-19", "MP4-19B"],
+        "position": "5",
+        "points": 69,
+        "wins": 1,
+        "podiums": 4
+      },
+      {
+        "year": 2003,
+        "cars": ["MP4-17D"],
+        "position": "3",
+        "points": 142,
+        "wins": 2,
+        "podiums": 13
+      },
+      {
+        "year": 2002,
+        "cars": ["MP4-17"],
+        "position": "3",
+        "points": 65,
+        "wins": 1,
+        "podiums": 10
+      },
+      {
+        "year": 2001,
+        "cars": ["MP4-16"],
+        "position": "2",
+        "points": 102,
+        "wins": 4,
+        "podiums": 13
+      },
+      {
+        "year": 2000,
+        "cars": ["MP4/15"],
+        "position": "2",
+        "points": 162,
+        "wins": 7,
+        "podiums": 22
+      },
+      {
+        "year": 1999,
+        "cars": ["MP4/14"],
+        "position": "2",
+        "points": 124,
+        "wins": 7,
+        "podiums": 16
+      },
+      {
+        "year": 1998,
+        "cars": ["MP4/13"],
+        "position": "1",
+        "points": 156,
+        "wins": 9,
+        "podiums": 20
+      },
+      {
+        "year": 1997,
+        "cars": ["MP4/12"],
+        "position": "4",
+        "points": 63,
+        "wins": 3,
+        "podiums": 7
+      },
+      {
+        "year": 1996,
+        "cars": ["MP4/11", "MP4/11B"],
+        "position": "4",
+        "points": 49,
+        "wins": 0,
+        "podiums": 6
+      },
+      {
+        "year": 1995,
+        "cars": ["MP4/10", "MP4/10B", "MP4/10C"],
+        "position": "4",
+        "points": 30,
+        "wins": 0,
+        "podiums": 2
+      },
+      {
+        "year": 1994,
+        "cars": ["MP4/9"],
+        "position": "4",
+        "points": 42,
+        "wins": 0,
+        "podiums": 8
+      },
+      {
+        "year": 1993,
+        "cars": ["MP4/8"],
+        "position": "2",
+        "points": 84,
+        "wins": 5,
+        "podiums": 9
+      },
+      {
+        "year": 1992,
+        "cars": ["MP4/6B", "MP4/7A"],
+        "position": "2",
+        "points": 99,
+        "wins": 5,
+        "podiums": 12
+      },
+      {
+        "year": 1991,
+        "cars": ["MP4/6"],
+        "position": "1",
+        "points": 139,
+        "wins": 8,
+        "podiums": 18
+      },
+      {
+        "year": 1990,
+        "cars": ["MP4/5B"],
+        "position": "1",
+        "points": 121,
+        "wins": 6,
+        "podiums": 18
+      },
+      {
+        "year": 1989,
+        "cars": ["MP4/5"],
+        "position": "1",
+        "points": 141,
+        "wins": 10,
+        "podiums": 18
+      },
+      {
+        "year": 1988,
+        "cars": ["MP4/4"],
+        "position": "1",
+        "points": 199,
+        "wins": 15,
+        "podiums": 25
+      },
+      {
+        "year": 1987,
+        "cars": ["MP4/3"],
+        "position": "2",
+        "points": 76,
+        "wins": 3,
+        "podiums": 12
+      },
+      {
+        "year": 1986,
+        "cars": ["MP4/2C"],
+        "position": "2",
+        "points": 96,
+        "wins": 4,
+        "podiums": 12
+      },
+      {
+        "year": 1985,
+        "cars": ["MP4/2B"],
+        "position": "1",
+        "points": 90,
+        "wins": 6,
+        "podiums": 12
+      },
+      {
+        "year": 1984,
+        "cars": ["MP4/2"],
+        "position": "1",
+        "points": 143.5,
+        "wins": 12,
+        "podiums": 18
+      },
+      {
+        "year": 1983,
+        "cars": ["MP4/1C", "MP4/1E"],
+        "position": "5",
+        "points": 34,
+        "wins": 1,
+        "podiums": 5
+      },
+      {
+        "year": 1982,
+        "cars": ["MP4/1B"],
+        "position": "2",
+        "points": 69,
+        "wins": 4,
+        "podiums": 8
+      },
+      {
+        "year": 1981,
+        "cars": ["M29F", "MP4/1"],
+        "position": "6",
+        "points": 28,
+        "wins": 1,
+        "podiums": 4
+      },
+      {
+        "year": 1980,
+        "cars": ["M29B", "M29C", "M30"],
+        "position": "9",
+        "points": 11,
+        "wins": 0,
+        "podiums": 0
+      },
+      {
+        "year": 1979,
+        "cars": ["M26", "M28", "M28B", "M28C", "M29"],
+        "position": "7",
+        "points": 15,
+        "wins": 0,
+        "podiums": 1
+      },
+      {
+        "year": 1978,
+        "cars": ["M23", "M26"],
+        "position": "8",
+        "points": 16,
+        "wins": 0,
+        "podiums": 1
+      },
+      {
+        "year": 1977,
+        "cars": ["M23", "M23E", "M26"],
+        "position": "3",
+        "points": 65,
+        "wins": 3,
+        "podiums": 7
+      },
+      {
+        "year": 1976,
+        "cars": ["M23D", "M26"],
+        "position": "2",
+        "points": 88,
+        "wins": 6,
+        "podiums": 10
+      },
+      {
+        "year": 1975,
+        "cars": ["M23", "M23C"],
+        "position": "3",
+        "points": 65,
+        "wins": 3,
+        "podiums": 10
+      },
+      {
+        "year": 1974,
+        "cars": ["M23B", "M23"],
+        "position": "1",
+        "points": 87,
+        "wins": 4,
+        "podiums": 10
+      },
+      {
+        "year": 1973,
+        "cars": ["M19A", "M19C", "M23"],
+        "position": "3",
+        "points": 68,
+        "wins": 3,
+        "podiums": 8
+      },
+      {
+        "year": 1972,
+        "cars": ["M19A", "M19C"],
+        "position": "3",
+        "points": 66,
+        "wins": 1,
+        "podiums": 11
+      },
+      {
+        "year": 1971,
+        "cars": ["M19A", "M14A", "M7C"],
+        "position": "6",
+        "points": 13,
+        "wins": 0,
+        "podiums": 1
+      },
+      {
+        "year": 1970,
+        "cars": ["M14A", "M7D", "M14D", "M7C"],
+        "position": "5",
+        "points": 36,
+        "wins": 0,
+        "podiums": 5
+      },
+      {
+        "year": 1969,
+        "cars": ["M7B", "M7A", "M7C", "M9A"],
+        "position": "4",
+        "points": 49,
+        "wins": 1,
+        "podiums": 5
+      },
+      {
+        "year": 1968,
+        "cars": ["M7A", "M5A"],
+        "position": "2",
+        "points": 59,
+        "wins": 3,
+        "podiums": 6
+      },
+      {
+        "year": 1967,
+        "cars": ["M4B", "M5A"],
+        "position": "10",
+        "points": 3,
+        "wins": 0,
+        "podiums": 0
+      },
+      {
+        "year": 1966,
+        "cars": ["M2B", "M3A"],
+        "position": "9",
+        "points": 3,
+        "wins": 0,
+        "podiums": 0
+      }
+    ]
+  },
+  {
+    "id": "mercedes",
+    "fullName": "Mercedes AMG F1",
+    "flag": "🇩🇪",
+    "firstSeason": 1954,
+    "engine": "Mercedes",
+    "titles": [2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2026],
+    "driverTitles": [
+      {
+        "year": 1954,
+        "driver": {
+          "id": "juan-manuel-fangio",
+          "name": "Juan Manuel Fangio",
+          "flag": "🇦🇷"
+        }
+      },
+      {
+        "year": 1955,
+        "driver": {
+          "id": "juan-manuel-fangio",
+          "name": "Juan Manuel Fangio",
+          "flag": "🇦🇷"
+        }
+      },
+      {
+        "year": 2014,
+        "driver": {
+          "id": "lewis-hamilton",
+          "name": "Lewis Hamilton",
+          "flag": "🇬🇧"
+        }
+      },
+      {
+        "year": 2015,
+        "driver": {
+          "id": "lewis-hamilton",
+          "name": "Lewis Hamilton",
+          "flag": "🇬🇧"
+        }
+      },
+      {
+        "year": 2016,
+        "driver": {
+          "id": "nico-rosberg",
+          "name": "Nico Rosberg",
+          "flag": "🇩🇪"
+        }
+      },
+      {
+        "year": 2017,
+        "driver": {
+          "id": "lewis-hamilton",
+          "name": "Lewis Hamilton",
+          "flag": "🇬🇧"
+        }
+      },
+      {
+        "year": 2018,
+        "driver": {
+          "id": "lewis-hamilton",
+          "name": "Lewis Hamilton",
+          "flag": "🇬🇧"
+        }
+      },
+      {
+        "year": 2019,
+        "driver": {
+          "id": "lewis-hamilton",
+          "name": "Lewis Hamilton",
+          "flag": "🇬🇧"
+        }
+      },
+      {
+        "year": 2020,
+        "driver": {
+          "id": "lewis-hamilton",
+          "name": "Lewis Hamilton",
+          "flag": "🇬🇧"
+        }
+      },
+      {
+        "year": 2026,
+        "driver": {
+          "id": "kimi-antonelli",
+          "name": "Kimi Antonelli",
+          "flag": "🇮🇹"
+        }
+      }
+    ],
+    "stats": {
+      "starts": 364,
+      "wins": 144,
+      "podiums": 337,
+      "poles": 156,
+      "fastestLaps": 126,
+      "oneTwos": 64
+    },
+    "lineage": [
+      {
+        "id": "tyrrell",
+        "name": "Tyrrell",
+        "from": 1970,
+        "to": 1998
+      },
+      {
+        "id": "bar",
+        "name": "BAR",
+        "from": 1999,
+        "to": 2005
+      },
+      {
+        "id": "honda",
+        "name": "Honda",
+        "from": 2006,
+        "to": 2008
+      },
+      {
+        "id": "brawn",
+        "name": "Brawn",
+        "from": 2009,
+        "to": 2009
+      },
+      {
+        "id": "mercedes",
+        "name": "Mercedes",
+        "from": 2010,
+        "to": null
+      }
+    ],
+    "seasons": [
+      {
+        "year": 2026,
+        "cars": ["F1 W17"],
+        "position": "1",
+        "points": 736,
+        "wins": 13,
+        "podiums": 27
+      },
+      {
+        "year": 2025,
+        "cars": ["F1 W16"],
+        "position": "2",
+        "points": 469,
+        "wins": 2,
+        "podiums": 12
+      },
+      {
+        "year": 2024,
+        "cars": ["F1 W15"],
+        "position": "4",
+        "points": 468,
+        "wins": 4,
+        "podiums": 9
+      },
+      {
+        "year": 2023,
+        "cars": ["F1 W14"],
+        "position": "2",
+        "points": 409,
+        "wins": 0,
+        "podiums": 8
+      },
+      {
+        "year": 2022,
+        "cars": ["F1 W13"],
+        "position": "3",
+        "points": 515,
+        "wins": 1,
+        "podiums": 17
+      },
+      {
+        "year": 2021,
+        "cars": ["F1 W12"],
+        "position": "1",
+        "points": 613.5,
+        "wins": 9,
+        "podiums": 28
+      },
+      {
+        "year": 2020,
+        "cars": ["F1 W11"],
+        "position": "1",
+        "points": 573,
+        "wins": 13,
+        "podiums": 25
+      },
+      {
+        "year": 2019,
+        "cars": ["F1 W10"],
+        "position": "1",
+        "points": 739,
+        "wins": 15,
+        "podiums": 32
+      },
+      {
+        "year": 2018,
+        "cars": ["F1 W09"],
+        "position": "1",
+        "points": 655,
+        "wins": 11,
+        "podiums": 25
+      },
+      {
+        "year": 2017,
+        "cars": ["F1 W08"],
+        "position": "1",
+        "points": 668,
+        "wins": 12,
+        "podiums": 26
+      },
+      {
+        "year": 2016,
+        "cars": ["F1 W07"],
+        "position": "1",
+        "points": 765,
+        "wins": 19,
+        "podiums": 33
+      },
+      {
+        "year": 2015,
+        "cars": ["F1 W06"],
+        "position": "1",
+        "points": 703,
+        "wins": 16,
+        "podiums": 32
+      },
+      {
+        "year": 2014,
+        "cars": ["F1 W05"],
+        "position": "1",
+        "points": 701,
+        "wins": 16,
+        "podiums": 31
+      },
+      {
+        "year": 2013,
+        "cars": ["F1 W04"],
+        "position": "2",
+        "points": 360,
+        "wins": 3,
+        "podiums": 9
+      },
+      {
+        "year": 2012,
+        "cars": ["F1 W03"],
+        "position": "5",
+        "points": 142,
+        "wins": 1,
+        "podiums": 3
+      },
+      {
+        "year": 2011,
+        "cars": ["MGP W02"],
+        "position": "4",
+        "points": 165,
+        "wins": 0,
+        "podiums": 0
+      },
+      {
+        "year": 2010,
+        "cars": ["MGP W01"],
+        "position": "4",
+        "points": 214,
+        "wins": 0,
+        "podiums": 3
+      },
+      {
+        "year": 1955,
+        "cars": ["W196"],
+        "position": null,
+        "points": 79,
+        "wins": 5,
+        "podiums": 10
+      },
+      {
+        "year": 1954,
+        "cars": ["W196"],
+        "position": null,
+        "points": 60.14,
+        "wins": 4,
+        "podiums": 7
+      }
+    ]
+  },
+  {
+    "id": "red-bull",
+    "fullName": "Red Bull Racing",
+    "flag": "🇦🇹",
+    "firstSeason": 2005,
+    "engine": "Red Bull Ford",
+    "titles": [2010, 2011, 2012, 2013, 2022, 2023],
+    "driverTitles": [
+      {
+        "year": 2010,
+        "driver": {
+          "id": "sebastian-vettel",
+          "name": "Sebastian Vettel",
+          "flag": "🇩🇪"
+        }
+      },
+      {
+        "year": 2011,
+        "driver": {
+          "id": "sebastian-vettel",
+          "name": "Sebastian Vettel",
+          "flag": "🇩🇪"
+        }
+      },
+      {
+        "year": 2012,
+        "driver": {
+          "id": "sebastian-vettel",
+          "name": "Sebastian Vettel",
+          "flag": "🇩🇪"
+        }
+      },
+      {
+        "year": 2013,
+        "driver": {
+          "id": "sebastian-vettel",
+          "name": "Sebastian Vettel",
+          "flag": "🇩🇪"
+        }
+      },
+      {
+        "year": 2021,
+        "driver": {
+          "id": "max-verstappen",
+          "name": "Max Verstappen",
+          "flag": "🇳🇱"
+        }
+      },
+      {
+        "year": 2022,
+        "driver": {
+          "id": "max-verstappen",
+          "name": "Max Verstappen",
+          "flag": "🇳🇱"
+        }
+      },
+      {
+        "year": 2023,
+        "driver": {
+          "id": "max-verstappen",
+          "name": "Max Verstappen",
+          "flag": "🇳🇱"
+        }
+      },
+      {
+        "year": 2024,
+        "driver": {
+          "id": "max-verstappen",
+          "name": "Max Verstappen",
+          "flag": "🇳🇱"
+        }
+      }
+    ],
+    "stats": {
+      "starts": 440,
+      "wins": 135,
+      "podiums": 314,
+      "poles": 115,
+      "fastestLaps": 105,
+      "oneTwos": 31
+    },
+    "lineage": [
+      {
+        "id": "stewart",
+        "name": "Stewart",
+        "from": 1997,
+        "to": 1999
+      },
+      {
+        "id": "jaguar",
+        "name": "Jaguar",
+        "from": 2000,
+        "to": 2004
+      },
+      {
+        "id": "red-bull",
+        "name": "Red Bull",
+        "from": 2005,
+        "to": null
+      }
+    ],
+    "seasons": [
+      {
+        "year": 2026,
+        "cars": ["RB22"],
+        "position": "3",
+        "points": 485,
+        "wins": 5,
+        "podiums": 17
+      },
+      {
+        "year": 2025,
+        "cars": ["RB21"],
+        "position": "3",
+        "points": 451,
+        "wins": 8,
+        "podiums": 15
+      },
+      {
+        "year": 2024,
+        "cars": ["RB20"],
+        "position": "3",
+        "points": 589,
+        "wins": 9,
+        "podiums": 18
+      },
+      {
+        "year": 2023,
+        "cars": ["RB19"],
+        "position": "1",
+        "points": 860,
+        "wins": 21,
+        "podiums": 30
+      },
+      {
+        "year": 2022,
+        "cars": ["RB18"],
+        "position": "1",
+        "points": 759,
+        "wins": 17,
+        "podiums": 28
+      },
+      {
+        "year": 2021,
+        "cars": ["RB16B"],
+        "position": "2",
+        "points": 585.5,
+        "wins": 11,
+        "podiums": 23
+      },
+      {
+        "year": 2020,
+        "cars": ["RB16"],
+        "position": "2",
+        "points": 319,
+        "wins": 2,
+        "podiums": 13
+      },
+      {
+        "year": 2019,
+        "cars": ["RB15"],
+        "position": "3",
+        "points": 417,
+        "wins": 3,
+        "podiums": 9
+      },
+      {
+        "year": 2018,
+        "cars": ["RB14"],
+        "position": "3",
+        "points": 419,
+        "wins": 4,
+        "podiums": 13
+      },
+      {
+        "year": 2017,
+        "cars": ["RB13"],
+        "position": "3",
+        "points": 368,
+        "wins": 3,
+        "podiums": 13
+      },
+      {
+        "year": 2016,
+        "cars": ["RB12"],
+        "position": "2",
+        "points": 468,
+        "wins": 2,
+        "podiums": 16
+      },
+      {
+        "year": 2015,
+        "cars": ["RB11"],
+        "position": "4",
+        "points": 187,
+        "wins": 0,
+        "podiums": 3
+      },
+      {
+        "year": 2014,
+        "cars": ["RB10"],
+        "position": "2",
+        "points": 405,
+        "wins": 3,
+        "podiums": 12
+      },
+      {
+        "year": 2013,
+        "cars": ["RB9"],
+        "position": "1",
+        "points": 596,
+        "wins": 13,
+        "podiums": 24
+      },
+      {
+        "year": 2012,
+        "cars": ["RB8"],
+        "position": "1",
+        "points": 460,
+        "wins": 7,
+        "podiums": 14
+      },
+      {
+        "year": 2011,
+        "cars": ["RB7"],
+        "position": "1",
+        "points": 650,
+        "wins": 12,
+        "podiums": 27
+      },
+      {
+        "year": 2010,
+        "cars": ["RB6"],
+        "position": "1",
+        "points": 498,
+        "wins": 9,
+        "podiums": 20
+      },
+      {
+        "year": 2009,
+        "cars": ["RB5"],
+        "position": "2",
+        "points": 153.5,
+        "wins": 6,
+        "podiums": 16
+      },
+      {
+        "year": 2008,
+        "cars": ["RB4"],
+        "position": "7",
+        "points": 29,
+        "wins": 0,
+        "podiums": 1
+      },
+      {
+        "year": 2007,
+        "cars": ["RB3"],
+        "position": "5",
+        "points": 24,
+        "wins": 0,
+        "podiums": 1
+      },
+      {
+        "year": 2006,
+        "cars": ["RB2"],
+        "position": "7",
+        "points": 16,
+        "wins": 0,
+        "podiums": 1
+      },
+      {
+        "year": 2005,
+        "cars": ["RB1"],
+        "position": "7",
+        "points": 34,
+        "wins": 0,
+        "podiums": 0
+      }
+    ]
+  },
+  {
+    "id": "ferrari",
+    "fullName": "Scuderia Ferrari",
+    "flag": "🇮🇹",
+    "firstSeason": 1950,
+    "engine": "Ferrari",
+    "titles": [
+      1961, 1964, 1975, 1976, 1977, 1979, 1982, 1983, 1999, 2000, 2001, 2002, 2003, 2004, 2007, 2008
+    ],
+    "driverTitles": [
+      {
+        "year": 1952,
+        "driver": {
+          "id": "alberto-ascari",
+          "name": "Alberto Ascari",
+          "flag": "🇮🇹"
+        }
+      },
+      {
+        "year": 1953,
+        "driver": {
+          "id": "alberto-ascari",
+          "name": "Alberto Ascari",
+          "flag": "🇮🇹"
+        }
+      },
+      {
+        "year": 1956,
+        "driver": {
+          "id": "juan-manuel-fangio",
+          "name": "Juan Manuel Fangio",
+          "flag": "🇦🇷"
+        }
+      },
+      {
+        "year": 1958,
+        "driver": {
+          "id": "mike-hawthorn",
+          "name": "Mike Hawthorn",
+          "flag": "🇬🇧"
+        }
+      },
+      {
+        "year": 1961,
+        "driver": {
+          "id": "phil-hill",
+          "name": "Phil Hill",
+          "flag": "🇺🇸"
+        }
+      },
+      {
+        "year": 1964,
+        "driver": {
+          "id": "john-surtees",
+          "name": "John Surtees",
+          "flag": "🇬🇧"
+        }
+      },
+      {
+        "year": 1975,
+        "driver": {
+          "id": "niki-lauda",
+          "name": "Niki Lauda",
+          "flag": "🇦🇹"
+        }
+      },
+      {
+        "year": 1977,
+        "driver": {
+          "id": "niki-lauda",
+          "name": "Niki Lauda",
+          "flag": "🇦🇹"
+        }
+      },
+      {
+        "year": 1979,
+        "driver": {
+          "id": "jody-scheckter",
+          "name": "Jody Scheckter",
+          "flag": "🇿🇦"
+        }
+      },
+      {
+        "year": 2000,
+        "driver": {
+          "id": "michael-schumacher",
+          "name": "Michael Schumacher",
+          "flag": "🇩🇪"
+        }
+      },
+      {
+        "year": 2001,
+        "driver": {
+          "id": "michael-schumacher",
+          "name": "Michael Schumacher",
+          "flag": "🇩🇪"
+        }
+      },
+      {
+        "year": 2002,
+        "driver": {
+          "id": "michael-schumacher",
+          "name": "Michael Schumacher",
+          "flag": "🇩🇪"
+        }
+      },
+      {
+        "year": 2003,
+        "driver": {
+          "id": "michael-schumacher",
+          "name": "Michael Schumacher",
+          "flag": "🇩🇪"
+        }
+      },
+      {
+        "year": 2004,
+        "driver": {
+          "id": "michael-schumacher",
+          "name": "Michael Schumacher",
+          "flag": "🇩🇪"
+        }
+      },
+      {
+        "year": 2007,
+        "driver": {
+          "id": "kimi-raikkonen",
+          "name": "Kimi Räikkönen",
+          "flag": "🇫🇮"
+        }
+      }
+    ],
+    "stats": {
+      "starts": 1145,
+      "wins": 250,
+      "podiums": 849,
+      "poles": 255,
+      "fastestLaps": 273,
+      "oneTwos": 87
+    },
+    "lineage": [],
+    "seasons": [
+      {
+        "year": 2026,
+        "cars": ["SF-26"],
+        "position": "2",
+        "points": 545,
+        "wins": 2,
+        "podiums": 13
+      },
+      {
+        "year": 2025,
+        "cars": ["SF-25"],
+        "position": "4",
+        "points": 398,
+        "wins": 0,
+        "podiums": 7
+      },
+      {
+        "year": 2024,
+        "cars": ["SF-24"],
+        "position": "2",
+        "points": 652,
+        "wins": 5,
+        "podiums": 22
+      },
+      {
+        "year": 2023,
+        "cars": ["SF-23"],
+        "position": "3",
+        "points": 406,
+        "wins": 1,
+        "podiums": 9
+      },
+      {
+        "year": 2022,
+        "cars": ["F1-75"],
+        "position": "2",
+        "points": 554,
+        "wins": 4,
+        "podiums": 20
+      },
+      {
+        "year": 2021,
+        "cars": ["SF21"],
+        "position": "3",
+        "points": 323.5,
+        "wins": 0,
+        "podiums": 5
+      },
+      {
+        "year": 2020,
+        "cars": ["SF1000"],
+        "position": "6",
+        "points": 131,
+        "wins": 0,
+        "podiums": 3
+      },
+      {
+        "year": 2019,
+        "cars": ["SF90"],
+        "position": "2",
+        "points": 504,
+        "wins": 3,
+        "podiums": 19
+      },
+      {
+        "year": 2018,
+        "cars": ["SF71H"],
+        "position": "2",
+        "points": 571,
+        "wins": 6,
+        "podiums": 24
+      },
+      {
+        "year": 2017,
+        "cars": ["SF70H"],
+        "position": "2",
+        "points": 522,
+        "wins": 5,
+        "podiums": 20
+      },
+      {
+        "year": 2016,
+        "cars": ["SF16-H"],
+        "position": "3",
+        "points": 398,
+        "wins": 0,
+        "podiums": 11
+      },
+      {
+        "year": 2015,
+        "cars": ["SF15-T"],
+        "position": "2",
+        "points": 428,
+        "wins": 3,
+        "podiums": 16
+      },
+      {
+        "year": 2014,
+        "cars": ["F14 T"],
+        "position": "4",
+        "points": 216,
+        "wins": 0,
+        "podiums": 2
+      },
+      {
+        "year": 2013,
+        "cars": ["F138"],
+        "position": "3",
+        "points": 354,
+        "wins": 2,
+        "podiums": 10
+      },
+      {
+        "year": 2012,
+        "cars": ["F2012"],
+        "position": "2",
+        "points": 400,
+        "wins": 3,
+        "podiums": 15
+      },
+      {
+        "year": 2011,
+        "cars": ["150° Italia"],
+        "position": "3",
+        "points": 375,
+        "wins": 1,
+        "podiums": 10
+      },
+      {
+        "year": 2010,
+        "cars": ["F10"],
+        "position": "3",
+        "points": 396,
+        "wins": 5,
+        "podiums": 15
+      },
+      {
+        "year": 2009,
+        "cars": ["F60"],
+        "position": "4",
+        "points": 70,
+        "wins": 1,
+        "podiums": 6
+      },
+      {
+        "year": 2008,
+        "cars": ["F2008"],
+        "position": "1",
+        "points": 172,
+        "wins": 8,
+        "podiums": 19
+      },
+      {
+        "year": 2007,
+        "cars": ["F2007"],
+        "position": "1",
+        "points": 204,
+        "wins": 9,
+        "podiums": 22
+      },
+      {
+        "year": 2006,
+        "cars": ["248 F1"],
+        "position": "2",
+        "points": 201,
+        "wins": 9,
+        "podiums": 19
+      },
+      {
+        "year": 2005,
+        "cars": ["F2004M", "F2005"],
+        "position": "3",
+        "points": 100,
+        "wins": 1,
+        "podiums": 9
+      },
+      {
+        "year": 2004,
+        "cars": ["F2004"],
+        "position": "1",
+        "points": 262,
+        "wins": 15,
+        "podiums": 29
+      },
+      {
+        "year": 2003,
+        "cars": ["F2002B", "F2003-GA"],
+        "position": "1",
+        "points": 158,
+        "wins": 8,
+        "podiums": 16
+      },
+      {
+        "year": 2002,
+        "cars": ["F2001B", "F2002"],
+        "position": "1",
+        "points": 221,
+        "wins": 15,
+        "podiums": 27
+      },
+      {
+        "year": 2001,
+        "cars": ["F2001"],
+        "position": "1",
+        "points": 179,
+        "wins": 9,
+        "podiums": 24
+      },
+      {
+        "year": 2000,
+        "cars": ["F1-2000"],
+        "position": "1",
+        "points": 170,
+        "wins": 10,
+        "podiums": 21
+      },
+      {
+        "year": 1999,
+        "cars": ["F399"],
+        "position": "1",
+        "points": 128,
+        "wins": 6,
+        "podiums": 17
+      },
+      {
+        "year": 1998,
+        "cars": ["F300"],
+        "position": "2",
+        "points": 133,
+        "wins": 6,
+        "podiums": 19
+      },
+      {
+        "year": 1997,
+        "cars": ["F310B"],
+        "position": "2",
+        "points": 102,
+        "wins": 5,
+        "podiums": 13
+      },
+      {
+        "year": 1996,
+        "cars": ["F310"],
+        "position": "2",
+        "points": 70,
+        "wins": 3,
+        "podiums": 9
+      },
+      {
+        "year": 1995,
+        "cars": ["412T2"],
+        "position": "3",
+        "points": 73,
+        "wins": 1,
+        "podiums": 11
+      },
+      {
+        "year": 1994,
+        "cars": ["412T1", "412T1B"],
+        "position": "3",
+        "points": 71,
+        "wins": 1,
+        "podiums": 11
+      },
+      {
+        "year": 1993,
+        "cars": ["F93A"],
+        "position": "4",
+        "points": 28,
+        "wins": 0,
+        "podiums": 3
+      },
+      {
+        "year": 1992,
+        "cars": ["F92A", "F92AT"],
+        "position": "4",
+        "points": 21,
+        "wins": 0,
+        "podiums": 2
+      },
+      {
+        "year": 1991,
+        "cars": ["642", "642/2", "643"],
+        "position": "3",
+        "points": 55.5,
+        "wins": 0,
+        "podiums": 8
+      },
+      {
+        "year": 1990,
+        "cars": ["641"],
+        "position": "2",
+        "points": 110,
+        "wins": 6,
+        "podiums": 14
+      },
+      {
+        "year": 1989,
+        "cars": ["640"],
+        "position": "3",
+        "points": 59,
+        "wins": 3,
+        "podiums": 9
+      },
+      {
+        "year": 1988,
+        "cars": ["F1/87/88C"],
+        "position": "2",
+        "points": 65,
+        "wins": 1,
+        "podiums": 8
+      },
+      {
+        "year": 1987,
+        "cars": ["F1/87"],
+        "position": "4",
+        "points": 53,
+        "wins": 2,
+        "podiums": 6
+      },
+      {
+        "year": 1986,
+        "cars": ["F1/86"],
+        "position": "4",
+        "points": 37,
+        "wins": 0,
+        "podiums": 5
+      },
+      {
+        "year": 1985,
+        "cars": ["156/85"],
+        "position": "2",
+        "points": 82,
+        "wins": 2,
+        "podiums": 10
+      },
+      {
+        "year": 1984,
+        "cars": ["126C4"],
+        "position": "2",
+        "points": 57.5,
+        "wins": 1,
+        "podiums": 8
+      },
+      {
+        "year": 1983,
+        "cars": ["126C2B", "126C3"],
+        "position": "1",
+        "points": 89,
+        "wins": 4,
+        "podiums": 12
+      },
+      {
+        "year": 1982,
+        "cars": ["126C2"],
+        "position": "1",
+        "points": 74,
+        "wins": 3,
+        "podiums": 11
+      },
+      {
+        "year": 1981,
+        "cars": ["126CK"],
+        "position": "5",
+        "points": 34,
+        "wins": 2,
+        "podiums": 3
+      },
+      {
+        "year": 1980,
+        "cars": ["312T5"],
+        "position": "10",
+        "points": 8,
+        "wins": 0,
+        "podiums": 0
+      },
+      {
+        "year": 1979,
+        "cars": ["312T3", "312T4", "312T4B"],
+        "position": "1",
+        "points": 113,
+        "wins": 6,
+        "podiums": 13
+      },
+      {
+        "year": 1978,
+        "cars": ["312T2", "312T3"],
+        "position": "2",
+        "points": 65,
+        "wins": 5,
+        "podiums": 9
+      },
+      {
+        "year": 1977,
+        "cars": ["312T2B"],
+        "position": "1",
+        "points": 114,
+        "wins": 4,
+        "podiums": 16
+      },
+      {
+        "year": 1976,
+        "cars": ["312T", "312T2"],
+        "position": "1",
+        "points": 99,
+        "wins": 6,
+        "podiums": 13
+      },
+      {
+        "year": 1975,
+        "cars": ["312B3-74", "312T"],
+        "position": "1",
+        "points": 89.5,
+        "wins": 6,
+        "podiums": 11
+      },
+      {
+        "year": 1974,
+        "cars": ["312B3-74"],
+        "position": "2",
+        "points": 90,
+        "wins": 3,
+        "podiums": 12
+      },
+      {
+        "year": 1973,
+        "cars": ["312B2", "312B3"],
+        "position": "6",
+        "points": 14,
+        "wins": 0,
+        "podiums": 0
+      },
+      {
+        "year": 1972,
+        "cars": ["312B2"],
+        "position": "4",
+        "points": 47,
+        "wins": 1,
+        "podiums": 6
+      },
+      {
+        "year": 1971,
+        "cars": ["312B", "312B2"],
+        "position": "3",
+        "points": 44,
+        "wins": 2,
+        "podiums": 7
+      },
+      {
+        "year": 1970,
+        "cars": ["312B"],
+        "position": "2",
+        "points": 76,
+        "wins": 4,
+        "podiums": 9
+      },
+      {
+        "year": 1969,
+        "cars": ["312/68", "312/69"],
+        "position": "5",
+        "points": 7,
+        "wins": 0,
+        "podiums": 1
+      },
+      {
+        "year": 1968,
+        "cars": ["312/67", "312/67/68", "312/68"],
+        "position": "4",
+        "points": 37,
+        "wins": 1,
+        "podiums": 5
+      },
+      {
+        "year": 1967,
+        "cars": ["312/66", "312/67"],
+        "position": "5",
+        "points": 23,
+        "wins": 0,
+        "podiums": 4
+      },
+      {
+        "year": 1966,
+        "cars": ["246", "312/66"],
+        "position": "2",
+        "points": 42,
+        "wins": 2,
+        "podiums": 6
+      },
+      {
+        "year": 1965,
+        "cars": ["158", "1512"],
+        "position": "4",
+        "points": 32,
+        "wins": 0,
+        "podiums": 4
+      },
+      {
+        "year": 1964,
+        "cars": ["158", "1512", "156"],
+        "position": "1",
+        "points": 64,
+        "wins": 3,
+        "podiums": 10
+      },
+      {
+        "year": 1963,
+        "cars": ["156"],
+        "position": "4",
+        "points": 27,
+        "wins": 1,
+        "podiums": 3
+      },
+      {
+        "year": 1962,
+        "cars": ["156"],
+        "position": "6",
+        "points": 30,
+        "wins": 0,
+        "podiums": 4
+      },
+      {
+        "year": 1961,
+        "cars": ["156"],
+        "position": "1",
+        "points": 99,
+        "wins": 5,
+        "podiums": 14
+      },
+      {
+        "year": 1960,
+        "cars": ["246", "246 P"],
+        "position": "3",
+        "points": 43,
+        "wins": 1,
+        "podiums": 5
+      },
+      {
+        "year": 1959,
+        "cars": ["246", "156"],
+        "position": "2",
+        "points": 67,
+        "wins": 2,
+        "podiums": 9
+      },
+      {
+        "year": 1958,
+        "cars": ["246", "156"],
+        "position": "2",
+        "points": 93,
+        "wins": 2,
+        "podiums": 14
+      },
+      {
+        "year": 1957,
+        "cars": ["500", "801"],
+        "position": null,
+        "points": 48,
+        "wins": 0,
+        "podiums": 7
+      },
+      {
+        "year": 1956,
+        "cars": ["500", "555"],
+        "position": null,
+        "points": 80.5,
+        "wins": 5,
+        "podiums": 10
+      },
+      {
+        "year": 1955,
+        "cars": ["625", "555"],
+        "position": null,
+        "points": 33.99,
+        "wins": 1,
+        "podiums": 5
+      },
+      {
+        "year": 1954,
+        "cars": ["500", "625", "553"],
+        "position": null,
+        "points": 80.28,
+        "wins": 2,
+        "podiums": 12
+      },
+      {
+        "year": 1953,
+        "cars": ["212", "500", "553"],
+        "position": null,
+        "points": 122.5,
+        "wins": 7,
+        "podiums": 16
+      },
+      {
+        "year": 1952,
+        "cars": ["212", "500", "166", "125", "375S"],
+        "position": null,
+        "points": 120.5,
+        "wins": 7,
+        "podiums": 17
+      },
+      {
+        "year": 1951,
+        "cars": ["212", "375", "125"],
+        "position": null,
+        "points": 86,
+        "wins": 3,
+        "podiums": 12
+      },
+      {
+        "year": 1950,
+        "cars": ["166S", "125", "166", "275", "375"],
+        "position": null,
+        "points": 21,
+        "wins": 0,
+        "podiums": 3
+      }
+    ]
+  },
+  {
+    "id": "williams",
+    "fullName": "Williams Grand Prix Engineering",
+    "flag": "🇬🇧",
+    "firstSeason": 1978,
+    "engine": "Mercedes",
+    "titles": [1980, 1981, 1986, 1987, 1992, 1993, 1994, 1996, 1997],
+    "driverTitles": [
+      {
+        "year": 1980,
+        "driver": {
+          "id": "alan-jones",
+          "name": "Alan Jones",
+          "flag": "🇦🇺"
+        }
+      },
+      {
+        "year": 1982,
+        "driver": {
+          "id": "keke-rosberg",
+          "name": "Keke Rosberg",
+          "flag": "🇫🇮"
+        }
+      },
+      {
+        "year": 1987,
+        "driver": {
+          "id": "nelson-piquet",
+          "name": "Nelson Piquet",
+          "flag": "🇧🇷"
+        }
+      },
+      {
+        "year": 1992,
+        "driver": {
+          "id": "nigel-mansell",
+          "name": "Nigel Mansell",
+          "flag": "🇬🇧"
+        }
+      },
+      {
+        "year": 1993,
+        "driver": {
+          "id": "alain-prost",
+          "name": "Alain Prost",
+          "flag": "🇫🇷"
+        }
+      },
+      {
+        "year": 1996,
+        "driver": {
+          "id": "damon-hill",
+          "name": "Damon Hill",
+          "flag": "🇬🇧"
+        }
+      },
+      {
+        "year": 1997,
+        "driver": {
+          "id": "jacques-villeneuve",
+          "name": "Jacques Villeneuve",
+          "flag": "🇨🇦"
+        }
+      }
+    ],
+    "stats": {
+      "starts": 873,
+      "wins": 114,
+      "podiums": 314,
+      "poles": 128,
+      "fastestLaps": 134,
+      "oneTwos": 33
+    },
+    "lineage": [],
+    "seasons": [
+      {
+        "year": 2026,
+        "cars": ["FW48"],
+        "position": "9",
+        "points": 16,
+        "wins": 0,
+        "podiums": 0
+      },
+      {
+        "year": 2025,
+        "cars": ["FW47"],
+        "position": "5",
+        "points": 137,
+        "wins": 0,
+        "podiums": 2
+      },
+      {
+        "year": 2024,
+        "cars": ["FW46"],
+        "position": "9",
+        "points": 17,
+        "wins": 0,
+        "podiums": 0
+      },
+      {
+        "year": 2023,
+        "cars": ["FW45"],
+        "position": "7",
+        "points": 28,
+        "wins": 0,
+        "podiums": 0
+      },
+      {
+        "year": 2022,
+        "cars": ["FW44"],
+        "position": "10",
+        "points": 8,
+        "wins": 0,
+        "podiums": 0
+      },
+      {
+        "year": 2021,
+        "cars": ["FW43B"],
+        "position": "8",
+        "points": 23,
+        "wins": 0,
+        "podiums": 1
+      },
+      {
+        "year": 2020,
+        "cars": ["FW43"],
+        "position": "10",
+        "points": 0,
+        "wins": 0,
+        "podiums": 0
+      },
+      {
+        "year": 2019,
+        "cars": ["FW42"],
+        "position": "10",
+        "points": 1,
+        "wins": 0,
+        "podiums": 0
+      },
+      {
+        "year": 2018,
+        "cars": ["FW41"],
+        "position": "10",
+        "points": 7,
+        "wins": 0,
+        "podiums": 0
+      },
+      {
+        "year": 2017,
+        "cars": ["FW40"],
+        "position": "5",
+        "points": 83,
+        "wins": 0,
+        "podiums": 1
+      },
+      {
+        "year": 2016,
+        "cars": ["FW38"],
+        "position": "5",
+        "points": 138,
+        "wins": 0,
+        "podiums": 1
+      },
+      {
+        "year": 2015,
+        "cars": ["FW37"],
+        "position": "3",
+        "points": 257,
+        "wins": 0,
+        "podiums": 4
+      },
+      {
+        "year": 2014,
+        "cars": ["FW36"],
+        "position": "3",
+        "points": 320,
+        "wins": 0,
+        "podiums": 9
+      },
+      {
+        "year": 2013,
+        "cars": ["FW35"],
+        "position": "9",
+        "points": 5,
+        "wins": 0,
+        "podiums": 0
+      },
+      {
+        "year": 2012,
+        "cars": ["FW34"],
+        "position": "8",
+        "points": 76,
+        "wins": 1,
+        "podiums": 1
+      },
+      {
+        "year": 2011,
+        "cars": ["FW33"],
+        "position": "9",
+        "points": 5,
+        "wins": 0,
+        "podiums": 0
+      },
+      {
+        "year": 2010,
+        "cars": ["FW32"],
+        "position": "6",
+        "points": 69,
+        "wins": 0,
+        "podiums": 0
+      },
+      {
+        "year": 2009,
+        "cars": ["FW31"],
+        "position": "7",
+        "points": 34.5,
+        "wins": 0,
+        "podiums": 0
+      },
+      {
+        "year": 2008,
+        "cars": ["FW30"],
+        "position": "8",
+        "points": 26,
+        "wins": 0,
+        "podiums": 2
+      },
+      {
+        "year": 2007,
+        "cars": ["FW29"],
+        "position": "4",
+        "points": 33,
+        "wins": 0,
+        "podiums": 1
+      },
+      {
+        "year": 2006,
+        "cars": ["FW28"],
+        "position": "8",
+        "points": 11,
+        "wins": 0,
+        "podiums": 0
+      },
+      {
+        "year": 2005,
+        "cars": ["FW27"],
+        "position": "5",
+        "points": 66,
+        "wins": 0,
+        "podiums": 4
+      },
+      {
+        "year": 2004,
+        "cars": ["FW26"],
+        "position": "4",
+        "points": 88,
+        "wins": 1,
+        "podiums": 4
+      },
+      {
+        "year": 2003,
+        "cars": ["FW25"],
+        "position": "2",
+        "points": 144,
+        "wins": 4,
+        "podiums": 12
+      },
+      {
+        "year": 2002,
+        "cars": ["FW24"],
+        "position": "2",
+        "points": 92,
+        "wins": 1,
+        "podiums": 13
+      },
+      {
+        "year": 2001,
+        "cars": ["FW23"],
+        "position": "3",
+        "points": 80,
+        "wins": 4,
+        "podiums": 9
+      },
+      {
+        "year": 2000,
+        "cars": ["FW22"],
+        "position": "3",
+        "points": 36,
+        "wins": 0,
+        "podiums": 3
+      },
+      {
+        "year": 1999,
+        "cars": ["FW21"],
+        "position": "5",
+        "points": 35,
+        "wins": 0,
+        "podiums": 3
+      },
+      {
+        "year": 1998,
+        "cars": ["FW20"],
+        "position": "3",
+        "points": 38,
+        "wins": 0,
+        "podiums": 3
+      },
+      {
+        "year": 1997,
+        "cars": ["FW19"],
+        "position": "1",
+        "points": 123,
+        "wins": 8,
+        "podiums": 15
+      },
+      {
+        "year": 1996,
+        "cars": ["FW18"],
+        "position": "1",
+        "points": 175,
+        "wins": 12,
+        "podiums": 21
+      },
+      {
+        "year": 1995,
+        "cars": ["FW17", "FW17B"],
+        "position": "2",
+        "points": 118,
+        "wins": 5,
+        "podiums": 17
+      },
+      {
+        "year": 1994,
+        "cars": ["FW16", "FW16B"],
+        "position": "1",
+        "points": 118,
+        "wins": 7,
+        "podiums": 13
+      },
+      {
+        "year": 1993,
+        "cars": ["FW15C"],
+        "position": "1",
+        "points": 168,
+        "wins": 10,
+        "podiums": 22
+      },
+      {
+        "year": 1992,
+        "cars": ["FW14B"],
+        "position": "1",
+        "points": 164,
+        "wins": 10,
+        "podiums": 21
+      },
+      {
+        "year": 1991,
+        "cars": ["FW14"],
+        "position": "2",
+        "points": 125,
+        "wins": 7,
+        "podiums": 17
+      },
+      {
+        "year": 1990,
+        "cars": ["FW13B"],
+        "position": "4",
+        "points": 57,
+        "wins": 2,
+        "podiums": 4
+      },
+      {
+        "year": 1989,
+        "cars": ["FW12C", "FW13"],
+        "position": "2",
+        "points": 77,
+        "wins": 2,
+        "podiums": 11
+      },
+      {
+        "year": 1988,
+        "cars": ["FW12"],
+        "position": "7",
+        "points": 20,
+        "wins": 0,
+        "podiums": 2
+      },
+      {
+        "year": 1987,
+        "cars": ["FW11B"],
+        "position": "1",
+        "points": 137,
+        "wins": 9,
+        "podiums": 18
+      },
+      {
+        "year": 1986,
+        "cars": ["FW11"],
+        "position": "1",
+        "points": 141,
+        "wins": 9,
+        "podiums": 19
+      },
+      {
+        "year": 1985,
+        "cars": ["FW10", "FW10B"],
+        "position": "3",
+        "points": 71,
+        "wins": 4,
+        "podiums": 8
+      },
+      {
+        "year": 1984,
+        "cars": ["FW09", "FW09B"],
+        "position": "6",
+        "points": 25.5,
+        "wins": 1,
+        "podiums": 2
+      },
+      {
+        "year": 1983,
+        "cars": ["FW08C", "FW09"],
+        "position": "4",
+        "points": 38,
+        "wins": 1,
+        "podiums": 2
+      },
+      {
+        "year": 1982,
+        "cars": ["FW07C", "FW07D", "FW08"],
+        "position": "4",
+        "points": 58,
+        "wins": 1,
+        "podiums": 7
+      },
+      {
+        "year": 1981,
+        "cars": ["FW07C"],
+        "position": "1",
+        "points": 95,
+        "wins": 4,
+        "podiums": 13
+      },
+      {
+        "year": 1980,
+        "cars": ["FW07", "FW07B"],
+        "position": "1",
+        "points": 120,
+        "wins": 6,
+        "podiums": 18
+      },
+      {
+        "year": 1979,
+        "cars": ["FW06", "FW07"],
+        "position": "2",
+        "points": 75,
+        "wins": 5,
+        "podiums": 10
+      },
+      {
+        "year": 1978,
+        "cars": ["FW06"],
+        "position": "9",
+        "points": 11,
+        "wins": 0,
+        "podiums": 1
+      }
+    ]
+  },
+  {
+    "id": "racing-bulls",
+    "fullName": "Racing Bulls",
+    "flag": "🇮🇹",
+    "firstSeason": 2025,
+    "engine": "Red Bull Ford",
+    "titles": [],
+    "driverTitles": [],
+    "stats": {
+      "starts": 47,
+      "wins": 0,
+      "podiums": 1,
+      "poles": 0,
+      "fastestLaps": 1,
+      "oneTwos": 0
+    },
+    "lineage": [
+      {
+        "id": "minardi",
+        "name": "Minardi",
+        "from": 1985,
+        "to": 2005
+      },
+      {
+        "id": "toro-rosso",
+        "name": "Toro Rosso",
+        "from": 2006,
+        "to": 2019
+      },
+      {
+        "id": "alphatauri",
+        "name": "AlphaTauri",
+        "from": 2020,
+        "to": 2023
+      },
+      {
+        "id": "rb",
+        "name": "RB",
+        "from": 2024,
+        "to": 2024
+      },
+      {
+        "id": "racing-bulls",
+        "name": "Racing Bulls",
+        "from": 2025,
+        "to": null
+      }
+    ],
+    "seasons": [
+      {
+        "year": 2026,
+        "cars": ["VCARB 03"],
+        "position": "5",
+        "points": 116,
+        "wins": 0,
+        "podiums": 0
+      },
+      {
+        "year": 2025,
+        "cars": ["VCARB 02"],
+        "position": "6",
+        "points": 92,
+        "wins": 0,
+        "podiums": 1
+      }
+    ]
+  },
+  {
+    "id": "aston-martin",
+    "fullName": "Aston Martin",
+    "flag": "🇬🇧",
+    "firstSeason": 1959,
+    "engine": "Honda",
+    "titles": [],
+    "driverTitles": [],
+    "stats": {
+      "starts": 142,
+      "wins": 0,
+      "podiums": 9,
+      "poles": 0,
+      "fastestLaps": 3,
+      "oneTwos": 0
+    },
+    "lineage": [
+      {
+        "id": "jordan",
+        "name": "Jordan",
+        "from": 1991,
+        "to": 2005
+      },
+      {
+        "id": "midland",
+        "name": "Midland",
+        "from": 2006,
+        "to": 2006
+      },
+      {
+        "id": "spyker",
+        "name": "Spyker",
+        "from": 2007,
+        "to": 2007
+      },
+      {
+        "id": "force-india",
+        "name": "Force India",
+        "from": 2008,
+        "to": 2018
+      },
+      {
+        "id": "racing-point",
+        "name": "Racing Point",
+        "from": 2019,
+        "to": 2020
+      },
+      {
+        "id": "aston-martin",
+        "name": "Aston Martin",
+        "from": 2021,
+        "to": null
+      }
+    ],
+    "seasons": [
+      {
+        "year": 2026,
+        "cars": ["AMR26"],
+        "position": "10",
+        "points": 7,
+        "wins": 0,
+        "podiums": 0
+      },
+      {
+        "year": 2025,
+        "cars": ["AMR25"],
+        "position": "7",
+        "points": 89,
+        "wins": 0,
+        "podiums": 0
+      },
+      {
+        "year": 2024,
+        "cars": ["AMR24"],
+        "position": "5",
+        "points": 94,
+        "wins": 0,
+        "podiums": 0
+      },
+      {
+        "year": 2023,
+        "cars": ["AMR23"],
+        "position": "5",
+        "points": 280,
+        "wins": 0,
+        "podiums": 8
+      },
+      {
+        "year": 2022,
+        "cars": ["AMR22"],
+        "position": "7",
+        "points": 55,
+        "wins": 0,
+        "podiums": 0
+      },
+      {
+        "year": 2021,
+        "cars": ["AMR21"],
+        "position": "7",
+        "points": 77,
+        "wins": 0,
+        "podiums": 1
+      },
+      {
+        "year": 1960,
+        "cars": ["DBR4", "DBR5"],
+        "position": null,
+        "points": 0,
+        "wins": 0,
+        "podiums": 0
+      },
+      {
+        "year": 1959,
+        "cars": ["DBR4"],
+        "position": null,
+        "points": 0,
+        "wins": 0,
+        "podiums": 0
+      }
+    ]
+  },
+  {
+    "id": "haas",
+    "fullName": "Haas F1 Team",
+    "flag": "🇺🇸",
+    "firstSeason": 2016,
+    "engine": "Ferrari",
+    "titles": [],
+    "driverTitles": [],
+    "stats": {
+      "starts": 237,
+      "wins": 0,
+      "podiums": 0,
+      "poles": 1,
+      "fastestLaps": 3,
+      "oneTwos": 0
+    },
+    "lineage": [],
+    "seasons": [
+      {
+        "year": 2026,
+        "cars": ["VF-26"],
+        "position": "7",
+        "points": 32,
+        "wins": 0,
+        "podiums": 0
+      },
+      {
+        "year": 2025,
+        "cars": ["VF-25"],
+        "position": "8",
+        "points": 79,
+        "wins": 0,
+        "podiums": 0
+      },
+      {
+        "year": 2024,
+        "cars": ["VF-24"],
+        "position": "7",
+        "points": 58,
+        "wins": 0,
+        "podiums": 0
+      },
+      {
+        "year": 2023,
+        "cars": ["VF-23"],
+        "position": "10",
+        "points": 12,
+        "wins": 0,
+        "podiums": 0
+      },
+      {
+        "year": 2022,
+        "cars": ["VF-22"],
+        "position": "8",
+        "points": 37,
+        "wins": 0,
+        "podiums": 0
+      },
+      {
+        "year": 2021,
+        "cars": ["VF-21"],
+        "position": "10",
+        "points": 0,
+        "wins": 0,
+        "podiums": 0
+      },
+      {
+        "year": 2020,
+        "cars": ["VF-20"],
+        "position": "9",
+        "points": 3,
+        "wins": 0,
+        "podiums": 0
+      },
+      {
+        "year": 2019,
+        "cars": ["VF-19"],
+        "position": "9",
+        "points": 28,
+        "wins": 0,
+        "podiums": 0
+      },
+      {
+        "year": 2018,
+        "cars": ["VF-18"],
+        "position": "5",
+        "points": 93,
+        "wins": 0,
+        "podiums": 0
+      },
+      {
+        "year": 2017,
+        "cars": ["VF-17"],
+        "position": "8",
+        "points": 47,
+        "wins": 0,
+        "podiums": 0
+      },
+      {
+        "year": 2016,
+        "cars": ["VF-16"],
+        "position": "8",
+        "points": 29,
+        "wins": 0,
+        "podiums": 0
+      }
+    ]
+  },
+  {
+    "id": "audi",
+    "fullName": "Audi",
+    "flag": "🇩🇪",
+    "firstSeason": 2026,
+    "engine": "Audi",
+    "titles": [],
+    "driverTitles": [],
+    "stats": {
+      "starts": 23,
+      "wins": 0,
+      "podiums": 0,
+      "poles": 0,
+      "fastestLaps": 0,
+      "oneTwos": 0
+    },
+    "lineage": [
+      {
+        "id": "sauber",
+        "name": "Sauber",
+        "from": 1993,
+        "to": 2005
+      },
+      {
+        "id": "bmw-sauber",
+        "name": "BMW Sauber",
+        "from": 2006,
+        "to": 2010
+      },
+      {
+        "id": "sauber",
+        "name": "Sauber",
+        "from": 2011,
+        "to": 2018
+      },
+      {
+        "id": "alfa-romeo",
+        "name": "Alfa Romeo",
+        "from": 2019,
+        "to": 2023
+      },
+      {
+        "id": "kick-sauber",
+        "name": "Kick Sauber",
+        "from": 2024,
+        "to": 2025
+      },
+      {
+        "id": "audi",
+        "name": "Audi",
+        "from": 2026,
+        "to": null
+      }
+    ],
+    "seasons": [
+      {
+        "year": 2026,
+        "cars": ["R26"],
+        "position": "8",
+        "points": 29,
+        "wins": 0,
+        "podiums": 0
+      }
+    ]
+  },
+  {
+    "id": "alpine",
+    "fullName": "Alpine F1 Team",
+    "flag": "🇫🇷",
+    "firstSeason": 2021,
+    "engine": "Mercedes",
+    "titles": [],
+    "driverTitles": [],
+    "stats": {
+      "starts": 137,
+      "wins": 1,
+      "podiums": 6,
+      "poles": 1,
+      "fastestLaps": 1,
+      "oneTwos": 0
+    },
+    "lineage": [
+      {
+        "id": "toleman",
+        "name": "Toleman",
+        "from": 1981,
+        "to": 1985
+      },
+      {
+        "id": "benetton",
+        "name": "Benetton",
+        "from": 1986,
+        "to": 2001
+      },
+      {
+        "id": "renault",
+        "name": "Renault",
+        "from": 2002,
+        "to": 2011
+      },
+      {
+        "id": "lotus-f1",
+        "name": "Lotus",
+        "from": 2012,
+        "to": 2015
+      },
+      {
+        "id": "renault",
+        "name": "Renault",
+        "from": 2016,
+        "to": 2020
+      },
+      {
+        "id": "alpine",
+        "name": "Alpine",
+        "from": 2021,
+        "to": null
+      }
+    ],
+    "seasons": [
+      {
+        "year": 2026,
+        "cars": ["A526"],
+        "position": "6",
+        "points": 89,
+        "wins": 0,
+        "podiums": 0
+      },
+      {
+        "year": 2025,
+        "cars": ["A525"],
+        "position": "10",
+        "points": 22,
+        "wins": 0,
+        "podiums": 0
+      },
+      {
+        "year": 2024,
+        "cars": ["A524"],
+        "position": "6",
+        "points": 65,
+        "wins": 0,
+        "podiums": 2
+      },
+      {
+        "year": 2023,
+        "cars": ["A523"],
+        "position": "6",
+        "points": 120,
+        "wins": 0,
+        "podiums": 2
+      },
+      {
+        "year": 2022,
+        "cars": ["A522"],
+        "position": "4",
+        "points": 173,
+        "wins": 0,
+        "podiums": 0
+      },
+      {
+        "year": 2021,
+        "cars": ["A521"],
+        "position": "5",
+        "points": 155,
+        "wins": 1,
+        "podiums": 2
+      }
+    ]
+  },
+  {
+    "id": "cadillac",
+    "fullName": "Cadillac",
+    "flag": "🇺🇸",
+    "firstSeason": 2026,
+    "engine": "Ferrari",
+    "titles": [],
+    "driverTitles": [],
+    "stats": {
+      "starts": 23,
+      "wins": 0,
+      "podiums": 0,
+      "poles": 0,
+      "fastestLaps": 0,
+      "oneTwos": 0
+    },
+    "lineage": [],
+    "seasons": [
+      {
+        "year": 2026,
+        "cars": ["CA01"],
+        "position": "11",
+        "points": 0,
+        "wins": 0,
+        "podiums": 0
+      }
+    ]
+  }
+]

@@ -1,0 +1,2606 @@
+{
+  "seasons": [
+    {
+      "year": 2026,
+      "driver": {
+        "id": "kimi-antonelli",
+        "name": "Kimi Antonelli",
+        "flag": "🇮🇹"
+      },
+      "teams": [
+        {
+          "id": "mercedes",
+          "name": "Mercedes"
+        }
+      ],
+      "points": 442,
+      "wins": 10,
+      "constructor": {
+        "id": "mercedes",
+        "name": "Mercedes"
+      }
+    },
+    {
+      "year": 2025,
+      "driver": {
+        "id": "lando-norris",
+        "name": "Lando Norris",
+        "flag": "🇬🇧"
+      },
+      "teams": [
+        {
+          "id": "mclaren",
+          "name": "McLaren"
+        }
+      ],
+      "points": 423,
+      "wins": 7,
+      "constructor": {
+        "id": "mclaren",
+        "name": "McLaren"
+      }
+    },
+    {
+      "year": 2024,
+      "driver": {
+        "id": "max-verstappen",
+        "name": "Max Verstappen",
+        "flag": "🇳🇱"
+      },
+      "teams": [
+        {
+          "id": "red-bull",
+          "name": "Red Bull"
+        }
+      ],
+      "points": 437,
+      "wins": 9,
+      "constructor": {
+        "id": "mclaren",
+        "name": "McLaren"
+      }
+    },
+    {
+      "year": 2023,
+      "driver": {
+        "id": "max-verstappen",
+        "name": "Max Verstappen",
+        "flag": "🇳🇱"
+      },
+      "teams": [
+        {
+          "id": "red-bull",
+          "name": "Red Bull"
+        }
+      ],
+      "points": 575,
+      "wins": 19,
+      "constructor": {
+        "id": "red-bull",
+        "name": "Red Bull"
+      }
+    },
+    {
+      "year": 2022,
+      "driver": {
+        "id": "max-verstappen",
+        "name": "Max Verstappen",
+        "flag": "🇳🇱"
+      },
+      "teams": [
+        {
+          "id": "red-bull",
+          "name": "Red Bull"
+        }
+      ],
+      "points": 454,
+      "wins": 15,
+      "constructor": {
+        "id": "red-bull",
+        "name": "Red Bull"
+      }
+    },
+    {
+      "year": 2021,
+      "driver": {
+        "id": "max-verstappen",
+        "name": "Max Verstappen",
+        "flag": "🇳🇱"
+      },
+      "teams": [
+        {
+          "id": "red-bull",
+          "name": "Red Bull"
+        }
+      ],
+      "points": 395.5,
+      "wins": 10,
+      "constructor": {
+        "id": "mercedes",
+        "name": "Mercedes"
+      }
+    },
+    {
+      "year": 2020,
+      "driver": {
+        "id": "lewis-hamilton",
+        "name": "Lewis Hamilton",
+        "flag": "🇬🇧"
+      },
+      "teams": [
+        {
+          "id": "mercedes",
+          "name": "Mercedes"
+        }
+      ],
+      "points": 347,
+      "wins": 11,
+      "constructor": {
+        "id": "mercedes",
+        "name": "Mercedes"
+      }
+    },
+    {
+      "year": 2019,
+      "driver": {
+        "id": "lewis-hamilton",
+        "name": "Lewis Hamilton",
+        "flag": "🇬🇧"
+      },
+      "teams": [
+        {
+          "id": "mercedes",
+          "name": "Mercedes"
+        }
+      ],
+      "points": 413,
+      "wins": 11,
+      "constructor": {
+        "id": "mercedes",
+        "name": "Mercedes"
+      }
+    },
+    {
+      "year": 2018,
+      "driver": {
+        "id": "lewis-hamilton",
+        "name": "Lewis Hamilton",
+        "flag": "🇬🇧"
+      },
+      "teams": [
+        {
+          "id": "mercedes",
+          "name": "Mercedes"
+        }
+      ],
+      "points": 408,
+      "wins": 11,
+      "constructor": {
+        "id": "mercedes",
+        "name": "Mercedes"
+      }
+    },
+    {
+      "year": 2017,
+      "driver": {
+        "id": "lewis-hamilton",
+        "name": "Lewis Hamilton",
+        "flag": "🇬🇧"
+      },
+      "teams": [
+        {
+          "id": "mercedes",
+          "name": "Mercedes"
+        }
+      ],
+      "points": 363,
+      "wins": 9,
+      "constructor": {
+        "id": "mercedes",
+        "name": "Mercedes"
+      }
+    },
+    {
+      "year": 2016,
+      "driver": {
+        "id": "nico-rosberg",
+        "name": "Nico Rosberg",
+        "flag": "🇩🇪"
+      },
+      "teams": [
+        {
+          "id": "mercedes",
+          "name": "Mercedes"
+        }
+      ],
+      "points": 385,
+      "wins": 9,
+      "constructor": {
+        "id": "mercedes",
+        "name": "Mercedes"
+      }
+    },
+    {
+      "year": 2015,
+      "driver": {
+        "id": "lewis-hamilton",
+        "name": "Lewis Hamilton",
+        "flag": "🇬🇧"
+      },
+      "teams": [
+        {
+          "id": "mercedes",
+          "name": "Mercedes"
+        }
+      ],
+      "points": 381,
+      "wins": 10,
+      "constructor": {
+        "id": "mercedes",
+        "name": "Mercedes"
+      }
+    },
+    {
+      "year": 2014,
+      "driver": {
+        "id": "lewis-hamilton",
+        "name": "Lewis Hamilton",
+        "flag": "🇬🇧"
+      },
+      "teams": [
+        {
+          "id": "mercedes",
+          "name": "Mercedes"
+        }
+      ],
+      "points": 384,
+      "wins": 11,
+      "constructor": {
+        "id": "mercedes",
+        "name": "Mercedes"
+      }
+    },
+    {
+      "year": 2013,
+      "driver": {
+        "id": "sebastian-vettel",
+        "name": "Sebastian Vettel",
+        "flag": "🇩🇪"
+      },
+      "teams": [
+        {
+          "id": "red-bull",
+          "name": "Red Bull"
+        }
+      ],
+      "points": 397,
+      "wins": 13,
+      "constructor": {
+        "id": "red-bull",
+        "name": "Red Bull"
+      }
+    },
+    {
+      "year": 2012,
+      "driver": {
+        "id": "sebastian-vettel",
+        "name": "Sebastian Vettel",
+        "flag": "🇩🇪"
+      },
+      "teams": [
+        {
+          "id": "red-bull",
+          "name": "Red Bull"
+        }
+      ],
+      "points": 281,
+      "wins": 5,
+      "constructor": {
+        "id": "red-bull",
+        "name": "Red Bull"
+      }
+    },
+    {
+      "year": 2011,
+      "driver": {
+        "id": "sebastian-vettel",
+        "name": "Sebastian Vettel",
+        "flag": "🇩🇪"
+      },
+      "teams": [
+        {
+          "id": "red-bull",
+          "name": "Red Bull"
+        }
+      ],
+      "points": 392,
+      "wins": 11,
+      "constructor": {
+        "id": "red-bull",
+        "name": "Red Bull"
+      }
+    },
+    {
+      "year": 2010,
+      "driver": {
+        "id": "sebastian-vettel",
+        "name": "Sebastian Vettel",
+        "flag": "🇩🇪"
+      },
+      "teams": [
+        {
+          "id": "red-bull",
+          "name": "Red Bull"
+        }
+      ],
+      "points": 256,
+      "wins": 5,
+      "constructor": {
+        "id": "red-bull",
+        "name": "Red Bull"
+      }
+    },
+    {
+      "year": 2009,
+      "driver": {
+        "id": "jenson-button",
+        "name": "Jenson Button",
+        "flag": "🇬🇧"
+      },
+      "teams": [
+        {
+          "id": "brawn",
+          "name": "Brawn"
+        }
+      ],
+      "points": 95,
+      "wins": 6,
+      "constructor": {
+        "id": "brawn",
+        "name": "Brawn"
+      }
+    },
+    {
+      "year": 2008,
+      "driver": {
+        "id": "lewis-hamilton",
+        "name": "Lewis Hamilton",
+        "flag": "🇬🇧"
+      },
+      "teams": [
+        {
+          "id": "mclaren",
+          "name": "McLaren"
+        }
+      ],
+      "points": 98,
+      "wins": 5,
+      "constructor": {
+        "id": "ferrari",
+        "name": "Ferrari"
+      }
+    },
+    {
+      "year": 2007,
+      "driver": {
+        "id": "kimi-raikkonen",
+        "name": "Kimi Räikkönen",
+        "flag": "🇫🇮"
+      },
+      "teams": [
+        {
+          "id": "ferrari",
+          "name": "Ferrari"
+        }
+      ],
+      "points": 110,
+      "wins": 6,
+      "constructor": {
+        "id": "ferrari",
+        "name": "Ferrari"
+      }
+    },
+    {
+      "year": 2006,
+      "driver": {
+        "id": "fernando-alonso",
+        "name": "Fernando Alonso",
+        "flag": "🇪🇸"
+      },
+      "teams": [
+        {
+          "id": "renault",
+          "name": "Renault"
+        }
+      ],
+      "points": 134,
+      "wins": 7,
+      "constructor": {
+        "id": "renault",
+        "name": "Renault"
+      }
+    },
+    {
+      "year": 2005,
+      "driver": {
+        "id": "fernando-alonso",
+        "name": "Fernando Alonso",
+        "flag": "🇪🇸"
+      },
+      "teams": [
+        {
+          "id": "renault",
+          "name": "Renault"
+        }
+      ],
+      "points": 133,
+      "wins": 7,
+      "constructor": {
+        "id": "renault",
+        "name": "Renault"
+      }
+    },
+    {
+      "year": 2004,
+      "driver": {
+        "id": "michael-schumacher",
+        "name": "Michael Schumacher",
+        "flag": "🇩🇪"
+      },
+      "teams": [
+        {
+          "id": "ferrari",
+          "name": "Ferrari"
+        }
+      ],
+      "points": 148,
+      "wins": 13,
+      "constructor": {
+        "id": "ferrari",
+        "name": "Ferrari"
+      }
+    },
+    {
+      "year": 2003,
+      "driver": {
+        "id": "michael-schumacher",
+        "name": "Michael Schumacher",
+        "flag": "🇩🇪"
+      },
+      "teams": [
+        {
+          "id": "ferrari",
+          "name": "Ferrari"
+        }
+      ],
+      "points": 93,
+      "wins": 6,
+      "constructor": {
+        "id": "ferrari",
+        "name": "Ferrari"
+      }
+    },
+    {
+      "year": 2002,
+      "driver": {
+        "id": "michael-schumacher",
+        "name": "Michael Schumacher",
+        "flag": "🇩🇪"
+      },
+      "teams": [
+        {
+          "id": "ferrari",
+          "name": "Ferrari"
+        }
+      ],
+      "points": 144,
+      "wins": 11,
+      "constructor": {
+        "id": "ferrari",
+        "name": "Ferrari"
+      }
+    },
+    {
+      "year": 2001,
+      "driver": {
+        "id": "michael-schumacher",
+        "name": "Michael Schumacher",
+        "flag": "🇩🇪"
+      },
+      "teams": [
+        {
+          "id": "ferrari",
+          "name": "Ferrari"
+        }
+      ],
+      "points": 123,
+      "wins": 9,
+      "constructor": {
+        "id": "ferrari",
+        "name": "Ferrari"
+      }
+    },
+    {
+      "year": 2000,
+      "driver": {
+        "id": "michael-schumacher",
+        "name": "Michael Schumacher",
+        "flag": "🇩🇪"
+      },
+      "teams": [
+        {
+          "id": "ferrari",
+          "name": "Ferrari"
+        }
+      ],
+      "points": 108,
+      "wins": 9,
+      "constructor": {
+        "id": "ferrari",
+        "name": "Ferrari"
+      }
+    },
+    {
+      "year": 1999,
+      "driver": {
+        "id": "mika-hakkinen",
+        "name": "Mika Häkkinen",
+        "flag": "🇫🇮"
+      },
+      "teams": [
+        {
+          "id": "mclaren",
+          "name": "McLaren"
+        }
+      ],
+      "points": 76,
+      "wins": 5,
+      "constructor": {
+        "id": "ferrari",
+        "name": "Ferrari"
+      }
+    },
+    {
+      "year": 1998,
+      "driver": {
+        "id": "mika-hakkinen",
+        "name": "Mika Häkkinen",
+        "flag": "🇫🇮"
+      },
+      "teams": [
+        {
+          "id": "mclaren",
+          "name": "McLaren"
+        }
+      ],
+      "points": 100,
+      "wins": 8,
+      "constructor": {
+        "id": "mclaren",
+        "name": "McLaren"
+      }
+    },
+    {
+      "year": 1997,
+      "driver": {
+        "id": "jacques-villeneuve",
+        "name": "Jacques Villeneuve",
+        "flag": "🇨🇦"
+      },
+      "teams": [
+        {
+          "id": "williams",
+          "name": "Williams"
+        }
+      ],
+      "points": 81,
+      "wins": 7,
+      "constructor": {
+        "id": "williams",
+        "name": "Williams"
+      }
+    },
+    {
+      "year": 1996,
+      "driver": {
+        "id": "damon-hill",
+        "name": "Damon Hill",
+        "flag": "🇬🇧"
+      },
+      "teams": [
+        {
+          "id": "williams",
+          "name": "Williams"
+        }
+      ],
+      "points": 97,
+      "wins": 8,
+      "constructor": {
+        "id": "williams",
+        "name": "Williams"
+      }
+    },
+    {
+      "year": 1995,
+      "driver": {
+        "id": "michael-schumacher",
+        "name": "Michael Schumacher",
+        "flag": "🇩🇪"
+      },
+      "teams": [
+        {
+          "id": "benetton",
+          "name": "Benetton"
+        }
+      ],
+      "points": 102,
+      "wins": 9,
+      "constructor": {
+        "id": "benetton",
+        "name": "Benetton"
+      }
+    },
+    {
+      "year": 1994,
+      "driver": {
+        "id": "michael-schumacher",
+        "name": "Michael Schumacher",
+        "flag": "🇩🇪"
+      },
+      "teams": [
+        {
+          "id": "benetton",
+          "name": "Benetton"
+        }
+      ],
+      "points": 92,
+      "wins": 8,
+      "constructor": {
+        "id": "williams",
+        "name": "Williams"
+      }
+    },
+    {
+      "year": 1993,
+      "driver": {
+        "id": "alain-prost",
+        "name": "Alain Prost",
+        "flag": "🇫🇷"
+      },
+      "teams": [
+        {
+          "id": "williams",
+          "name": "Williams"
+        }
+      ],
+      "points": 99,
+      "wins": 7,
+      "constructor": {
+        "id": "williams",
+        "name": "Williams"
+      }
+    },
+    {
+      "year": 1992,
+      "driver": {
+        "id": "nigel-mansell",
+        "name": "Nigel Mansell",
+        "flag": "🇬🇧"
+      },
+      "teams": [
+        {
+          "id": "williams",
+          "name": "Williams"
+        }
+      ],
+      "points": 108,
+      "wins": 9,
+      "constructor": {
+        "id": "williams",
+        "name": "Williams"
+      }
+    },
+    {
+      "year": 1991,
+      "driver": {
+        "id": "ayrton-senna",
+        "name": "Ayrton Senna",
+        "flag": "🇧🇷"
+      },
+      "teams": [
+        {
+          "id": "mclaren",
+          "name": "McLaren"
+        }
+      ],
+      "points": 96,
+      "wins": 7,
+      "constructor": {
+        "id": "mclaren",
+        "name": "McLaren"
+      }
+    },
+    {
+      "year": 1990,
+      "driver": {
+        "id": "ayrton-senna",
+        "name": "Ayrton Senna",
+        "flag": "🇧🇷"
+      },
+      "teams": [
+        {
+          "id": "mclaren",
+          "name": "McLaren"
+        }
+      ],
+      "points": 78,
+      "wins": 6,
+      "constructor": {
+        "id": "mclaren",
+        "name": "McLaren"
+      }
+    },
+    {
+      "year": 1989,
+      "driver": {
+        "id": "alain-prost",
+        "name": "Alain Prost",
+        "flag": "🇫🇷"
+      },
+      "teams": [
+        {
+          "id": "mclaren",
+          "name": "McLaren"
+        }
+      ],
+      "points": 76,
+      "wins": 4,
+      "constructor": {
+        "id": "mclaren",
+        "name": "McLaren"
+      }
+    },
+    {
+      "year": 1988,
+      "driver": {
+        "id": "ayrton-senna",
+        "name": "Ayrton Senna",
+        "flag": "🇧🇷"
+      },
+      "teams": [
+        {
+          "id": "mclaren",
+          "name": "McLaren"
+        }
+      ],
+      "points": 90,
+      "wins": 8,
+      "constructor": {
+        "id": "mclaren",
+        "name": "McLaren"
+      }
+    },
+    {
+      "year": 1987,
+      "driver": {
+        "id": "nelson-piquet",
+        "name": "Nelson Piquet",
+        "flag": "🇧🇷"
+      },
+      "teams": [
+        {
+          "id": "williams",
+          "name": "Williams"
+        }
+      ],
+      "points": 73,
+      "wins": 3,
+      "constructor": {
+        "id": "williams",
+        "name": "Williams"
+      }
+    },
+    {
+      "year": 1986,
+      "driver": {
+        "id": "alain-prost",
+        "name": "Alain Prost",
+        "flag": "🇫🇷"
+      },
+      "teams": [
+        {
+          "id": "mclaren",
+          "name": "McLaren"
+        }
+      ],
+      "points": 72,
+      "wins": 4,
+      "constructor": {
+        "id": "williams",
+        "name": "Williams"
+      }
+    },
+    {
+      "year": 1985,
+      "driver": {
+        "id": "alain-prost",
+        "name": "Alain Prost",
+        "flag": "🇫🇷"
+      },
+      "teams": [
+        {
+          "id": "mclaren",
+          "name": "McLaren"
+        }
+      ],
+      "points": 73,
+      "wins": 5,
+      "constructor": {
+        "id": "mclaren",
+        "name": "McLaren"
+      }
+    },
+    {
+      "year": 1984,
+      "driver": {
+        "id": "niki-lauda",
+        "name": "Niki Lauda",
+        "flag": "🇦🇹"
+      },
+      "teams": [
+        {
+          "id": "mclaren",
+          "name": "McLaren"
+        }
+      ],
+      "points": 72,
+      "wins": 5,
+      "constructor": {
+        "id": "mclaren",
+        "name": "McLaren"
+      }
+    },
+    {
+      "year": 1983,
+      "driver": {
+        "id": "nelson-piquet",
+        "name": "Nelson Piquet",
+        "flag": "🇧🇷"
+      },
+      "teams": [
+        {
+          "id": "brabham",
+          "name": "Brabham"
+        }
+      ],
+      "points": 59,
+      "wins": 3,
+      "constructor": {
+        "id": "ferrari",
+        "name": "Ferrari"
+      }
+    },
+    {
+      "year": 1982,
+      "driver": {
+        "id": "keke-rosberg",
+        "name": "Keke Rosberg",
+        "flag": "🇫🇮"
+      },
+      "teams": [
+        {
+          "id": "williams",
+          "name": "Williams"
+        }
+      ],
+      "points": 44,
+      "wins": 1,
+      "constructor": {
+        "id": "ferrari",
+        "name": "Ferrari"
+      }
+    },
+    {
+      "year": 1981,
+      "driver": {
+        "id": "nelson-piquet",
+        "name": "Nelson Piquet",
+        "flag": "🇧🇷"
+      },
+      "teams": [
+        {
+          "id": "brabham",
+          "name": "Brabham"
+        }
+      ],
+      "points": 50,
+      "wins": 3,
+      "constructor": {
+        "id": "williams",
+        "name": "Williams"
+      }
+    },
+    {
+      "year": 1980,
+      "driver": {
+        "id": "alan-jones",
+        "name": "Alan Jones",
+        "flag": "🇦🇺"
+      },
+      "teams": [
+        {
+          "id": "williams",
+          "name": "Williams"
+        }
+      ],
+      "points": 67,
+      "wins": 5,
+      "constructor": {
+        "id": "williams",
+        "name": "Williams"
+      }
+    },
+    {
+      "year": 1979,
+      "driver": {
+        "id": "jody-scheckter",
+        "name": "Jody Scheckter",
+        "flag": "🇿🇦"
+      },
+      "teams": [
+        {
+          "id": "ferrari",
+          "name": "Ferrari"
+        }
+      ],
+      "points": 51,
+      "wins": 3,
+      "constructor": {
+        "id": "ferrari",
+        "name": "Ferrari"
+      }
+    },
+    {
+      "year": 1978,
+      "driver": {
+        "id": "mario-andretti",
+        "name": "Mario Andretti",
+        "flag": "🇺🇸"
+      },
+      "teams": [
+        {
+          "id": "lotus",
+          "name": "Lotus"
+        }
+      ],
+      "points": 64,
+      "wins": 6,
+      "constructor": {
+        "id": "lotus",
+        "name": "Lotus"
+      }
+    },
+    {
+      "year": 1977,
+      "driver": {
+        "id": "niki-lauda",
+        "name": "Niki Lauda",
+        "flag": "🇦🇹"
+      },
+      "teams": [
+        {
+          "id": "ferrari",
+          "name": "Ferrari"
+        }
+      ],
+      "points": 72,
+      "wins": 3,
+      "constructor": {
+        "id": "ferrari",
+        "name": "Ferrari"
+      }
+    },
+    {
+      "year": 1976,
+      "driver": {
+        "id": "james-hunt",
+        "name": "James Hunt",
+        "flag": "🇬🇧"
+      },
+      "teams": [
+        {
+          "id": "mclaren",
+          "name": "McLaren"
+        }
+      ],
+      "points": 69,
+      "wins": 6,
+      "constructor": {
+        "id": "ferrari",
+        "name": "Ferrari"
+      }
+    },
+    {
+      "year": 1975,
+      "driver": {
+        "id": "niki-lauda",
+        "name": "Niki Lauda",
+        "flag": "🇦🇹"
+      },
+      "teams": [
+        {
+          "id": "ferrari",
+          "name": "Ferrari"
+        }
+      ],
+      "points": 64.5,
+      "wins": 5,
+      "constructor": {
+        "id": "ferrari",
+        "name": "Ferrari"
+      }
+    },
+    {
+      "year": 1974,
+      "driver": {
+        "id": "emerson-fittipaldi",
+        "name": "Emerson Fittipaldi",
+        "flag": "🇧🇷"
+      },
+      "teams": [
+        {
+          "id": "mclaren",
+          "name": "McLaren"
+        }
+      ],
+      "points": 55,
+      "wins": 3,
+      "constructor": {
+        "id": "mclaren",
+        "name": "McLaren"
+      }
+    },
+    {
+      "year": 1973,
+      "driver": {
+        "id": "jackie-stewart",
+        "name": "Jackie Stewart",
+        "flag": "🇬🇧"
+      },
+      "teams": [
+        {
+          "id": "tyrrell",
+          "name": "Tyrrell"
+        }
+      ],
+      "points": 71,
+      "wins": 5,
+      "constructor": {
+        "id": "lotus",
+        "name": "Lotus"
+      }
+    },
+    {
+      "year": 1972,
+      "driver": {
+        "id": "emerson-fittipaldi",
+        "name": "Emerson Fittipaldi",
+        "flag": "🇧🇷"
+      },
+      "teams": [
+        {
+          "id": "lotus",
+          "name": "Lotus"
+        }
+      ],
+      "points": 61,
+      "wins": 5,
+      "constructor": {
+        "id": "lotus",
+        "name": "Lotus"
+      }
+    },
+    {
+      "year": 1971,
+      "driver": {
+        "id": "jackie-stewart",
+        "name": "Jackie Stewart",
+        "flag": "🇬🇧"
+      },
+      "teams": [
+        {
+          "id": "tyrrell",
+          "name": "Tyrrell"
+        }
+      ],
+      "points": 62,
+      "wins": 6,
+      "constructor": {
+        "id": "tyrrell",
+        "name": "Tyrrell"
+      }
+    },
+    {
+      "year": 1970,
+      "driver": {
+        "id": "jochen-rindt",
+        "name": "Jochen Rindt",
+        "flag": "🇦🇹"
+      },
+      "teams": [
+        {
+          "id": "lotus",
+          "name": "Lotus"
+        }
+      ],
+      "points": 45,
+      "wins": 5,
+      "constructor": {
+        "id": "lotus",
+        "name": "Lotus"
+      }
+    },
+    {
+      "year": 1969,
+      "driver": {
+        "id": "jackie-stewart",
+        "name": "Jackie Stewart",
+        "flag": "🇬🇧"
+      },
+      "teams": [
+        {
+          "id": "matra",
+          "name": "Matra"
+        }
+      ],
+      "points": 63,
+      "wins": 6,
+      "constructor": {
+        "id": "matra",
+        "name": "Matra"
+      }
+    },
+    {
+      "year": 1968,
+      "driver": {
+        "id": "graham-hill",
+        "name": "Graham Hill",
+        "flag": "🇬🇧"
+      },
+      "teams": [
+        {
+          "id": "lotus",
+          "name": "Lotus"
+        }
+      ],
+      "points": 48,
+      "wins": 3,
+      "constructor": {
+        "id": "lotus",
+        "name": "Lotus"
+      }
+    },
+    {
+      "year": 1967,
+      "driver": {
+        "id": "denny-hulme",
+        "name": "Denny Hulme",
+        "flag": "🇳🇿"
+      },
+      "teams": [
+        {
+          "id": "brabham",
+          "name": "Brabham"
+        }
+      ],
+      "points": 51,
+      "wins": 2,
+      "constructor": {
+        "id": "brabham",
+        "name": "Brabham"
+      }
+    },
+    {
+      "year": 1966,
+      "driver": {
+        "id": "jack-brabham",
+        "name": "Jack Brabham",
+        "flag": "🇦🇺"
+      },
+      "teams": [
+        {
+          "id": "brabham",
+          "name": "Brabham"
+        }
+      ],
+      "points": 42,
+      "wins": 4,
+      "constructor": {
+        "id": "brabham",
+        "name": "Brabham"
+      }
+    },
+    {
+      "year": 1965,
+      "driver": {
+        "id": "jim-clark",
+        "name": "Jim Clark",
+        "flag": "🇬🇧"
+      },
+      "teams": [
+        {
+          "id": "lotus",
+          "name": "Lotus"
+        }
+      ],
+      "points": 54,
+      "wins": 6,
+      "constructor": {
+        "id": "lotus",
+        "name": "Lotus"
+      }
+    },
+    {
+      "year": 1964,
+      "driver": {
+        "id": "john-surtees",
+        "name": "John Surtees",
+        "flag": "🇬🇧"
+      },
+      "teams": [
+        {
+          "id": "ferrari",
+          "name": "Ferrari"
+        }
+      ],
+      "points": 40,
+      "wins": 2,
+      "constructor": {
+        "id": "ferrari",
+        "name": "Ferrari"
+      }
+    },
+    {
+      "year": 1963,
+      "driver": {
+        "id": "jim-clark",
+        "name": "Jim Clark",
+        "flag": "🇬🇧"
+      },
+      "teams": [
+        {
+          "id": "lotus",
+          "name": "Lotus"
+        }
+      ],
+      "points": 54,
+      "wins": 7,
+      "constructor": {
+        "id": "lotus",
+        "name": "Lotus"
+      }
+    },
+    {
+      "year": 1962,
+      "driver": {
+        "id": "graham-hill",
+        "name": "Graham Hill",
+        "flag": "🇬🇧"
+      },
+      "teams": [
+        {
+          "id": "brm",
+          "name": "BRM"
+        }
+      ],
+      "points": 42,
+      "wins": 4,
+      "constructor": {
+        "id": "brm",
+        "name": "BRM"
+      }
+    },
+    {
+      "year": 1961,
+      "driver": {
+        "id": "phil-hill",
+        "name": "Phil Hill",
+        "flag": "🇺🇸"
+      },
+      "teams": [
+        {
+          "id": "ferrari",
+          "name": "Ferrari"
+        }
+      ],
+      "points": 34,
+      "wins": 2,
+      "constructor": {
+        "id": "ferrari",
+        "name": "Ferrari"
+      }
+    },
+    {
+      "year": 1960,
+      "driver": {
+        "id": "jack-brabham",
+        "name": "Jack Brabham",
+        "flag": "🇦🇺"
+      },
+      "teams": [
+        {
+          "id": "cooper",
+          "name": "Cooper"
+        }
+      ],
+      "points": 43,
+      "wins": 5,
+      "constructor": {
+        "id": "cooper",
+        "name": "Cooper"
+      }
+    },
+    {
+      "year": 1959,
+      "driver": {
+        "id": "jack-brabham",
+        "name": "Jack Brabham",
+        "flag": "🇦🇺"
+      },
+      "teams": [
+        {
+          "id": "cooper",
+          "name": "Cooper"
+        }
+      ],
+      "points": 31,
+      "wins": 2,
+      "constructor": {
+        "id": "cooper",
+        "name": "Cooper"
+      }
+    },
+    {
+      "year": 1958,
+      "driver": {
+        "id": "mike-hawthorn",
+        "name": "Mike Hawthorn",
+        "flag": "🇬🇧"
+      },
+      "teams": [
+        {
+          "id": "ferrari",
+          "name": "Ferrari"
+        }
+      ],
+      "points": 42,
+      "wins": 1,
+      "constructor": {
+        "id": "vanwall",
+        "name": "Vanwall"
+      }
+    },
+    {
+      "year": 1957,
+      "driver": {
+        "id": "juan-manuel-fangio",
+        "name": "Juan Manuel Fangio",
+        "flag": "🇦🇷"
+      },
+      "teams": [
+        {
+          "id": "maserati",
+          "name": "Maserati"
+        }
+      ],
+      "points": 40,
+      "wins": 4,
+      "constructor": null
+    },
+    {
+      "year": 1956,
+      "driver": {
+        "id": "juan-manuel-fangio",
+        "name": "Juan Manuel Fangio",
+        "flag": "🇦🇷"
+      },
+      "teams": [
+        {
+          "id": "ferrari",
+          "name": "Ferrari"
+        }
+      ],
+      "points": 30,
+      "wins": 3,
+      "constructor": null
+    },
+    {
+      "year": 1955,
+      "driver": {
+        "id": "juan-manuel-fangio",
+        "name": "Juan Manuel Fangio",
+        "flag": "🇦🇷"
+      },
+      "teams": [
+        {
+          "id": "mercedes",
+          "name": "Mercedes"
+        }
+      ],
+      "points": 40,
+      "wins": 4,
+      "constructor": null
+    },
+    {
+      "year": 1954,
+      "driver": {
+        "id": "juan-manuel-fangio",
+        "name": "Juan Manuel Fangio",
+        "flag": "🇦🇷"
+      },
+      "teams": [
+        {
+          "id": "maserati",
+          "name": "Maserati"
+        },
+        {
+          "id": "mercedes",
+          "name": "Mercedes"
+        }
+      ],
+      "points": 42,
+      "wins": 6,
+      "constructor": null
+    },
+    {
+      "year": 1953,
+      "driver": {
+        "id": "alberto-ascari",
+        "name": "Alberto Ascari",
+        "flag": "🇮🇹"
+      },
+      "teams": [
+        {
+          "id": "ferrari",
+          "name": "Ferrari"
+        }
+      ],
+      "points": 34.5,
+      "wins": 5,
+      "constructor": null
+    },
+    {
+      "year": 1952,
+      "driver": {
+        "id": "alberto-ascari",
+        "name": "Alberto Ascari",
+        "flag": "🇮🇹"
+      },
+      "teams": [
+        {
+          "id": "ferrari",
+          "name": "Ferrari"
+        }
+      ],
+      "points": 36,
+      "wins": 6,
+      "constructor": null
+    },
+    {
+      "year": 1951,
+      "driver": {
+        "id": "juan-manuel-fangio",
+        "name": "Juan Manuel Fangio",
+        "flag": "🇦🇷"
+      },
+      "teams": [
+        {
+          "id": "alfa-romeo",
+          "name": "Alfa Romeo"
+        }
+      ],
+      "points": 31,
+      "wins": 3,
+      "constructor": null
+    },
+    {
+      "year": 1950,
+      "driver": {
+        "id": "nino-farina",
+        "name": "Nino Farina",
+        "flag": "🇮🇹"
+      },
+      "teams": [
+        {
+          "id": "alfa-romeo",
+          "name": "Alfa Romeo"
+        }
+      ],
+      "points": 30,
+      "wins": 3,
+      "constructor": null
+    }
+  ],
+  "drivers": [
+    {
+      "id": "michael-schumacher",
+      "name": "Michael Schumacher",
+      "flag": "🇩🇪",
+      "active": false,
+      "titles": [
+        {
+          "year": 1994,
+          "teams": [
+            {
+              "id": "benetton",
+              "name": "Benetton"
+            }
+          ]
+        },
+        {
+          "year": 1995,
+          "teams": [
+            {
+              "id": "benetton",
+              "name": "Benetton"
+            }
+          ]
+        },
+        {
+          "year": 2000,
+          "teams": [
+            {
+              "id": "ferrari",
+              "name": "Ferrari"
+            }
+          ]
+        },
+        {
+          "year": 2001,
+          "teams": [
+            {
+              "id": "ferrari",
+              "name": "Ferrari"
+            }
+          ]
+        },
+        {
+          "year": 2002,
+          "teams": [
+            {
+              "id": "ferrari",
+              "name": "Ferrari"
+            }
+          ]
+        },
+        {
+          "year": 2003,
+          "teams": [
+            {
+              "id": "ferrari",
+              "name": "Ferrari"
+            }
+          ]
+        },
+        {
+          "year": 2004,
+          "teams": [
+            {
+              "id": "ferrari",
+              "name": "Ferrari"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lewis-hamilton",
+      "name": "Lewis Hamilton",
+      "flag": "🇬🇧",
+      "active": true,
+      "titles": [
+        {
+          "year": 2008,
+          "teams": [
+            {
+              "id": "mclaren",
+              "name": "McLaren"
+            }
+          ]
+        },
+        {
+          "year": 2014,
+          "teams": [
+            {
+              "id": "mercedes",
+              "name": "Mercedes"
+            }
+          ]
+        },
+        {
+          "year": 2015,
+          "teams": [
+            {
+              "id": "mercedes",
+              "name": "Mercedes"
+            }
+          ]
+        },
+        {
+          "year": 2017,
+          "teams": [
+            {
+              "id": "mercedes",
+              "name": "Mercedes"
+            }
+          ]
+        },
+        {
+          "year": 2018,
+          "teams": [
+            {
+              "id": "mercedes",
+              "name": "Mercedes"
+            }
+          ]
+        },
+        {
+          "year": 2019,
+          "teams": [
+            {
+              "id": "mercedes",
+              "name": "Mercedes"
+            }
+          ]
+        },
+        {
+          "year": 2020,
+          "teams": [
+            {
+              "id": "mercedes",
+              "name": "Mercedes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "juan-manuel-fangio",
+      "name": "Juan Manuel Fangio",
+      "flag": "🇦🇷",
+      "active": false,
+      "titles": [
+        {
+          "year": 1951,
+          "teams": [
+            {
+              "id": "alfa-romeo",
+              "name": "Alfa Romeo"
+            }
+          ]
+        },
+        {
+          "year": 1954,
+          "teams": [
+            {
+              "id": "maserati",
+              "name": "Maserati"
+            },
+            {
+              "id": "mercedes",
+              "name": "Mercedes"
+            }
+          ]
+        },
+        {
+          "year": 1955,
+          "teams": [
+            {
+              "id": "mercedes",
+              "name": "Mercedes"
+            }
+          ]
+        },
+        {
+          "year": 1956,
+          "teams": [
+            {
+              "id": "ferrari",
+              "name": "Ferrari"
+            }
+          ]
+        },
+        {
+          "year": 1957,
+          "teams": [
+            {
+              "id": "maserati",
+              "name": "Maserati"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "alain-prost",
+      "name": "Alain Prost",
+      "flag": "🇫🇷",
+      "active": false,
+      "titles": [
+        {
+          "year": 1985,
+          "teams": [
+            {
+              "id": "mclaren",
+              "name": "McLaren"
+            }
+          ]
+        },
+        {
+          "year": 1986,
+          "teams": [
+            {
+              "id": "mclaren",
+              "name": "McLaren"
+            }
+          ]
+        },
+        {
+          "year": 1989,
+          "teams": [
+            {
+              "id": "mclaren",
+              "name": "McLaren"
+            }
+          ]
+        },
+        {
+          "year": 1993,
+          "teams": [
+            {
+              "id": "williams",
+              "name": "Williams"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sebastian-vettel",
+      "name": "Sebastian Vettel",
+      "flag": "🇩🇪",
+      "active": false,
+      "titles": [
+        {
+          "year": 2010,
+          "teams": [
+            {
+              "id": "red-bull",
+              "name": "Red Bull"
+            }
+          ]
+        },
+        {
+          "year": 2011,
+          "teams": [
+            {
+              "id": "red-bull",
+              "name": "Red Bull"
+            }
+          ]
+        },
+        {
+          "year": 2012,
+          "teams": [
+            {
+              "id": "red-bull",
+              "name": "Red Bull"
+            }
+          ]
+        },
+        {
+          "year": 2013,
+          "teams": [
+            {
+              "id": "red-bull",
+              "name": "Red Bull"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "max-verstappen",
+      "name": "Max Verstappen",
+      "flag": "🇳🇱",
+      "active": true,
+      "titles": [
+        {
+          "year": 2021,
+          "teams": [
+            {
+              "id": "red-bull",
+              "name": "Red Bull"
+            }
+          ]
+        },
+        {
+          "year": 2022,
+          "teams": [
+            {
+              "id": "red-bull",
+              "name": "Red Bull"
+            }
+          ]
+        },
+        {
+          "year": 2023,
+          "teams": [
+            {
+              "id": "red-bull",
+              "name": "Red Bull"
+            }
+          ]
+        },
+        {
+          "year": 2024,
+          "teams": [
+            {
+              "id": "red-bull",
+              "name": "Red Bull"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jack-brabham",
+      "name": "Jack Brabham",
+      "flag": "🇦🇺",
+      "active": false,
+      "titles": [
+        {
+          "year": 1959,
+          "teams": [
+            {
+              "id": "cooper",
+              "name": "Cooper"
+            }
+          ]
+        },
+        {
+          "year": 1960,
+          "teams": [
+            {
+              "id": "cooper",
+              "name": "Cooper"
+            }
+          ]
+        },
+        {
+          "year": 1966,
+          "teams": [
+            {
+              "id": "brabham",
+              "name": "Brabham"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jackie-stewart",
+      "name": "Jackie Stewart",
+      "flag": "🇬🇧",
+      "active": false,
+      "titles": [
+        {
+          "year": 1969,
+          "teams": [
+            {
+              "id": "matra",
+              "name": "Matra"
+            }
+          ]
+        },
+        {
+          "year": 1971,
+          "teams": [
+            {
+              "id": "tyrrell",
+              "name": "Tyrrell"
+            }
+          ]
+        },
+        {
+          "year": 1973,
+          "teams": [
+            {
+              "id": "tyrrell",
+              "name": "Tyrrell"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "niki-lauda",
+      "name": "Niki Lauda",
+      "flag": "🇦🇹",
+      "active": false,
+      "titles": [
+        {
+          "year": 1975,
+          "teams": [
+            {
+              "id": "ferrari",
+              "name": "Ferrari"
+            }
+          ]
+        },
+        {
+          "year": 1977,
+          "teams": [
+            {
+              "id": "ferrari",
+              "name": "Ferrari"
+            }
+          ]
+        },
+        {
+          "year": 1984,
+          "teams": [
+            {
+              "id": "mclaren",
+              "name": "McLaren"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nelson-piquet",
+      "name": "Nelson Piquet",
+      "flag": "🇧🇷",
+      "active": false,
+      "titles": [
+        {
+          "year": 1981,
+          "teams": [
+            {
+              "id": "brabham",
+              "name": "Brabham"
+            }
+          ]
+        },
+        {
+          "year": 1983,
+          "teams": [
+            {
+              "id": "brabham",
+              "name": "Brabham"
+            }
+          ]
+        },
+        {
+          "year": 1987,
+          "teams": [
+            {
+              "id": "williams",
+              "name": "Williams"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ayrton-senna",
+      "name": "Ayrton Senna",
+      "flag": "🇧🇷",
+      "active": false,
+      "titles": [
+        {
+          "year": 1988,
+          "teams": [
+            {
+              "id": "mclaren",
+              "name": "McLaren"
+            }
+          ]
+        },
+        {
+          "year": 1990,
+          "teams": [
+            {
+              "id": "mclaren",
+              "name": "McLaren"
+            }
+          ]
+        },
+        {
+          "year": 1991,
+          "teams": [
+            {
+              "id": "mclaren",
+              "name": "McLaren"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "alberto-ascari",
+      "name": "Alberto Ascari",
+      "flag": "🇮🇹",
+      "active": false,
+      "titles": [
+        {
+          "year": 1952,
+          "teams": [
+            {
+              "id": "ferrari",
+              "name": "Ferrari"
+            }
+          ]
+        },
+        {
+          "year": 1953,
+          "teams": [
+            {
+              "id": "ferrari",
+              "name": "Ferrari"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "graham-hill",
+      "name": "Graham Hill",
+      "flag": "🇬🇧",
+      "active": false,
+      "titles": [
+        {
+          "year": 1962,
+          "teams": [
+            {
+              "id": "brm",
+              "name": "BRM"
+            }
+          ]
+        },
+        {
+          "year": 1968,
+          "teams": [
+            {
+              "id": "lotus",
+              "name": "Lotus"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jim-clark",
+      "name": "Jim Clark",
+      "flag": "🇬🇧",
+      "active": false,
+      "titles": [
+        {
+          "year": 1963,
+          "teams": [
+            {
+              "id": "lotus",
+              "name": "Lotus"
+            }
+          ]
+        },
+        {
+          "year": 1965,
+          "teams": [
+            {
+              "id": "lotus",
+              "name": "Lotus"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "emerson-fittipaldi",
+      "name": "Emerson Fittipaldi",
+      "flag": "🇧🇷",
+      "active": false,
+      "titles": [
+        {
+          "year": 1972,
+          "teams": [
+            {
+              "id": "lotus",
+              "name": "Lotus"
+            }
+          ]
+        },
+        {
+          "year": 1974,
+          "teams": [
+            {
+              "id": "mclaren",
+              "name": "McLaren"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mika-hakkinen",
+      "name": "Mika Häkkinen",
+      "flag": "🇫🇮",
+      "active": false,
+      "titles": [
+        {
+          "year": 1998,
+          "teams": [
+            {
+              "id": "mclaren",
+              "name": "McLaren"
+            }
+          ]
+        },
+        {
+          "year": 1999,
+          "teams": [
+            {
+              "id": "mclaren",
+              "name": "McLaren"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fernando-alonso",
+      "name": "Fernando Alonso",
+      "flag": "🇪🇸",
+      "active": true,
+      "titles": [
+        {
+          "year": 2005,
+          "teams": [
+            {
+              "id": "renault",
+              "name": "Renault"
+            }
+          ]
+        },
+        {
+          "year": 2006,
+          "teams": [
+            {
+              "id": "renault",
+              "name": "Renault"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nino-farina",
+      "name": "Nino Farina",
+      "flag": "🇮🇹",
+      "active": false,
+      "titles": [
+        {
+          "year": 1950,
+          "teams": [
+            {
+              "id": "alfa-romeo",
+              "name": "Alfa Romeo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mike-hawthorn",
+      "name": "Mike Hawthorn",
+      "flag": "🇬🇧",
+      "active": false,
+      "titles": [
+        {
+          "year": 1958,
+          "teams": [
+            {
+              "id": "ferrari",
+              "name": "Ferrari"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phil-hill",
+      "name": "Phil Hill",
+      "flag": "🇺🇸",
+      "active": false,
+      "titles": [
+        {
+          "year": 1961,
+          "teams": [
+            {
+              "id": "ferrari",
+              "name": "Ferrari"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "john-surtees",
+      "name": "John Surtees",
+      "flag": "🇬🇧",
+      "active": false,
+      "titles": [
+        {
+          "year": 1964,
+          "teams": [
+            {
+              "id": "ferrari",
+              "name": "Ferrari"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "denny-hulme",
+      "name": "Denny Hulme",
+      "flag": "🇳🇿",
+      "active": false,
+      "titles": [
+        {
+          "year": 1967,
+          "teams": [
+            {
+              "id": "brabham",
+              "name": "Brabham"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jochen-rindt",
+      "name": "Jochen Rindt",
+      "flag": "🇦🇹",
+      "active": false,
+      "titles": [
+        {
+          "year": 1970,
+          "teams": [
+            {
+              "id": "lotus",
+              "name": "Lotus"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "james-hunt",
+      "name": "James Hunt",
+      "flag": "🇬🇧",
+      "active": false,
+      "titles": [
+        {
+          "year": 1976,
+          "teams": [
+            {
+              "id": "mclaren",
+              "name": "McLaren"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mario-andretti",
+      "name": "Mario Andretti",
+      "flag": "🇺🇸",
+      "active": false,
+      "titles": [
+        {
+          "year": 1978,
+          "teams": [
+            {
+              "id": "lotus",
+              "name": "Lotus"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jody-scheckter",
+      "name": "Jody Scheckter",
+      "flag": "🇿🇦",
+      "active": false,
+      "titles": [
+        {
+          "year": 1979,
+          "teams": [
+            {
+              "id": "ferrari",
+              "name": "Ferrari"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "alan-jones",
+      "name": "Alan Jones",
+      "flag": "🇦🇺",
+      "active": false,
+      "titles": [
+        {
+          "year": 1980,
+          "teams": [
+            {
+              "id": "williams",
+              "name": "Williams"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "keke-rosberg",
+      "name": "Keke Rosberg",
+      "flag": "🇫🇮",
+      "active": false,
+      "titles": [
+        {
+          "year": 1982,
+          "teams": [
+            {
+              "id": "williams",
+              "name": "Williams"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nigel-mansell",
+      "name": "Nigel Mansell",
+      "flag": "🇬🇧",
+      "active": false,
+      "titles": [
+        {
+          "year": 1992,
+          "teams": [
+            {
+              "id": "williams",
+              "name": "Williams"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "damon-hill",
+      "name": "Damon Hill",
+      "flag": "🇬🇧",
+      "active": false,
+      "titles": [
+        {
+          "year": 1996,
+          "teams": [
+            {
+              "id": "williams",
+              "name": "Williams"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jacques-villeneuve",
+      "name": "Jacques Villeneuve",
+      "flag": "🇨🇦",
+      "active": false,
+      "titles": [
+        {
+          "year": 1997,
+          "teams": [
+            {
+              "id": "williams",
+              "name": "Williams"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kimi-raikkonen",
+      "name": "Kimi Räikkönen",
+      "flag": "🇫🇮",
+      "active": false,
+      "titles": [
+        {
+          "year": 2007,
+          "teams": [
+            {
+              "id": "ferrari",
+              "name": "Ferrari"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jenson-button",
+      "name": "Jenson Button",
+      "flag": "🇬🇧",
+      "active": false,
+      "titles": [
+        {
+          "year": 2009,
+          "teams": [
+            {
+              "id": "brawn",
+              "name": "Brawn"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nico-rosberg",
+      "name": "Nico Rosberg",
+      "flag": "🇩🇪",
+      "active": false,
+      "titles": [
+        {
+          "year": 2016,
+          "teams": [
+            {
+              "id": "mercedes",
+              "name": "Mercedes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lando-norris",
+      "name": "Lando Norris",
+      "flag": "🇬🇧",
+      "active": true,
+      "titles": [
+        {
+          "year": 2025,
+          "teams": [
+            {
+              "id": "mclaren",
+              "name": "McLaren"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kimi-antonelli",
+      "name": "Kimi Antonelli",
+      "flag": "🇮🇹",
+      "active": true,
+      "titles": [
+        {
+          "year": 2026,
+          "teams": [
+            {
+              "id": "mercedes",
+              "name": "Mercedes"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "teams": [
+    {
+      "id": "ferrari",
+      "name": "Ferrari",
+      "active": true,
+      "years": [
+        1961, 1964, 1975, 1976, 1977, 1979, 1982, 1983, 1999, 2000, 2001, 2002, 2003, 2004, 2007,
+        2008
+      ]
+    },
+    {
+      "id": "mclaren",
+      "name": "McLaren",
+      "active": true,
+      "years": [1974, 1984, 1985, 1988, 1989, 1990, 1991, 1998, 2024, 2025]
+    },
+    {
+      "id": "williams",
+      "name": "Williams",
+      "active": true,
+      "years": [1980, 1981, 1986, 1987, 1992, 1993, 1994, 1996, 1997]
+    },
+    {
+      "id": "mercedes",
+      "name": "Mercedes",
+      "active": true,
+      "years": [2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2026]
+    },
+    {
+      "id": "lotus",
+      "name": "Lotus",
+      "active": false,
+      "years": [1963, 1965, 1968, 1970, 1972, 1973, 1978]
+    },
+    {
+      "id": "red-bull",
+      "name": "Red Bull",
+      "active": true,
+      "years": [2010, 2011, 2012, 2013, 2022, 2023]
+    },
+    {
+      "id": "cooper",
+      "name": "Cooper",
+      "active": false,
+      "years": [1959, 1960]
+    },
+    {
+      "id": "brabham",
+      "name": "Brabham",
+      "active": false,
+      "years": [1966, 1967]
+    },
+    {
+      "id": "renault",
+      "name": "Renault",
+      "active": false,
+      "years": [2005, 2006]
+    },
+    {
+      "id": "vanwall",
+      "name": "Vanwall",
+      "active": false,
+      "years": [1958]
+    },
+    {
+      "id": "brm",
+      "name": "BRM",
+      "active": false,
+      "years": [1962]
+    },
+    {
+      "id": "matra",
+      "name": "Matra",
+      "active": false,
+      "years": [1969]
+    },
+    {
+      "id": "tyrrell",
+      "name": "Tyrrell",
+      "active": false,
+      "years": [1971]
+    },
+    {
+      "id": "benetton",
+      "name": "Benetton",
+      "active": false,
+      "years": [1995]
+    },
+    {
+      "id": "brawn",
+      "name": "Brawn",
+      "active": false,
+      "years": [2009]
+    }
+  ]
+}

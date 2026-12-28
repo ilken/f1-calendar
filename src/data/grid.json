@@ -1,0 +1,103 @@
+{
+  "season": 2027,
+  "teams": [
+    {
+      "id": "mclaren",
+      "name": "McLaren",
+      "base": "Woking, United Kingdom",
+      "color": "#FF8000",
+      "trim": "#1B1D22",
+      "drivers": ["lando-norris", "oscar-piastri"]
+    },
+    {
+      "id": "mercedes",
+      "name": "Mercedes",
+      "base": "Brackley, United Kingdom",
+      "color": "#27F4D2",
+      "body": "#B9C0C7",
+      "trim": "#101418",
+      "drivers": ["kimi-antonelli", "george-russell"]
+    },
+    {
+      "id": "red-bull",
+      "name": "Red Bull Racing",
+      "base": "Milton Keynes, United Kingdom",
+      "color": "#4C82E0",
+      "body": "#1E2F63",
+      "trim": "#E8283C",
+      "drivers": ["max-verstappen", "isack-hadjar"]
+    },
+    {
+      "id": "ferrari",
+      "name": "Ferrari",
+      "base": "Maranello, Italy",
+      "color": "#FF2800",
+      "body": "#DC0A14",
+      "trim": "#F5F5F5",
+      "drivers": ["charles-leclerc", "lewis-hamilton"]
+    },
+    {
+      "id": "williams",
+      "name": "Williams",
+      "base": "Grove, United Kingdom",
+      "color": "#3D8BFF",
+      "body": "#1450C8",
+      "trim": "#0B1B45",
+      "drivers": ["alexander-albon", "carlos-sainz-jr"]
+    },
+    {
+      "id": "racing-bulls",
+      "name": "Racing Bulls",
+      "base": "Faenza, Italy",
+      "color": "#7FA3FF",
+      "body": "#F1F3F8",
+      "trim": "#2A4BC7",
+      "drivers": ["liam-lawson", "arvid-lindblad"]
+    },
+    {
+      "id": "aston-martin",
+      "name": "Aston Martin",
+      "base": "Silverstone, United Kingdom",
+      "color": "#2FA98A",
+      "body": "#04604E",
+      "trim": "#CEDC00",
+      "drivers": ["fernando-alonso", "lance-stroll"]
+    },
+    {
+      "id": "haas",
+      "name": "Haas",
+      "base": "Kannapolis, United States",
+      "color": "#D7DADD",
+      "body": "#F4F5F6",
+      "trim": "#DA1A32",
+      "drivers": ["oliver-bearman", "rafael-camara"]
+    },
+    {
+      "id": "audi",
+      "name": "Audi",
+      "base": "Hinwil, Switzerland",
+      "color": "#FF4A3D",
+      "body": "#A9AEB2",
+      "trim": "#E8140A",
+      "drivers": ["nico-hulkenberg", "gabriel-bortoleto"]
+    },
+    {
+      "id": "alpine",
+      "name": "Alpine",
+      "base": "Enstone, United Kingdom",
+      "color": "#FF87BC",
+      "body": "#0A78C8",
+      "trim": "#FF87BC",
+      "drivers": ["pierre-gasly", "franco-colapinto"]
+    },
+    {
+      "id": "cadillac",
+      "name": "Cadillac",
+      "base": "Silverstone, United Kingdom, and Fishers, United States",
+      "color": "#C9A968",
+      "body": "#E9EAEC",
+      "trim": "#111214",
+      "drivers": ["sergio-perez", "valtteri-bottas"]
+    }
+  ]
+}

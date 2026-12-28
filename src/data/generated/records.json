@@ -1,0 +1,934 @@
+{
+  "drivers": [
+    {
+      "title": "World titles",
+      "rows": [
+        {
+          "id": "michael-schumacher",
+          "name": "Michael Schumacher",
+          "flag": "🇩🇪",
+          "value": 7,
+          "active": false
+        },
+        {
+          "id": "lewis-hamilton",
+          "name": "Lewis Hamilton",
+          "flag": "🇬🇧",
+          "value": 7,
+          "active": true
+        },
+        {
+          "id": "juan-manuel-fangio",
+          "name": "Juan Manuel Fangio",
+          "flag": "🇦🇷",
+          "value": 5,
+          "active": false
+        },
+        {
+          "id": "alain-prost",
+          "name": "Alain Prost",
+          "flag": "🇫🇷",
+          "value": 4,
+          "active": false
+        },
+        {
+          "id": "sebastian-vettel",
+          "name": "Sebastian Vettel",
+          "flag": "🇩🇪",
+          "value": 4,
+          "active": false
+        },
+        {
+          "id": "max-verstappen",
+          "name": "Max Verstappen",
+          "flag": "🇳🇱",
+          "value": 4,
+          "active": true
+        },
+        {
+          "id": "jack-brabham",
+          "name": "Jack Brabham",
+          "flag": "🇦🇺",
+          "value": 3,
+          "active": false
+        },
+        {
+          "id": "jackie-stewart",
+          "name": "Jackie Stewart",
+          "flag": "🇬🇧",
+          "value": 3,
+          "active": false
+        },
+        {
+          "id": "niki-lauda",
+          "name": "Niki Lauda",
+          "flag": "🇦🇹",
+          "value": 3,
+          "active": false
+        },
+        {
+          "id": "nelson-piquet",
+          "name": "Nelson Piquet",
+          "flag": "🇧🇷",
+          "value": 3,
+          "active": false
+        }
+      ]
+    },
+    {
+      "title": "Race wins",
+      "rows": [
+        {
+          "id": "lewis-hamilton",
+          "name": "Lewis Hamilton",
+          "flag": "🇬🇧",
+          "value": 106,
+          "active": true
+        },
+        {
+          "id": "michael-schumacher",
+          "name": "Michael Schumacher",
+          "flag": "🇩🇪",
+          "value": 91,
+          "active": false
+        },
+        {
+          "id": "max-verstappen",
+          "name": "Max Verstappen",
+          "flag": "🇳🇱",
+          "value": 76,
+          "active": true
+        },
+        {
+          "id": "sebastian-vettel",
+          "name": "Sebastian Vettel",
+          "flag": "🇩🇪",
+          "value": 53,
+          "active": false
+        },
+        {
+          "id": "alain-prost",
+          "name": "Alain Prost",
+          "flag": "🇫🇷",
+          "value": 51,
+          "active": false
+        },
+        {
+          "id": "ayrton-senna",
+          "name": "Ayrton Senna",
+          "flag": "🇧🇷",
+          "value": 41,
+          "active": false
+        },
+        {
+          "id": "fernando-alonso",
+          "name": "Fernando Alonso",
+          "flag": "🇪🇸",
+          "value": 32,
+          "active": true
+        },
+        {
+          "id": "nigel-mansell",
+          "name": "Nigel Mansell",
+          "flag": "🇬🇧",
+          "value": 31,
+          "active": false
+        },
+        {
+          "id": "jackie-stewart",
+          "name": "Jackie Stewart",
+          "flag": "🇬🇧",
+          "value": 27,
+          "active": false
+        },
+        {
+          "id": "jim-clark",
+          "name": "Jim Clark",
+          "flag": "🇬🇧",
+          "value": 25,
+          "active": false
+        }
+      ]
+    },
+    {
+      "title": "Pole positions",
+      "rows": [
+        {
+          "id": "lewis-hamilton",
+          "name": "Lewis Hamilton",
+          "flag": "🇬🇧",
+          "value": 105,
+          "active": true
+        },
+        {
+          "id": "michael-schumacher",
+          "name": "Michael Schumacher",
+          "flag": "🇩🇪",
+          "value": 68,
+          "active": false
+        },
+        {
+          "id": "ayrton-senna",
+          "name": "Ayrton Senna",
+          "flag": "🇧🇷",
+          "value": 65,
+          "active": false
+        },
+        {
+          "id": "sebastian-vettel",
+          "name": "Sebastian Vettel",
+          "flag": "🇩🇪",
+          "value": 57,
+          "active": false
+        },
+        {
+          "id": "max-verstappen",
+          "name": "Max Verstappen",
+          "flag": "🇳🇱",
+          "value": 51,
+          "active": true
+        },
+        {
+          "id": "alain-prost",
+          "name": "Alain Prost",
+          "flag": "🇫🇷",
+          "value": 33,
+          "active": false
+        },
+        {
+          "id": "jim-clark",
+          "name": "Jim Clark",
+          "flag": "🇬🇧",
+          "value": 33,
+          "active": false
+        },
+        {
+          "id": "nigel-mansell",
+          "name": "Nigel Mansell",
+          "flag": "🇬🇧",
+          "value": 32,
+          "active": false
+        },
+        {
+          "id": "nico-rosberg",
+          "name": "Nico Rosberg",
+          "flag": "🇩🇪",
+          "value": 30,
+          "active": false
+        },
+        {
+          "id": "juan-manuel-fangio",
+          "name": "Juan Manuel Fangio",
+          "flag": "🇦🇷",
+          "value": 29,
+          "active": false
+        }
+      ]
+    },
+    {
+      "title": "Podiums",
+      "rows": [
+        {
+          "id": "lewis-hamilton",
+          "name": "Lewis Hamilton",
+          "flag": "🇬🇧",
+          "value": 209,
+          "active": true
+        },
+        {
+          "id": "michael-schumacher",
+          "name": "Michael Schumacher",
+          "flag": "🇩🇪",
+          "value": 155,
+          "active": false
+        },
+        {
+          "id": "max-verstappen",
+          "name": "Max Verstappen",
+          "flag": "🇳🇱",
+          "value": 141,
+          "active": true
+        },
+        {
+          "id": "sebastian-vettel",
+          "name": "Sebastian Vettel",
+          "flag": "🇩🇪",
+          "value": 122,
+          "active": false
+        },
+        {
+          "id": "alain-prost",
+          "name": "Alain Prost",
+          "flag": "🇫🇷",
+          "value": 106,
+          "active": false
+        },
+        {
+          "id": "fernando-alonso",
+          "name": "Fernando Alonso",
+          "flag": "🇪🇸",
+          "value": 106,
+          "active": true
+        },
+        {
+          "id": "kimi-raikkonen",
+          "name": "Kimi Räikkönen",
+          "flag": "🇫🇮",
+          "value": 103,
+          "active": false
+        },
+        {
+          "id": "ayrton-senna",
+          "name": "Ayrton Senna",
+          "flag": "🇧🇷",
+          "value": 80,
+          "active": false
+        },
+        {
+          "id": "rubens-barrichello",
+          "name": "Rubens Barrichello",
+          "flag": "🇧🇷",
+          "value": 68,
+          "active": false
+        },
+        {
+          "id": "valtteri-bottas",
+          "name": "Valtteri Bottas",
+          "flag": "🇫🇮",
+          "value": 67,
+          "active": true
+        }
+      ]
+    },
+    {
+      "title": "Fastest laps",
+      "rows": [
+        {
+          "id": "michael-schumacher",
+          "name": "Michael Schumacher",
+          "flag": "🇩🇪",
+          "value": 77,
+          "active": false
+        },
+        {
+          "id": "lewis-hamilton",
+          "name": "Lewis Hamilton",
+          "flag": "🇬🇧",
+          "value": 70,
+          "active": true
+        },
+        {
+          "id": "kimi-raikkonen",
+          "name": "Kimi Räikkönen",
+          "flag": "🇫🇮",
+          "value": 46,
+          "active": false
+        },
+        {
+          "id": "alain-prost",
+          "name": "Alain Prost",
+          "flag": "🇫🇷",
+          "value": 41,
+          "active": false
+        },
+        {
+          "id": "max-verstappen",
+          "name": "Max Verstappen",
+          "flag": "🇳🇱",
+          "value": 39,
+          "active": true
+        },
+        {
+          "id": "sebastian-vettel",
+          "name": "Sebastian Vettel",
+          "flag": "🇩🇪",
+          "value": 38,
+          "active": false
+        },
+        {
+          "id": "nigel-mansell",
+          "name": "Nigel Mansell",
+          "flag": "🇬🇧",
+          "value": 30,
+          "active": false
+        },
+        {
+          "id": "jim-clark",
+          "name": "Jim Clark",
+          "flag": "🇬🇧",
+          "value": 28,
+          "active": false
+        },
+        {
+          "id": "fernando-alonso",
+          "name": "Fernando Alonso",
+          "flag": "🇪🇸",
+          "value": 26,
+          "active": true
+        },
+        {
+          "id": "mika-hakkinen",
+          "name": "Mika Häkkinen",
+          "flag": "🇫🇮",
+          "value": 25,
+          "active": false
+        }
+      ]
+    },
+    {
+      "title": "Race starts",
+      "rows": [
+        {
+          "id": "fernando-alonso",
+          "name": "Fernando Alonso",
+          "flag": "🇪🇸",
+          "value": 449,
+          "active": true
+        },
+        {
+          "id": "lewis-hamilton",
+          "name": "Lewis Hamilton",
+          "flag": "🇬🇧",
+          "value": 403,
+          "active": true
+        },
+        {
+          "id": "kimi-raikkonen",
+          "name": "Kimi Räikkönen",
+          "flag": "🇫🇮",
+          "value": 350,
+          "active": false
+        },
+        {
+          "id": "rubens-barrichello",
+          "name": "Rubens Barrichello",
+          "flag": "🇧🇷",
+          "value": 322,
+          "active": false
+        },
+        {
+          "id": "jenson-button",
+          "name": "Jenson Button",
+          "flag": "🇬🇧",
+          "value": 306,
+          "active": false
+        },
+        {
+          "id": "michael-schumacher",
+          "name": "Michael Schumacher",
+          "flag": "🇩🇪",
+          "value": 306,
+          "active": false
+        },
+        {
+          "id": "sergio-perez",
+          "name": "Sergio Pérez",
+          "flag": "🇲🇽",
+          "value": 304,
+          "active": true
+        },
+        {
+          "id": "sebastian-vettel",
+          "name": "Sebastian Vettel",
+          "flag": "🇩🇪",
+          "value": 299,
+          "active": false
+        },
+        {
+          "id": "nico-hulkenberg",
+          "name": "Nico Hülkenberg",
+          "flag": "🇩🇪",
+          "value": 272,
+          "active": true
+        },
+        {
+          "id": "felipe-massa",
+          "name": "Felipe Massa",
+          "flag": "🇧🇷",
+          "value": 269,
+          "active": false
+        }
+      ]
+    },
+    {
+      "title": "Sprint wins",
+      "rows": [
+        {
+          "id": "max-verstappen",
+          "name": "Max Verstappen",
+          "flag": "🇳🇱",
+          "value": 14,
+          "active": true
+        },
+        {
+          "id": "george-russell",
+          "name": "George Russell",
+          "flag": "🇬🇧",
+          "value": 4,
+          "active": true
+        },
+        {
+          "id": "lando-norris",
+          "name": "Lando Norris",
+          "flag": "🇬🇧",
+          "value": 4,
+          "active": true
+        },
+        {
+          "id": "oscar-piastri",
+          "name": "Oscar Piastri",
+          "flag": "🇦🇺",
+          "value": 3,
+          "active": true
+        },
+        {
+          "id": "valtteri-bottas",
+          "name": "Valtteri Bottas",
+          "flag": "🇫🇮",
+          "value": 2,
+          "active": true
+        },
+        {
+          "id": "kimi-antonelli",
+          "name": "Kimi Antonelli",
+          "flag": "🇮🇹",
+          "value": 1,
+          "active": true
+        },
+        {
+          "id": "lewis-hamilton",
+          "name": "Lewis Hamilton",
+          "flag": "🇬🇧",
+          "value": 1,
+          "active": true
+        },
+        {
+          "id": "sergio-perez",
+          "name": "Sergio Pérez",
+          "flag": "🇲🇽",
+          "value": 1,
+          "active": true
+        }
+      ]
+    },
+    {
+      "title": "Grand slams",
+      "rows": [
+        {
+          "id": "jim-clark",
+          "name": "Jim Clark",
+          "flag": "🇬🇧",
+          "value": 8,
+          "active": false
+        },
+        {
+          "id": "lewis-hamilton",
+          "name": "Lewis Hamilton",
+          "flag": "🇬🇧",
+          "value": 6,
+          "active": true
+        },
+        {
+          "id": "max-verstappen",
+          "name": "Max Verstappen",
+          "flag": "🇳🇱",
+          "value": 6,
+          "active": true
+        },
+        {
+          "id": "alberto-ascari",
+          "name": "Alberto Ascari",
+          "flag": "🇮🇹",
+          "value": 5,
+          "active": false
+        },
+        {
+          "id": "michael-schumacher",
+          "name": "Michael Schumacher",
+          "flag": "🇩🇪",
+          "value": 5,
+          "active": false
+        },
+        {
+          "id": "ayrton-senna",
+          "name": "Ayrton Senna",
+          "flag": "🇧🇷",
+          "value": 4,
+          "active": false
+        },
+        {
+          "id": "jackie-stewart",
+          "name": "Jackie Stewart",
+          "flag": "🇬🇧",
+          "value": 4,
+          "active": false
+        },
+        {
+          "id": "nigel-mansell",
+          "name": "Nigel Mansell",
+          "flag": "🇬🇧",
+          "value": 4,
+          "active": false
+        },
+        {
+          "id": "sebastian-vettel",
+          "name": "Sebastian Vettel",
+          "flag": "🇩🇪",
+          "value": 4,
+          "active": false
+        },
+        {
+          "id": "nelson-piquet",
+          "name": "Nelson Piquet",
+          "flag": "🇧🇷",
+          "value": 3,
+          "active": false
+        }
+      ]
+    }
+  ],
+  "teams": [
+    {
+      "title": "Constructors' titles",
+      "rows": [
+        {
+          "id": "ferrari",
+          "name": "Ferrari",
+          "value": 16,
+          "active": true
+        },
+        {
+          "id": "mclaren",
+          "name": "McLaren",
+          "value": 10,
+          "active": true
+        },
+        {
+          "id": "williams",
+          "name": "Williams",
+          "value": 9,
+          "active": true
+        },
+        {
+          "id": "mercedes",
+          "name": "Mercedes",
+          "value": 9,
+          "active": true
+        },
+        {
+          "id": "lotus",
+          "name": "Lotus",
+          "value": 7,
+          "active": false
+        },
+        {
+          "id": "red-bull",
+          "name": "Red Bull",
+          "value": 6,
+          "active": true
+        },
+        {
+          "id": "cooper",
+          "name": "Cooper",
+          "value": 2,
+          "active": false
+        },
+        {
+          "id": "brabham",
+          "name": "Brabham",
+          "value": 2,
+          "active": false
+        },
+        {
+          "id": "renault",
+          "name": "Renault",
+          "value": 2,
+          "active": false
+        },
+        {
+          "id": "vanwall",
+          "name": "Vanwall",
+          "value": 1,
+          "active": false
+        }
+      ]
+    },
+    {
+      "title": "Race wins",
+      "rows": [
+        {
+          "id": "ferrari",
+          "name": "Ferrari",
+          "value": 250,
+          "active": true
+        },
+        {
+          "id": "mclaren",
+          "name": "McLaren",
+          "value": 206,
+          "active": true
+        },
+        {
+          "id": "mercedes",
+          "name": "Mercedes",
+          "value": 144,
+          "active": true
+        },
+        {
+          "id": "red-bull",
+          "name": "Red Bull",
+          "value": 135,
+          "active": true
+        },
+        {
+          "id": "williams",
+          "name": "Williams",
+          "value": 114,
+          "active": true
+        },
+        {
+          "id": "lotus",
+          "name": "Lotus",
+          "value": 79,
+          "active": false
+        },
+        {
+          "id": "brabham",
+          "name": "Brabham",
+          "value": 35,
+          "active": false
+        },
+        {
+          "id": "renault",
+          "name": "Renault",
+          "value": 35,
+          "active": false
+        },
+        {
+          "id": "benetton",
+          "name": "Benetton",
+          "value": 27,
+          "active": false
+        },
+        {
+          "id": "tyrrell",
+          "name": "Tyrrell",
+          "value": 23,
+          "active": false
+        }
+      ]
+    },
+    {
+      "title": "Pole positions",
+      "rows": [
+        {
+          "id": "ferrari",
+          "name": "Ferrari",
+          "value": 255,
+          "active": true
+        },
+        {
+          "id": "mclaren",
+          "name": "McLaren",
+          "value": 181,
+          "active": true
+        },
+        {
+          "id": "mercedes",
+          "name": "Mercedes",
+          "value": 156,
+          "active": true
+        },
+        {
+          "id": "williams",
+          "name": "Williams",
+          "value": 128,
+          "active": true
+        },
+        {
+          "id": "red-bull",
+          "name": "Red Bull",
+          "value": 115,
+          "active": true
+        },
+        {
+          "id": "lotus",
+          "name": "Lotus",
+          "value": 107,
+          "active": false
+        },
+        {
+          "id": "renault",
+          "name": "Renault",
+          "value": 51,
+          "active": false
+        },
+        {
+          "id": "brabham",
+          "name": "Brabham",
+          "value": 39,
+          "active": false
+        },
+        {
+          "id": "benetton",
+          "name": "Benetton",
+          "value": 15,
+          "active": false
+        },
+        {
+          "id": "tyrrell",
+          "name": "Tyrrell",
+          "value": 14,
+          "active": false
+        }
+      ]
+    },
+    {
+      "title": "One-two finishes",
+      "rows": [
+        {
+          "id": "ferrari",
+          "name": "Ferrari",
+          "value": 87,
+          "active": true
+        },
+        {
+          "id": "mercedes",
+          "name": "Mercedes",
+          "value": 64,
+          "active": true
+        },
+        {
+          "id": "mclaren",
+          "name": "McLaren",
+          "value": 56,
+          "active": true
+        },
+        {
+          "id": "williams",
+          "name": "Williams",
+          "value": 33,
+          "active": true
+        },
+        {
+          "id": "red-bull",
+          "name": "Red Bull",
+          "value": 31,
+          "active": true
+        },
+        {
+          "id": "brabham",
+          "name": "Brabham",
+          "value": 8,
+          "active": false
+        },
+        {
+          "id": "lotus",
+          "name": "Lotus",
+          "value": 8,
+          "active": false
+        },
+        {
+          "id": "tyrrell",
+          "name": "Tyrrell",
+          "value": 8,
+          "active": false
+        },
+        {
+          "id": "cooper",
+          "name": "Cooper",
+          "value": 6,
+          "active": false
+        },
+        {
+          "id": "brm",
+          "name": "BRM",
+          "value": 5,
+          "active": false
+        }
+      ]
+    }
+  ],
+  "feats": [
+    {
+      "title": "Most wins in a season",
+      "value": "19 wins",
+      "driver": {
+        "id": "max-verstappen",
+        "name": "Max Verstappen",
+        "flag": "🇳🇱"
+      },
+      "detail": "2023"
+    },
+    {
+      "title": "Longest winning streak",
+      "value": "10 in a row",
+      "driver": {
+        "id": "max-verstappen",
+        "name": "Max Verstappen",
+        "flag": "🇳🇱"
+      },
+      "detail": "2023 Miami Grand Prix to 2023 Italian Grand Prix"
+    },
+    {
+      "title": "Most wins at one circuit",
+      "value": "9 wins",
+      "driver": {
+        "id": "lewis-hamilton",
+        "name": "Lewis Hamilton",
+        "flag": "🇬🇧"
+      },
+      "detail": "Silverstone Circuit"
+    },
+    {
+      "title": "Closest title fight",
+      "value": "0.5 points",
+      "driver": {
+        "id": "niki-lauda",
+        "name": "Niki Lauda",
+        "flag": "🇦🇹"
+      },
+      "detail": "Beat Alain Prost in 1984"
+    },
+    {
+      "title": "Youngest race winner",
+      "value": "18 years, 228 days",
+      "driver": {
+        "id": "max-verstappen",
+        "name": "Max Verstappen",
+        "flag": "🇳🇱"
+      },
+      "detail": "2016 Spanish Grand Prix"
+    },
+    {
+      "title": "Oldest race winner",
+      "value": "53 years, 22 days",
+      "driver": {
+        "id": "luigi-fagioli",
+        "name": "Luigi Fagioli",
+        "flag": "🇮🇹"
+      },
+      "detail": "1951 French Grand Prix"
+    },
+    {
+      "title": "Youngest champion",
+      "value": "20 years, 68 days",
+      "driver": {
+        "id": "kimi-antonelli",
+        "name": "Kimi Antonelli",
+        "flag": "🇮🇹"
+      },
+      "detail": "2026 Mexican Grand Prix"
+    },
+    {
+      "title": "Oldest champion",
+      "value": "46 years, 41 days",
+      "driver": {
+        "id": "juan-manuel-fangio",
+        "name": "Juan Manuel Fangio",
+        "flag": "🇦🇷"
+      },
+      "detail": "1957 German Grand Prix"
+    }
+  ]
+}

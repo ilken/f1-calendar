@@ -7,16 +7,9 @@ export function AddRaceToCalendarButton({ race }: { race: Race }) {
   return (
     <button
       type="button"
-      className="mt-2 rounded-full border border-gray-700 px-3 py-1 text-xs font-bold text-gray-400 transition-colors hover:border-accent hover:text-accent"
-      aria-label={`Add ${race.name} Grand Prix to your calendar`}
-      onClick={(e) => {
-        e.stopPropagation(); // keep the card's open-details click intact
-        downloadIcs(
-          `f1-${SEASON}-${race.name.toLowerCase().replace(/\s+/g, '-')}.ics`,
-          buildRaceIcs(race)
-        );
-      }}
-      onKeyDown={(e) => e.stopPropagation()}
+      className="relative z-10 rounded-full border border-gray-700 px-3 py-1 text-xs font-bold text-gray-400 transition-colors hover:border-accent hover:text-accent"
+      aria-label={`Add ${race.grandPrix} to your calendar`}
+      onClick={() => downloadIcs(`f1-${SEASON}-${race.slug}.ics`, buildRaceIcs(race))}
     >
       📅 Add to calendar
     </button>

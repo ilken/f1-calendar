@@ -1,9 +1,9 @@
 import { CALENDAR_DATA, Race, TOTAL_ROUNDS } from '@/data/calendar.data';
 import { buildRaceIcs, buildSeasonIcs } from './ics';
 
-// Belgian GP: 2026-07-19T13:00:00Z
-const BELGIUM = CALENDAR_DATA[9];
-const DTSTAMP = new Date('2026-07-08T12:00:00Z');
+// Belgian GP: 2027-07-25T13:00:00Z
+const BELGIUM = CALENDAR_DATA[11];
+const DTSTAMP = new Date('2027-07-08T12:00:00Z');
 
 describe('buildRaceIcs', () => {
   const ics = buildRaceIcs(BELGIUM, DTSTAMP);
@@ -18,27 +18,27 @@ describe('buildRaceIcs', () => {
   });
 
   it('sets UTC start and a 2h race window', () => {
-    expect(ics).toContain('DTSTART:20260719T130000Z');
-    expect(ics).toContain('DTEND:20260719T150000Z');
-    expect(ics).toContain(`DTSTAMP:20260708T120000Z`);
+    expect(ics).toContain('DTSTART:20270725T130000Z');
+    expect(ics).toContain('DTEND:20270725T150000Z');
+    expect(ics).toContain(`DTSTAMP:20270708T120000Z`);
   });
 
   it('describes the race', () => {
-    expect(ics).toContain('SUMMARY:F1 · Belgium Grand Prix');
+    expect(ics).toContain('SUMMARY:F1 · Belgian Grand Prix');
     expect(ics).toContain('LOCATION:Circuit de Spa-Francorchamps\\, Spa\\, Belgium');
-    expect(ics).toContain(`UID:f1-2026-round-${BELGIUM.round}@f1-calendar-one.vercel.app`);
+    expect(ics).toContain(`UID:f1-2027-round-${BELGIUM.round}@f1-calendar-one.vercel.app`);
     expect(ics).toContain(BELGIUM.url);
   });
 
   it('marks sprint weekends in the summary', () => {
-    const sprintRace = CALENDAR_DATA.find((race) => race.isSprint) as Race;
+    const sprintRace = CALENDAR_DATA.find((race) => race.sprint) as Race;
     expect(buildRaceIcs(sprintRace, DTSTAMP)).toContain('(Sprint weekend)');
   });
 
   it('escapes special characters in text fields', () => {
     const tricky: Race = {
       ...BELGIUM,
-      name: 'A;B,C\nD',
+      grandPrix: 'A;B,C\nD Grand Prix',
       circuit: 'Back\\slash',
     };
     const trickyIcs = buildRaceIcs(tricky, DTSTAMP);

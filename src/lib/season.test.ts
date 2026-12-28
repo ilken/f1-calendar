@@ -1,14 +1,15 @@
 import { CALENDAR_DATA, TOTAL_ROUNDS } from '@/data/calendar.data';
 import {
   countFinishedRaces,
+  getCountdown,
   getNextRace,
   getStartLightsState,
   isRaceFinished,
   isRaceLive,
 } from './season';
 
-// Belgian GP: 2026-07-19T13:00:00Z
-const BELGIUM = CALENDAR_DATA[9];
+// Belgian GP: 2027-07-25T13:00:00Z
+const BELGIUM = CALENDAR_DATA[11];
 
 const minutes = (n: number) => n * 60 * 1000;
 const hours = (n: number) => n * minutes(60);
@@ -68,11 +69,11 @@ describe('race status helpers', () => {
 
 describe('getNextRace', () => {
   it('returns round 1 before the season starts', () => {
-    expect(getNextRace(new Date('2026-01-01T00:00:00Z'))?.round).toBe(1);
+    expect(getNextRace(new Date('2027-01-01T00:00:00Z'))?.round).toBe(1);
   });
 
   it('returns the upcoming race mid-season', () => {
-    expect(getNextRace(new Date('2026-07-08T00:00:00Z'))?.name).toBe('Belgium');
+    expect(getNextRace(new Date('2027-07-14T00:00:00Z'))?.name).toBe('Belgium');
   });
 
   it('keeps returning the current race while it is live', () => {
@@ -80,21 +81,40 @@ describe('getNextRace', () => {
   });
 
   it('returns undefined after the season finale', () => {
-    expect(getNextRace(new Date('2026-12-31T00:00:00Z'))).toBeUndefined();
+    expect(getNextRace(new Date('2027-12-31T00:00:00Z'))).toBeUndefined();
   });
 });
 
 describe('countFinishedRaces', () => {
   it('is 0 before the season', () => {
-    expect(countFinishedRaces(new Date('2026-01-01T00:00:00Z'))).toBe(0);
+    expect(countFinishedRaces(new Date('2027-01-01T00:00:00Z'))).toBe(0);
   });
 
   it('counts finished rounds mid-season', () => {
-    // Rounds 1-9 (through Great Britain, Jul 5) are done by Jul 8
-    expect(countFinishedRaces(new Date('2026-07-08T00:00:00Z'))).toBe(9);
+    expect(countFinishedRaces(new Date('2027-07-14T00:00:00Z'))).toBe(11);
   });
 
   it('is the full calendar after the finale', () => {
-    expect(countFinishedRaces(new Date('2026-12-31T00:00:00Z'))).toBe(TOTAL_ROUNDS);
+    expect(countFinishedRaces(new Date('2027-12-31T00:00:00Z'))).toBe(TOTAL_ROUNDS);
+  });
+});
+
+describe('getCountdown', () => {
+  it('counts whole months as days', () => {
+    expect(getCountdown('2027-03-14T15:00:00Z', new Date('2026-12-28T14:58:57Z'))).toEqual({
+      days: 76,
+      hours: 0,
+      minutes: 1,
+      seconds: 3,
+    });
+  });
+
+  it('stops at zero once the race has started', () => {
+    expect(getCountdown(BELGIUM.date, after(BELGIUM.date, hours(1)))).toEqual({
+      days: 0,
+      hours: 0,
+      minutes: 0,
+      seconds: 0,
+    });
   });
 });
