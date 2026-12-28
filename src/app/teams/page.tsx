@@ -3,7 +3,7 @@ import Link from 'next/link';
 import { TeamCar } from '@/components/TeamCar';
 import { PageHeader } from '@/components/ui';
 import { SEASON } from '@/data/calendar.data';
-import { getDriver, TEAMS } from '@/data/stats';
+import { getDriver, TEAMS_BY_TITLES } from '@/data/stats';
 
 export const metadata: Metadata = {
   title: `${SEASON} teams`,
@@ -14,10 +14,11 @@ export default function TeamsPage() {
   return (
     <>
       <PageHeader title={`${SEASON} teams`}>
-        {TEAMS.length} teams, each with its history, titles and every car it has raced.
+        {TEAMS_BY_TITLES.length} teams, most titles first, each with its history and every car it
+        has raced.
       </PageHeader>
       <ul className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
-        {TEAMS.map((team) => (
+        {TEAMS_BY_TITLES.map((team) => (
           <li
             key={team.id}
             className="card rounded-lg p-5"
