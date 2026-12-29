@@ -1,4 +1,5 @@
 import { CURRENT_SEASON, PAST_SEASONS } from './calendar.data';
+import { formAt } from './form';
 import {
   CHAMPIONS,
   getCircuit,
@@ -80,5 +81,29 @@ describe('champions and records', () => {
       const values = rows.map(({ value }) => value);
       expect(values).toEqual([...values].sort((a, b) => b - a));
     });
+  });
+});
+
+describe('driver form at each circuit', () => {
+  it.each(CURRENT_SEASON.races.map(({ circuitId }) => circuitId))(
+    '%s is scored and ranked',
+    (id) => {
+      const drivers = formAt(id)?.drivers ?? [];
+      expect(drivers.length).toBeGreaterThan(1);
+      const ranked = drivers.filter((row) => row.ranked).map((row) => row.score);
+      expect(ranked).toEqual([...ranked].sort((a, b) => b - a));
+      drivers.forEach((row) => {
+        expect(getDriver(row.id)).toBeDefined();
+        Object.values(row.scores).forEach((score) => {
+          if (score === null) return;
+          expect(score).toBeGreaterThanOrEqual(0);
+          expect(score).toBeLessThanOrEqual(100);
+        });
+      });
+    }
+  );
+
+  it('puts Hamilton first at Silverstone', () => {
+    expect(formAt('silverstone')?.drivers[0]).toMatchObject({ id: 'lewis-hamilton', starts: 11 });
   });
 });

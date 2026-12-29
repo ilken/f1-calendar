@@ -1,11 +1,13 @@
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { AddRaceToCalendarButton } from '@/components/AddToCalendar';
+import { CircuitForm } from '@/components/CircuitForm';
 import { SessionTimes } from '@/components/SessionTimes';
 import { TrackMap } from '@/components/TrackMap';
 import { DataTable, DriverName, FactList, Section, TeamName } from '@/components/ui';
 import { CALENDAR_DATA, SEASON } from '@/data/calendar.data';
-import { CIRCUITS, getCircuit } from '@/data/stats';
+import { formAt } from '@/data/form';
+import { CIRCUITS, getCircuit, getDriver } from '@/data/stats';
 
 type Props = { params: Promise<{ id: string }> };
 
@@ -29,6 +31,11 @@ export default async function CircuitPage({ params }: Props) {
 
   const race = CALENDAR_DATA.find(({ circuitId }) => circuitId === circuit.id);
   const { lapRecord } = circuit;
+  const form = formAt(circuit.id);
+  const formRows = (form?.drivers ?? []).flatMap((row) => {
+    const driver = getDriver(row.id);
+    return driver ? [{ ...row, name: driver.name, flag: driver.flag }] : [];
+  });
 
   return (
     <>
@@ -110,6 +117,37 @@ export default async function CircuitPage({ params }: Props) {
           />
         </div>
       </div>
+
+      {form && formRows.length > 0 && (
+        <Section title="Who is strong here">
+          <p className="mb-4 max-w-3xl text-gray-300">
+            {form.races === 1
+              ? `Based on the only race here since ${form.since}, so read it lightly.`
+              : `Today’s drivers over the ${form.races} races here since ${form.since}.`}{' '}
+            The scores include the car each driver had at the time.
+          </p>
+          <CircuitForm rows={formRows} />
+          <details className="mt-4 max-w-3xl text-gray-300">
+            <summary className="cursor-pointer font-bold">How the scores work</summary>
+            <ul className="mt-2 list-disc space-y-1 pl-5">
+              <li>Practice, qualifying and race: average position. First is 100, 20th is 0.</li>
+              <li>
+                Gains: finishing place against the usual result from the same grid slot. 50 is
+                normal. Overtaking, strategy and luck all count here.
+              </li>
+              <li>Finishing: share of races finished, whatever caused the retirement.</li>
+              <li>
+                Pit stops: average time lost against that race’s typical stop. Stops over a minute
+                are left out.
+              </li>
+              <li>
+                Overall: race 35%, qualifying 25%, finishing 15%, practice 10%, gains 10%, pit stops
+                5%.
+              </li>
+            </ul>
+          </details>
+        </Section>
+      )}
 
       <Section title="Past winners">
         <DataTable
