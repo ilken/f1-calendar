@@ -7,6 +7,7 @@ import { mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, writeFileSyn
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { circuitForm } from './circuit-form.mjs';
 
 const DATA_DIR = fileURLToPath(new URL('../src/data/', import.meta.url));
 const MAPS_DIR = fileURLToPath(new URL('../public/circuits/', import.meta.url));
@@ -63,6 +64,9 @@ const racesWithResults = new Set(results.map((row) => row.raceId));
 const racesRun = scheduledRaces.filter((race) => racesWithResults.has(race.id));
 const raceById = indexBy(racesRun);
 const fastestLaps = table('races-fastest-laps');
+const practice = [1, 2, 3].flatMap((n) => table(`races-free-practice-${n}-results`));
+const qualifying = table('races-qualifying-results');
+const pitStops = table('races-pit-stops');
 const driverStandings = table('seasons-driver-standings');
 const constructorStandings = table('seasons-constructor-standings');
 const driverSeasons = table('seasons-drivers');
@@ -298,6 +302,16 @@ write(
     })
   )
 );
+
+const formAt = circuitForm({
+  races: racesRun,
+  results,
+  practice,
+  qualifying,
+  pitStops,
+  driverIds: [...activeDrivers],
+});
+write('form', Object.fromEntries(circuitIds.map((id) => [id, formAt(id)])));
 
 const rank = (rows, key, describe, active) =>
   [...rows]

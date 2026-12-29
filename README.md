@@ -9,6 +9,7 @@ Live site: [ilken.pages.dev/f1-calendar](https://ilken.pages.dev/f1-calendar/)
 - 2027 calendar: 24 races, 10 Sprints, with Sprint, qualifying and race times
 - Start-lights countdown, season progress and calendar downloads (.ics)
 - Driver, team and circuit pages, with a drawn car for each team and a track map for each circuit
+- A six-sided chart on each circuit page comparing how today's drivers have done there
 - Every world champion since 1950, and all-time top 10s
 - Search (⌘K or Ctrl+K)
 - Past seasons with their winners
